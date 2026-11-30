@@ -13,6 +13,19 @@ const baseURL = `http://127.0.0.1:${port}`;
 export default defineConfig({
   use: {
     baseURL,
+    // Pretend the fundraising popup was already dismissed so it doesn't block
+    // the other tests. fundraisingPopup.test.ts opts back in.
+    storageState: {
+      cookies: [],
+      origins: [
+        {
+          origin: baseURL,
+          localStorage: [
+            { name: "fundraising-popup-dismissed-eoy2026", value: "true" },
+          ],
+        },
+      ],
+    },
   },
   webServer: {
     command: `npm run ${webServerCommand}`,

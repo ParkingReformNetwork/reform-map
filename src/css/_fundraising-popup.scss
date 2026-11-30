@@ -1,0 +1,71 @@
+@use "theme/borders";
+@use "theme/breakpoints";
+@use "theme/colors";
+@use "theme/hover";
+@use "theme/mixins";
+@use "theme/spacing";
+@use "theme/typography";
+
+.fundraising-popup {
+  max-width: min(520px, calc(100% - 2 * spacing.$container-edge-spacing));
+  padding: spacing.$container-edge-spacing;
+
+  @include mixins.bordered-surface(colors.$white);
+  border-top: 6px solid colors.$teal;
+
+  font-size: typography.$font-size-base;
+  line-height: typography.$line-height-base;
+  overflow-wrap: break-word;
+
+  &::backdrop {
+    background-color: rgb(0 0 0 / 50%);
+  }
+
+  h2 {
+    margin: 0 0 spacing.$element-gap;
+    font-size: typography.$font-size-lg;
+    font-weight: typography.$font-weight-bold;
+    line-height: typography.$line-height-snug;
+  }
+
+  p {
+    margin: 0 0 spacing.$container-edge-spacing;
+  }
+}
+
+.fundraising-popup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: spacing.$small-gap spacing.$element-gap;
+}
+
+%fundraising-popup-button {
+  @include mixins.flex-center(inline-flex);
+  min-height: spacing.$min-touch-target;
+  padding: spacing.$small-gap spacing.$container-edge-spacing;
+  border-radius: borders.$border-radius;
+  font-weight: typography.$font-weight-bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.fundraising-popup-donate {
+  @extend %fundraising-popup-button;
+  background-color: colors.$teal;
+  color: colors.$black;
+
+  @include hover.enabled-or-focus {
+    background-color: hsl(173, 72%, 40%);
+    color: colors.$black;
+  }
+}
+
+.fundraising-popup-dismiss {
+  @extend %fundraising-popup-button;
+  color: colors.$black;
+
+  @include hover.enabled-or-focus {
+    background-color: colors.$white-hover;
+  }
+}
