@@ -33,7 +33,7 @@ test("banner shows during the campaign and stays dismissed", async ({
     /givelively\.org/,
   );
 
-  await banner.locator(".fundraising-banner-close").click();
+  await banner.locator(".fundraising-banner-dismiss").click();
   await expect(banner).toBeHidden();
 
   await page.reload();

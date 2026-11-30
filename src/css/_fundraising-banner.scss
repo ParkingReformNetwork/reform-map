@@ -7,52 +7,54 @@
 @use "theme/typography";
 
 .fundraising-banner {
-  display: flex;
-  align-items: center;
-  gap: spacing.$element-gap;
   width: 100%;
-  padding: spacing.$small-gap spacing.$small-gap spacing.$small-gap
-    spacing.$element-gap;
+  padding: spacing.$element-gap spacing.$container-edge-spacing;
 
   background-color: colors.$teal;
   color: colors.$black;
   font-size: typography.$font-size-sm;
-  line-height: typography.$line-height-snug;
+  line-height: typography.$line-height-base;
 
   @include breakpoints.gte-sm {
     font-size: typography.$font-size-base;
   }
 }
 
-.fundraising-banner-text {
-  flex: 1;
-  margin: 0;
-
-  // Keep the banner to a line or two on phones.
-  .fundraising-banner-more {
-    display: none;
-    @include breakpoints.gte-sm {
-      display: inline;
-    }
-  }
-
-  strong {
-    font-weight: typography.$font-weight-bold;
-  }
+.fundraising-banner-body {
+  max-width: 720px;
+  margin: 0 auto;
 }
 
-.fundraising-banner-donate {
-  flex-shrink: 0;
-  padding: spacing.$small-gap spacing.$element-gap;
-  min-height: 36px;
-  @include mixins.flex-center(inline-flex);
+.fundraising-banner-heading {
+  margin: 0 0 spacing.$small-gap;
+  font-weight: typography.$font-weight-bold;
+}
 
+.fundraising-banner-text {
+  margin: 0 0 spacing.$element-gap;
+}
+
+.fundraising-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: spacing.$small-gap spacing.$element-gap;
+}
+
+%fundraising-banner-button {
+  @include mixins.flex-center(inline-flex);
+  min-height: 36px;
+  padding: spacing.$small-gap spacing.$container-edge-spacing;
   border-radius: borders.$border-radius;
-  background-color: colors.$gray;
-  color: colors.$white;
   font-weight: typography.$font-weight-bold;
   text-decoration: none;
   white-space: nowrap;
+}
+
+.fundraising-banner-donate {
+  @extend %fundraising-banner-button;
+  background-color: colors.$gray;
+  color: colors.$white;
 
   @include hover.enabled-or-focus {
     background-color: colors.$gray-hover;
@@ -60,10 +62,9 @@
   }
 }
 
-.fundraising-banner-close {
-  @include mixins.icon-button-container($hover-bg: transparent);
-  margin-left: 0;
-  border-radius: borders.$border-radius;
+.fundraising-banner-dismiss {
+  @extend %fundraising-banner-button;
+  color: colors.$black;
 
   @include hover.enabled-or-focus {
     background-color: rgb(0 0 0 / 10%);

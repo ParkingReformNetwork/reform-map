@@ -39,7 +39,7 @@ function rememberDismissed(): void {
 export default function initFundraisingBanner(queryString: string): void {
   const banner = document.querySelector<HTMLElement>(".fundraising-banner");
   const closeButton = banner?.querySelector<HTMLButtonElement>(
-    ".fundraising-banner-close",
+    ".fundraising-banner-dismiss",
   );
   if (!banner || !closeButton) return;
 
