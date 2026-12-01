@@ -23,6 +23,7 @@
       "New Zealand",
       "Singapore",
       "South Africa",
+      "Spain",
       "Sweden",
       "Switzerland",
       "United Kingdom"
@@ -126,6 +127,7 @@
       "New Zealand",
       "Singapore",
       "South Africa",
+      "Spain",
       "Sweden",
       "Switzerland",
       "United Kingdom"
@@ -391,7 +393,11 @@
   "addMaxRepealed": {
     "placeType": ["city", "state"],
     "country": ["United States", "China"],
-    "scope": ["city center / business district", "citywide"],
+    "scope": [
+      "city center / business district",
+      "citywide",
+      "transit-oriented"
+    ],
     "landUse": [
       "all uses",
       "commercial",
@@ -543,6 +549,7 @@
       "New Zealand",
       "Singapore",
       "South Africa",
+      "Spain",
       "Sweden",
       "Switzerland",
       "United Kingdom"
@@ -662,7 +669,7 @@
       "main street / special"
     ],
     "landUse": ["all uses", "residential, all uses"],
-    "year": ["unknown", "2023", "2022"]
+    "year": ["unknown", "2025", "2023", "2022"]
   },
   "benefitDistrictAdopted": {
     "placeType": ["city"],

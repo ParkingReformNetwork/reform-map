@@ -133,6 +133,24 @@
       }
     ]
   },
+  "Abercrombie, North Dakota, United States": {
+    "place": {
+      "name": "Abercrombie",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "abercrombie-north-dakota-united-states",
+      "pop": 244,
+      "coord": [-96.730356, 46.447738]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Aberdeen Township, New Jersey, United States": {
     "place": {
       "name": "Aberdeen Township",
@@ -979,6 +997,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Alamance County, North Carolina, United States": {
+    "place": {
+      "name": "Alamance County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "alamance-county-north-carolina-united-states",
+      "pop": 171415,
+      "coord": [-79.3992505, 36.0702678]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -1850,6 +1893,24 @@
       }
     ]
   },
+  "Alliance, Alberta, Canada": {
+    "place": {
+      "name": "Alliance",
+      "state": "Alberta",
+      "country": "Canada",
+      "type": "city",
+      "encoded": "alliance-alberta-canada",
+      "pop": 166,
+      "coord": [-111.7832364, 52.4335554]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Alliance, Nebraska, United States": {
     "place": {
       "name": "Alliance",
@@ -1998,6 +2059,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Almena, Wisconsin, United States": {
+    "place": {
+      "name": "Almena",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "almena-wisconsin-united-states",
+      "pop": 705,
+      "coord": [-92.03595, 45.4179919]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -2662,6 +2741,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Amisk, Alberta, Canada": {
+    "place": {
+      "name": "Amisk",
+      "state": "Alberta",
+      "country": "Canada",
+      "type": "city",
+      "encoded": "amisk-alberta-canada",
+      "pop": 219,
+      "coord": [-111.0591824, 52.5646576]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -3555,6 +3652,13 @@
       "pop": 75644,
       "coord": [-88.4069744, 44.2613967]
     },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
@@ -4547,6 +4651,24 @@
       }
     ]
   },
+  "Ashland County, Wisconsin, United States": {
+    "place": {
+      "name": "Ashland County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "ashland-county-wisconsin-united-states",
+      "pop": 16027,
+      "coord": [-90.6802594, 46.2062319]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Ashland, Alabama, United States": {
     "place": {
       "name": "Ashland",
@@ -4749,6 +4871,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Ashley, North Dakota, United States": {
+    "place": {
+      "name": "Ashley",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "ashley-north-dakota-united-states",
+      "pop": 613,
+      "coord": [-99.371503, 46.034141]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -5144,6 +5284,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Atkinson, North Carolina, United States": {
+    "place": {
+      "name": "Atkinson",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "atkinson-north-carolina-united-states",
+      "pop": 296,
+      "coord": [-78.171107, 34.5285008]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -5750,6 +5908,24 @@
       }
     ]
   },
+  "Aurora, North Carolina, United States": {
+    "place": {
+      "name": "Aurora",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "aurora-north-carolina-united-states",
+      "pop": 455,
+      "coord": [-76.78867583907302, 35.30455931137573]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Aurora, Ohio, United States": {
     "place": {
       "name": "Aurora",
@@ -5893,6 +6069,24 @@
         "status": "adopted",
         "scope": ["main street / special"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Avoca, Wisconsin, United States": {
+    "place": {
+      "name": "Avoca",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "avoca-wisconsin-united-states",
+      "pop": 553,
+      "coord": [-90.3248059, 43.1820723]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, multi-family"]
       }
     ]
   },
@@ -6247,6 +6441,31 @@
         "status": "adopted",
         "scope": ["transit-oriented"],
         "land": ["commercial", "industrial", "medical", "other"]
+      }
+    ]
+  },
+  "Bailey, North Carolina, United States": {
+    "place": {
+      "name": "Bailey",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "bailey-north-carolina-united-states",
+      "pop": 566,
+      "coord": [-78.1151037, 35.7789584]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "medical", "other"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -6902,6 +7121,25 @@
       }
     ]
   },
+  "Barcelona, Barcelona, Spain": {
+    "place": {
+      "name": "Barcelona",
+      "state": "Barcelona",
+      "country": "Spain",
+      "type": "city",
+      "encoded": "barcelona-barcelona-spain",
+      "pop": 1627559,
+      "coord": [2.177073, 41.3825802]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["residential, all uses"],
+        "date": "2026-09"
+      }
+    ]
+  },
   "Bardstown, Kentucky, United States": {
     "place": {
       "name": "Bardstown",
@@ -7093,6 +7331,24 @@
       }
     ]
   },
+  "Barrhead County, Alberta, Canada": {
+    "place": {
+      "name": "Barrhead County",
+      "state": "Alberta",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "barrhead-county-alberta-canada",
+      "pop": 5877,
+      "coord": [-114.4747952, 54.1688675]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Barrie, Ontario, Canada": {
     "place": {
       "name": "Barrie",
@@ -7211,7 +7467,7 @@
       "type": "county",
       "encoded": "barron-county-wisconsin-united-states",
       "pop": 46711,
-      "coord": [-91.8454099, 45.423557]
+      "coord": [-91.83022463772627, 45.44430792814903]
     },
     "rm_min": [
       {
@@ -8898,6 +9154,31 @@
       }
     ]
   },
+  "Bellaire, Texas, United States": {
+    "place": {
+      "name": "Bellaire",
+      "state": "Texas",
+      "country": "United States",
+      "type": "city",
+      "encoded": "bellaire-texas-united-states",
+      "pop": 17202,
+      "coord": [-95.4588299, 29.7057858]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ],
+        "date": "2026-09-21"
+      }
+    ]
+  },
   "Bellbrook, Ohio, United States": {
     "place": {
       "name": "Bellbrook",
@@ -9858,6 +10139,24 @@
       }
     ]
   },
+  "Benson County, North Dakota, United States": {
+    "place": {
+      "name": "Benson County",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "county",
+      "encoded": "benson-county-north-dakota-united-states",
+      "pop": 5964,
+      "coord": [-99.403103, 48.0191362]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Benson, Arizona, United States": {
     "place": {
       "name": "Benson",
@@ -10428,6 +10727,24 @@
       "coord": [-80.4219996, 36.0037477]
     },
     "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Bernalillo, New Mexico, United States": {
+    "place": {
+      "name": "Bernalillo",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "city",
+      "encoded": "bernalillo-new-mexico-united-states",
+      "pop": 8977,
+      "coord": [-106.55115923608372, 35.300156500283045]
+    },
+    "reduce_min": [
       {
         "status": "adopted",
         "scope": ["citywide"],
@@ -11035,6 +11352,24 @@
       }
     ]
   },
+  "Bifrost-Riverton Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Bifrost-Riverton Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "bifrost-riverton-rural-municipality-manitoba-canada",
+      "pop": 3320,
+      "coord": [-97.15662304630563, 51.036088377105415]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
+      }
+    ]
+  },
   "Big Lake, Minnesota, United States": {
     "place": {
       "name": "Big Lake",
@@ -11339,7 +11674,7 @@
       "type": "county",
       "encoded": "bingham-county-idaho-united-states",
       "pop": 47992,
-      "coord": [-112.3598354, 43.1881598]
+      "coord": [-112.46648370977393, 43.27345265522562]
     },
     "reduce_min": [
       {
@@ -12207,6 +12542,24 @@
         "scope": ["city center / business district", "citywide"],
         "land": ["all uses", "commercial", "industrial", "medical", "other"],
         "date": "2024-06-03"
+      }
+    ]
+  },
+  "Blount County, Tennessee, United States": {
+    "place": {
+      "name": "Blount County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "blount-county-tennessee-united-states",
+      "pop": 135280,
+      "coord": [-83.9314465, 35.6719722]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial"]
       }
     ]
   },
@@ -15836,6 +16189,24 @@
       }
     ]
   },
+  "Brunswick County, North Carolina, United States": {
+    "place": {
+      "name": "Brunswick County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "brunswick-county-north-carolina-united-states",
+      "pop": 136693,
+      "coord": [-78.24434, 34.0624283]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Brunswick, Georgia, United States": {
     "place": {
       "name": "Brunswick",
@@ -16241,6 +16612,24 @@
         "scope": ["citywide"],
         "land": ["all uses"],
         "date": "2017-01-03"
+      }
+    ]
+  },
+  "Buffalo, North Dakota, United States": {
+    "place": {
+      "name": "Buffalo",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "buffalo-north-dakota-united-states",
+      "pop": 195,
+      "coord": [-97.549539, 46.919699]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -17006,6 +17395,24 @@
       }
     ]
   },
+  "Buxton, North Dakota, United States": {
+    "place": {
+      "name": "Buxton",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "buxton-north-dakota-united-states",
+      "pop": 348,
+      "coord": [-97.0973081, 47.601924]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Byesville, Ohio, United States": {
     "place": {
       "name": "Byesville",
@@ -17093,6 +17500,30 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Cabarrus County, North Carolina, United States": {
+    "place": {
+      "name": "Cabarrus County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "cabarrus-county-north-carolina-united-states",
+      "pop": 225804,
+      "coord": [-80.52976842140427, 35.414577858040914]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -20071,6 +20502,24 @@
       }
     ]
   },
+  "Castle Valley, Utah, United States": {
+    "place": {
+      "name": "Castle Valley",
+      "state": "Utah",
+      "country": "United States",
+      "type": "city",
+      "encoded": "castle-valley-utah-united-states",
+      "pop": 348,
+      "coord": [-109.409005, 38.6394278]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Castlegar, British Columbia, Canada": {
     "place": {
       "name": "Castlegar",
@@ -20125,6 +20574,31 @@
       }
     ]
   },
+  "Caswell County, North Carolina, United States": {
+    "place": {
+      "name": "Caswell County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "caswell-county-north-carolina-united-states",
+      "pop": 22736,
+      "coord": [-79.3357315, 36.4035101]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "Catasauqua, Pennsylvania, United States": {
     "place": {
       "name": "Catasauqua",
@@ -20139,6 +20613,24 @@
       {
         "status": "adopted",
         "scope": ["main street / special"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Catawba County, North Carolina, United States": {
+    "place": {
+      "name": "Catawba County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "catawba-county-north-carolina-united-states",
+      "pop": 160610,
+      "coord": [-81.17979997862508, 35.67297975700556]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -20194,6 +20686,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Cavalier County, North Dakota, United States": {
+    "place": {
+      "name": "Cavalier County",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "county",
+      "encoded": "cavalier-county-north-dakota-united-states",
+      "pop": 3704,
+      "coord": [-98.5001391, 48.7664381]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -20699,15 +21209,36 @@
       "type": "city",
       "encoded": "CentralFalls_RI",
       "pop": 22583,
-      "coord": [-71.3876472, 41.8873726],
-      "repeal": true
+      "coord": [-71.3876472, 41.8873726]
     },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"],
+        "date": "2025-12-08"
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, all uses"],
+        "date": "2025-12-08"
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"],
         "date": "2022-10-26"
+      },
+      {
+        "status": "adopted",
+        "scope": ["citywide", "main street / special"],
+        "land": ["all uses", "residential, low-density"],
+        "date": "2025-12-08"
       }
     ]
   },
@@ -20779,6 +21310,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["residential, low-density"]
+      }
+    ]
+  },
+  "Central Valley, Utah, United States": {
+    "place": {
+      "name": "Central Valley",
+      "state": "Utah",
+      "country": "United States",
+      "type": "city",
+      "encoded": "central-valley-utah-united-states",
+      "pop": 686,
+      "coord": [-112.098814, 38.7038587]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "medical", "other"]
       }
     ]
   },
@@ -20967,6 +21516,44 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Chadbourn, North Carolina, United States": {
+    "place": {
+      "name": "Chadbourn",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "chadbourn-north-carolina-united-states",
+      "pop": 1574,
+      "coord": [-78.8269664, 34.3221129]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": [
+          "all uses",
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -22204,6 +22791,24 @@
       }
     ]
   },
+  "Chenequa, Wisconsin, United States": {
+    "place": {
+      "name": "Chenequa",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "chenequa-wisconsin-united-states",
+      "pop": 526,
+      "coord": [-88.3923189, 43.1116741]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Cheney, Kansas, United States": {
     "place": {
       "name": "Cheney",
@@ -23122,6 +23727,24 @@
       }
     ]
   },
+  "Cibola County, New Mexico, United States": {
+    "place": {
+      "name": "Cibola County",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "county",
+      "encoded": "cibola-county-new-mexico-united-states",
+      "pop": 27172,
+      "coord": [-107.9398474, 34.8722771]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Cimarron, Kansas, United States": {
     "place": {
       "name": "Cimarron",
@@ -23136,6 +23759,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Cimarron, New Mexico, United States": {
+    "place": {
+      "name": "Cimarron",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "city",
+      "encoded": "cimarron-new-mexico-united-states",
+      "pop": 792,
+      "coord": [-104.915592, 36.5110288]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -23815,6 +24456,30 @@
       }
     ]
   },
+  "Clarkton, North Carolina, United States": {
+    "place": {
+      "name": "Clarkton",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "clarkton-north-carolina-united-states",
+      "pop": 614,
+      "coord": [-78.6561257, 34.4873922]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density"
+        ]
+      }
+    ]
+  },
   "Clatskanie, Oregon, United States": {
     "place": {
       "name": "Clatskanie",
@@ -23945,7 +24610,7 @@
       "type": "county",
       "encoded": "clay-county-kansas-united-states",
       "pop": 8117,
-      "coord": [-97.1718432, 39.3615169]
+      "coord": [-97.17750830377393, 39.35150465090845]
     },
     "rm_min": [
       {
@@ -25281,6 +25946,44 @@
       }
     ]
   },
+  "Coats, North Carolina, United States": {
+    "place": {
+      "name": "Coats",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "coats-north-carolina-united-states",
+      "pop": 2155,
+      "coord": [-78.6719592, 35.4079393]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": [
+          "all uses",
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "Cobalt, Ontario, Canada": {
     "place": {
       "name": "Cobalt",
@@ -25701,6 +26404,24 @@
         "status": "adopted",
         "scope": ["transit-oriented"],
         "land": ["residential, multi-family"]
+      }
+    ]
+  },
+  "Colfax, North Dakota, United States": {
+    "place": {
+      "name": "Colfax",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "colfax-north-dakota-united-states",
+      "pop": 172,
+      "coord": [-96.8745267, 46.4694065]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -26516,6 +27237,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Columbus, North Dakota, United States": {
+    "place": {
+      "name": "Columbus",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "columbus-north-dakota-united-states",
+      "pop": 139,
+      "coord": [-102.780453, 48.904199]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -29062,6 +29801,24 @@
       }
     ]
   },
+  "Creswell, North Carolina, United States": {
+    "place": {
+      "name": "Creswell",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "creswell-north-carolina-united-states",
+      "pop": 207,
+      "coord": [-76.393796, 35.8693818]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Creswell, Oregon, United States": {
     "place": {
       "name": "Creswell",
@@ -29398,6 +30155,24 @@
       }
     ]
   },
+  "Cuba, New Mexico, United States": {
+    "place": {
+      "name": "Cuba",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "city",
+      "encoded": "cuba-new-mexico-united-states",
+      "pop": 628,
+      "coord": [-106.958428, 36.0219333]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Cuba, New York, United States": {
     "place": {
       "name": "Cuba",
@@ -29495,6 +30270,14 @@
       "coord": [-118.396466, 34.0211224],
       "repeal": true
     },
+    "add_max": [
+      {
+        "status": "proposed",
+        "scope": ["citywide"],
+        "land": ["all uses"],
+        "date": "2026-11-09"
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
@@ -29630,6 +30413,12 @@
         "status": "adopted",
         "scope": ["main street / special"],
         "land": ["all uses"]
+      },
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "residential, all uses"],
+        "date": "2026-04-15"
       }
     ]
   },
@@ -29702,6 +30491,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Currituck County, North Carolina, United States": {
+    "place": {
+      "name": "Currituck County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "currituck-county-north-carolina-united-states",
+      "pop": 28100,
+      "coord": [-75.9118432, 36.3918723]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -30555,6 +31369,24 @@
       }
     ]
   },
+  "Davenport, North Dakota, United States": {
+    "place": {
+      "name": "Davenport",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "davenport-north-dakota-united-states",
+      "pop": 256,
+      "coord": [-97.070089, 46.714136]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "David City, Nebraska, United States": {
     "place": {
       "name": "David City",
@@ -31044,6 +31876,24 @@
       }
     ],
     "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "DeKalb County, Tennessee, United States": {
+    "place": {
+      "name": "DeKalb County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "dekalb-county-tennessee-united-states",
+      "pop": 20080,
+      "coord": [-85.83965, 35.9804643]
+    },
+    "rm_min": [
       {
         "status": "adopted",
         "scope": ["citywide"],
@@ -31899,6 +32749,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "residential, multi-family"]
+      }
+    ]
+  },
+  "Deloraine-Winchester Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Deloraine-Winchester Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "deloraine-winchester-rural-municipality-manitoba-canada",
+      "pop": 1478,
+      "coord": [-100.43140981970078, 49.14954822949213]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["all uses"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -33759,6 +34634,24 @@
       }
     ]
   },
+  "Doña Ana County, New Mexico, United States": {
+    "place": {
+      "name": "Doña Ana County",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "county",
+      "encoded": "dona-ana-county-new-mexico-united-states",
+      "pop": 219561,
+      "coord": [-106.92090770132567, 32.32385532676443]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Draper, Utah, United States": {
     "place": {
       "name": "Draper",
@@ -34520,6 +35413,13 @@
       "coord": [-78.8751582, 36.0181316],
       "repeal": true
     },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
@@ -38523,6 +39423,24 @@
       }
     ]
   },
+  "Emerson-Franklin Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Emerson-Franklin Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "emerson-franklin-rural-municipality-manitoba-canada",
+      "pop": 2437,
+      "coord": [-96.98892178169831, 49.08123722411591]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Emeryville, California, United States": {
     "place": {
       "name": "Emeryville",
@@ -39063,6 +39981,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Epping, North Dakota, United States": {
+    "place": {
+      "name": "Epping",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "epping-north-dakota-united-states",
+      "pop": 100,
+      "coord": [-103.3571326, 48.2791887]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -39670,6 +40606,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Eunice, New Mexico, United States": {
+    "place": {
+      "name": "Eunice",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "city",
+      "encoded": "eunice-new-mexico-united-states",
+      "pop": 3056,
+      "coord": [-103.159002, 32.4388224]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -41515,6 +42469,14 @@
         "scope": ["city center / business district"],
         "land": ["all uses"]
       }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["residential, multi-family"],
+        "date": "2026-09-01"
+      }
     ]
   },
   "Federalsburg, Maryland, United States": {
@@ -41556,6 +42518,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Fentress County, Tennessee, United States": {
+    "place": {
+      "name": "Fentress County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "fentress-county-tennessee-united-states",
+      "pop": 18489,
+      "coord": [-84.9266843, 36.3572145]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -42840,6 +43820,31 @@
       }
     ]
   },
+  "Forest Hills, North Carolina, United States": {
+    "place": {
+      "name": "Forest Hills",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "forest-hills-north-carolina-united-states",
+      "pop": 303,
+      "coord": [-83.1934785, 35.297322]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "other"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "other", "residential, multi-family"]
+      }
+    ]
+  },
   "Forest Hills, Pennsylvania, United States": {
     "place": {
       "name": "Forest Hills",
@@ -43006,6 +44011,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Forsyth County, North Carolina, United States": {
+    "place": {
+      "name": "Forsyth County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "forsyth-county-north-carolina-united-states",
+      "pop": 382590,
+      "coord": [-80.2415712, 36.1476399]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses", "residential, multi-family"]
       }
     ]
   },
@@ -44117,6 +45140,42 @@
         "status": "adopted",
         "scope": ["city center / business district", "transit-oriented"],
         "land": ["residential, all uses"]
+      }
+    ]
+  },
+  "Franklin County, North Carolina, United States": {
+    "place": {
+      "name": "Franklin County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "franklin-county-north-carolina-united-states",
+      "pop": 68573,
+      "coord": [-78.27238846208682, 36.096112910440056]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "medical", "other"]
+      }
+    ]
+  },
+  "Franklin County, Tennessee, United States": {
+    "place": {
+      "name": "Franklin County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "franklin-county-tennessee-united-states",
+      "pop": 42774,
+      "coord": [-86.1084401, 35.1680139]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["commercial", "medical", "other", "residential, multi-family"]
       }
     ]
   },
@@ -45265,6 +46324,24 @@
       }
     ]
   },
+  "Frontier, North Dakota, United States": {
+    "place": {
+      "name": "Frontier",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "frontier-north-dakota-united-states",
+      "pop": 195,
+      "coord": [-96.8332004, 46.8003742]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Frostburg, Maryland, United States": {
     "place": {
       "name": "Frostburg",
@@ -45790,6 +46867,24 @@
       }
     ]
   },
+  "Galesburg, North Dakota, United States": {
+    "place": {
+      "name": "Galesburg",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "galesburg-north-dakota-united-states",
+      "pop": 118,
+      "coord": [-97.4064772, 47.2699845]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Galion, Ohio, United States": {
     "place": {
       "name": "Galion",
@@ -46034,6 +47129,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Garden City, Utah, United States": {
+    "place": {
+      "name": "Garden City",
+      "state": "Utah",
+      "country": "United States",
+      "type": "city",
+      "encoded": "garden-city-utah-united-states",
+      "pop": 545,
+      "coord": [-111.393539, 41.946878]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial"]
       }
     ]
   },
@@ -46290,6 +47403,24 @@
       }
     ]
   },
+  "Garland, North Carolina, United States": {
+    "place": {
+      "name": "Garland",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "garland-north-carolina-united-states",
+      "pop": 595,
+      "coord": [-78.3940736, 34.7858352]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "other", "residential, all uses"]
+      }
+    ]
+  },
   "Garland, Texas, United States": {
     "place": {
       "name": "Garland",
@@ -46466,6 +47597,38 @@
       }
     ]
   },
+  "Gaston County, North Carolina, United States": {
+    "place": {
+      "name": "Gaston County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "gaston-county-north-carolina-united-states",
+      "pop": 227943,
+      "coord": [-81.179014, 35.2849659]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "other", "residential, low-density"]
+      }
+    ]
+  },
   "Gaston, Oregon, United States": {
     "place": {
       "name": "Gaston",
@@ -46559,6 +47722,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Gates County, North Carolina, United States": {
+    "place": {
+      "name": "Gates County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "gates-county-north-carolina-united-states",
+      "pop": 10478,
+      "coord": [-76.6944133, 36.4412509]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, low-density"]
       }
     ]
   },
@@ -47323,6 +48504,24 @@
       "coord": [-88.3745145, 42.1034365]
     },
     "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Gilby, North Dakota, United States": {
+    "place": {
+      "name": "Gilby",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "gilby-north-dakota-united-states",
+      "pop": 243,
+      "coord": [-97.4695075, 48.0837272]
+    },
+    "rm_min": [
       {
         "status": "adopted",
         "scope": ["citywide"],
@@ -48256,6 +49455,31 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Golden Valley, North Dakota, United States": {
+    "place": {
+      "name": "Golden Valley",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "golden-valley-north-dakota-united-states",
+      "pop": 191,
+      "coord": [-102.06453838909158, 47.28982113244504]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -49561,6 +50785,25 @@
       }
     ]
   },
+  "Grantsboro, North Carolina, United States": {
+    "place": {
+      "name": "Grantsboro",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "grantsboro-north-carolina-united-states",
+      "pop": 692,
+      "coord": [-76.84246, 35.1406429]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial"],
+        "date": "2013-10-15"
+      }
+    ]
+  },
   "Grantsville, Utah, United States": {
     "place": {
       "name": "Grantsville",
@@ -49672,6 +50915,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Grassland Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Grassland Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "grassland-rural-municipality-manitoba-canada",
+      "pop": 1583,
+      "coord": [-100.37801881782175, 49.45096662938135]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -50326,6 +51587,24 @@
       }
     ]
   },
+  "Greene County, North Carolina, United States": {
+    "place": {
+      "name": "Greene County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "greene-county-north-carolina-united-states",
+      "pop": 20451,
+      "coord": [-77.6728536, 35.481724]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Greeneville, Tennessee, United States": {
     "place": {
       "name": "Greeneville",
@@ -50911,6 +52190,24 @@
       }
     ]
   },
+  "Grenora, North Dakota, United States": {
+    "place": {
+      "name": "Grenora",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "grenora-north-dakota-united-states",
+      "pop": 221,
+      "coord": [-103.9384, 48.618371]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Gresham, Oregon, United States": {
     "place": {
       "name": "Gresham",
@@ -51362,6 +52659,31 @@
       }
     ]
   },
+  "Guilford County, North Carolina, United States": {
+    "place": {
+      "name": "Guilford County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "guilford-county-north-carolina-united-states",
+      "pop": 541299,
+      "coord": [-79.7973945033968, 36.12656513048937]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses", "industrial", "other"]
+      }
+    ]
+  },
   "Guilford, Connecticut, United States": {
     "place": {
       "name": "Guilford",
@@ -51629,6 +52951,24 @@
       }
     ]
   },
+  "Gwinner, North Dakota, United States": {
+    "place": {
+      "name": "Gwinner",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "gwinner-north-dakota-united-states",
+      "pop": 924,
+      "coord": [-97.662596, 46.225796]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Gwinnett County, Georgia, United States": {
     "place": {
       "name": "Gwinnett County",
@@ -51738,6 +53078,24 @@
         "scope": ["city center / business district"],
         "land": ["residential, all uses"],
         "date": "2008-06-10"
+      }
+    ]
+  },
+  "Hagerman, New Mexico, United States": {
+    "place": {
+      "name": "Hagerman",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "city",
+      "encoded": "hagerman-new-mexico-united-states",
+      "pop": 975,
+      "coord": [-104.327155, 33.11503]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -52113,6 +53471,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Hamblen County, Tennessee, United States": {
+    "place": {
+      "name": "Hamblen County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "hamblen-county-tennessee-united-states",
+      "pop": 64499,
+      "coord": [-83.24642950121255, 36.19717326398532]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -53190,6 +54573,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Harnett County, North Carolina, United States": {
+    "place": {
+      "name": "Harnett County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "harnett-county-north-carolina-united-states",
+      "pop": 133568,
+      "coord": [-78.8624963, 35.388093]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "medical", "other"]
       }
     ]
   },
@@ -54533,6 +55934,24 @@
       }
     ]
   },
+  "Hayesville, North Carolina, United States": {
+    "place": {
+      "name": "Hayesville",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "hayesville-north-carolina-united-states",
+      "pop": 461,
+      "coord": [-83.8179427, 35.0462818]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Hays, Kansas, United States": {
     "place": {
       "name": "Hays",
@@ -55348,6 +56767,24 @@
       }
     ]
   },
+  "Henry County, Tennessee, United States": {
+    "place": {
+      "name": "Henry County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "henry-county-tennessee-united-states",
+      "pop": 32199,
+      "coord": [-88.30180475014232, 36.34857934131509]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Henry, Illinois, United States": {
     "place": {
       "name": "Henry",
@@ -55757,6 +57194,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Hidalgo County, New Mexico, United States": {
+    "place": {
+      "name": "Hidalgo County",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "county",
+      "encoded": "hidalgo-county-new-mexico-united-states",
+      "pop": 4178,
+      "coord": [-108.7598468, 31.801493]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -57736,6 +59191,30 @@
           "residential, all uses"
         ],
         "date": "2024-11-19"
+      }
+    ]
+  },
+  "Hot Springs, North Carolina, United States": {
+    "place": {
+      "name": "Hot Springs",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "hot-springs-north-carolina-united-states",
+      "pop": 520,
+      "coord": [-82.8290318, 35.8923253]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, all uses"
+        ]
       }
     ]
   },
@@ -60767,6 +62246,31 @@
       }
     ]
   },
+  "Jamestown, North Carolina, United States": {
+    "place": {
+      "name": "Jamestown",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "jamestown-north-carolina-united-states",
+      "pop": 3668,
+      "coord": [-79.9357573, 35.9940038]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Jamestown, North Dakota, United States": {
     "place": {
       "name": "Jamestown",
@@ -62868,6 +64372,31 @@
       {
         "status": "adopted",
         "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Kenansville, North Carolina, United States": {
+    "place": {
+      "name": "Kenansville",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "kenansville-north-carolina-united-states",
+      "pop": 770,
+      "coord": [-77.9622069, 34.9623883]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
         "land": ["all uses"]
       }
     ]
@@ -65601,7 +67130,7 @@
       "type": "county",
       "encoded": "labette-county-kansas-united-states",
       "pop": 20184,
-      "coord": [-95.3103729, 37.1899712]
+      "coord": [-95.32222425984293, 37.16374143743474]
     },
     "rm_min": [
       {
@@ -66949,6 +68478,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Lakota, North Dakota, United States": {
+    "place": {
+      "name": "Lakota",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "lakota-north-dakota-united-states",
+      "pop": 683,
+      "coord": [-98.3443585, 48.0430537]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -68636,6 +70183,31 @@
       }
     ]
   },
+  "Lee County, North Carolina, United States": {
+    "place": {
+      "name": "Lee County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "lee-county-north-carolina-united-states",
+      "pop": 63285,
+      "coord": [-79.17527359474818, 35.44738440204395]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "transit-oriented"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Lee's Summit, Missouri, United States": {
     "place": {
       "name": "Lee's Summit",
@@ -68690,6 +70262,24 @@
       "coord": [-76.0710371, 44.4601008]
     },
     "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Leeds, North Dakota, United States": {
+    "place": {
+      "name": "Leeds",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "leeds-north-dakota-united-states",
+      "pop": 442,
+      "coord": [-99.437635, 48.288888]
+    },
+    "rm_min": [
       {
         "status": "adopted",
         "scope": ["citywide"],
@@ -69226,6 +70816,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Lewis County, Tennessee, United States": {
+    "place": {
+      "name": "Lewis County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "lewis-county-tennessee-united-states",
+      "pop": 12582,
+      "coord": [-87.4950257, 35.5291497]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -69902,6 +71510,24 @@
       }
     ]
   },
+  "Lignite, North Dakota, United States": {
+    "place": {
+      "name": "Lignite",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "lignite-north-dakota-united-states",
+      "pop": 141,
+      "coord": [-102.562949, 48.877532]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Ligonier, Indiana, United States": {
     "place": {
       "name": "Ligonier",
@@ -70082,6 +71708,31 @@
         "status": "adopted",
         "scope": ["main street / special"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Lincoln County, North Carolina, United States": {
+    "place": {
+      "name": "Lincoln County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "lincoln-county-north-carolina-united-states",
+      "pop": 86810,
+      "coord": [-81.2062724, 35.4866424]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -71794,7 +73445,7 @@
     },
     "add_max": [
       {
-        "status": "adopted",
+        "status": "repealed",
         "scope": ["transit-oriented"],
         "land": ["commercial", "other"]
       }
@@ -71802,8 +73453,8 @@
     "reduce_min": [
       {
         "status": "adopted",
-        "scope": ["transit-oriented"],
-        "land": ["all uses"]
+        "scope": ["citywide"],
+        "land": ["residential, low-density"]
       }
     ]
   },
@@ -72978,6 +74629,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["residential, low-density"]
+      }
+    ]
+  },
+  "Macdonald Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Macdonald Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "macdonald-rural-municipality-manitoba-canada",
+      "pop": 8120,
+      "coord": [-97.4569652067678, 49.68003346520848]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial"]
       }
     ]
   },
@@ -75407,6 +77076,24 @@
       }
     ]
   },
+  "Marinette County, Wisconsin, United States": {
+    "place": {
+      "name": "Marinette County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "marinette-county-wisconsin-united-states",
+      "pop": 41872,
+      "coord": [-88.0409574, 45.3834983]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Marion County, Oregon, United States": {
     "place": {
       "name": "Marion County",
@@ -75931,6 +77618,31 @@
       "pop": 13806,
       "coord": [-93.1968704, 39.1230777]
     },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Marshall, North Carolina, United States": {
+    "place": {
+      "name": "Marshall",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "marshall-north-carolina-united-states",
+      "pop": 777,
+      "coord": [-82.6839313, 35.7974807]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "medical", "other", "residential, multi-family"]
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
@@ -76696,6 +78408,24 @@
       }
     ]
   },
+  "Max, North Dakota, United States": {
+    "place": {
+      "name": "Max",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "max-north-dakota-united-states",
+      "pop": 331,
+      "coord": [-101.29877, 47.821114]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Maybee, Michigan, United States": {
     "place": {
       "name": "Maybee",
@@ -77234,6 +78964,24 @@
       }
     ]
   },
+  "McDowell County, North Carolina, United States": {
+    "place": {
+      "name": "McDowell County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "mcdowell-county-north-carolina-united-states",
+      "pop": 44578,
+      "coord": [-82.0482171, 35.6608869]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "McFarland, Kansas, United States": {
     "place": {
       "name": "McFarland",
@@ -77662,6 +79410,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Mecklenburg County, North Carolina, United States": {
+    "place": {
+      "name": "Mecklenburg County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "mecklenburg-county-north-carolina-united-states",
+      "pop": 1115482,
+      "coord": [-80.82281710039781, 35.2827095530565]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "other"]
       }
     ]
   },
@@ -78121,6 +79887,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["residential, low-density"]
+      }
+    ]
+  },
+  "Melrose, Wisconsin, United States": {
+    "place": {
+      "name": "Melrose",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "melrose-wisconsin-united-states",
+      "pop": 544,
+      "coord": [-90.9963519, 44.1317652]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -78811,6 +80595,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Mesilla, New Mexico, United States": {
+    "place": {
+      "name": "Mesilla",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "city",
+      "encoded": "mesilla-new-mexico-united-states",
+      "pop": 1797,
+      "coord": [-106.7952056, 32.2741174]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
       }
     ]
   },
@@ -79707,6 +81509,31 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Milan, New Mexico, United States": {
+    "place": {
+      "name": "Milan",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "city",
+      "encoded": "milan-new-mexico-united-states",
+      "pop": 2456,
+      "coord": [-107.8908919, 35.1697175]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -80913,7 +82740,7 @@
       "type": "county",
       "encoded": "minto-odanah-rural-municipality-manitoba-canada",
       "pop": 1121,
-      "coord": [-99.8183954, 50.262703]
+      "coord": [-99.80703820690154, 50.276470586837675]
     },
     "rm_min": [
       {
@@ -82100,7 +83927,7 @@
       "type": "county",
       "encoded": "montgomery-county-kansas-united-states",
       "pop": 31486,
-      "coord": [-95.7628341, 37.1983948]
+      "coord": [-95.76221329208563, 37.17762258983568]
     },
     "rm_min": [
       {
@@ -82683,6 +84510,24 @@
         "scope": ["city center / business district"],
         "land": ["all uses"],
         "date": "2022-02-01"
+      }
+    ]
+  },
+  "Mooreton, North Dakota, United States": {
+    "place": {
+      "name": "Mooreton",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "mooreton-north-dakota-united-states",
+      "pop": 177,
+      "coord": [-96.876192, 46.26857]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -87049,6 +88894,48 @@
       }
     ]
   },
+  "New Hanover County, North Carolina, United States": {
+    "place": {
+      "name": "New Hanover County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "new-hanover-county-north-carolina-united-states",
+      "pop": 225702,
+      "coord": [-77.86853817082883, 34.29015155077697]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["commercial"]
+      }
+    ]
+  },
+  "New Harmony, Utah, United States": {
+    "place": {
+      "name": "New Harmony",
+      "state": "Utah",
+      "country": "United States",
+      "type": "city",
+      "encoded": "new-harmony-utah-united-states",
+      "pop": 353,
+      "coord": [-113.309673, 37.4794243]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, all uses"
+        ]
+      }
+    ]
+  },
   "New Haven, Connecticut, United States": {
     "place": {
       "name": "New Haven",
@@ -88527,6 +90414,24 @@
         "scope": ["city center / business district"],
         "land": ["commercial"],
         "date": "2025-11-17"
+      }
+    ]
+  },
+  "Newton, Mississippi, United States": {
+    "place": {
+      "name": "Newton",
+      "state": "Mississippi",
+      "country": "United States",
+      "type": "city",
+      "encoded": "newton-mississippi-united-states",
+      "pop": 3195,
+      "coord": [-89.1631247997672, 32.32144879134154]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
       }
     ]
   },
@@ -92769,6 +94674,12 @@
       {
         "status": "adopted",
         "scope": ["citywide"],
+        "land": ["residential, all uses"],
+        "date": "2026-10-06"
+      },
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ],
@@ -94079,6 +95990,24 @@
       }
     ]
   },
+  "Otero County, New Mexico, United States": {
+    "place": {
+      "name": "Otero County",
+      "state": "New Mexico",
+      "country": "United States",
+      "type": "county",
+      "encoded": "otero-county-new-mexico-united-states",
+      "pop": 67839,
+      "coord": [-105.8063662, 32.5059533]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Otsego, Michigan, United States": {
     "place": {
       "name": "Otsego",
@@ -94290,6 +96219,24 @@
       }
     ],
     "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Overton County, Tennessee, United States": {
+    "place": {
+      "name": "Overton County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "overton-county-tennessee-united-states",
+      "pop": 22511,
+      "coord": [-85.286641, 36.3396292]
+    },
+    "rm_min": [
       {
         "status": "adopted",
         "scope": ["citywide"],
@@ -94728,6 +96675,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Oxford, Wisconsin, United States": {
+    "place": {
+      "name": "Oxford",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "oxford-wisconsin-united-states",
+      "pop": 537,
+      "coord": [-89.572636, 43.7813653]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -95479,6 +97444,24 @@
       }
     ]
   },
+  "Park Ridge, Wisconsin, United States": {
+    "place": {
+      "name": "Park Ridge",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "park-ridge-wisconsin-united-states",
+      "pop": 530,
+      "coord": [-89.5476313, 44.5223155]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Parker, Colorado, United States": {
     "place": {
       "name": "Parker",
@@ -95637,6 +97620,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Parkton, North Carolina, United States": {
+    "place": {
+      "name": "Parkton",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "parkton-north-carolina-united-states",
+      "pop": 504,
+      "coord": [-79.0116971, 34.9026635]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "other", "residential, all uses"]
       }
     ]
   },
@@ -96649,6 +98650,24 @@
       }
     ]
   },
+  "Pembina Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Pembina Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "pembina-rural-municipality-manitoba-canada",
+      "pop": 2406,
+      "coord": [-98.47167597035747, 49.162283808207036]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Pembroke, Georgia, United States": {
     "place": {
       "name": "Pembroke",
@@ -96696,6 +98715,24 @@
       "coord": [-75.2549025, 40.8687064]
     },
     "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Pender County, North Carolina, United States": {
+    "place": {
+      "name": "Pender County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "pender-county-north-carolina-united-states",
+      "pop": 60203,
+      "coord": [-77.8959525, 34.5294394]
+    },
+    "add_max": [
       {
         "status": "adopted",
         "scope": ["citywide"],
@@ -98035,6 +100072,24 @@
       }
     ]
   },
+  "Pierce County, North Dakota, United States": {
+    "place": {
+      "name": "Pierce County",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "county",
+      "encoded": "pierce-county-north-dakota-united-states",
+      "pop": 3990,
+      "coord": [-100.0625504, 48.1957108]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Pierce County, Washington, United States": {
     "place": {
       "name": "Pierce County",
@@ -98556,6 +100611,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Pipestone Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Pipestone Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "pipestone-rural-municipality-manitoba-canada",
+      "pop": 1422,
+      "coord": [-101.10753536321364, 49.66659571936545]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -101265,6 +103338,24 @@
       }
     ]
   },
+  "Price County, Wisconsin, United States": {
+    "place": {
+      "name": "Price County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "price-county-wisconsin-united-states",
+      "pop": 14054,
+      "coord": [-90.368792, 45.676627]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Priceville, Alabama, United States": {
     "place": {
       "name": "Priceville",
@@ -101931,6 +104022,24 @@
         "scope": ["city center / business district", "citywide"],
         "land": ["all uses"],
         "date": "2025-04-08"
+      }
+    ]
+  },
+  "Putnam County, Tennessee, United States": {
+    "place": {
+      "name": "Putnam County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "putnam-county-tennessee-united-states",
+      "pop": 79854,
+      "coord": [-85.4553784, 36.1379872]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -103791,6 +105900,24 @@
       }
     ]
   },
+  "Renville County, North Dakota, United States": {
+    "place": {
+      "name": "Renville County",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "county",
+      "encoded": "renville-county-north-dakota-united-states",
+      "pop": 2282,
+      "coord": [-101.7009103, 48.6579169]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Renville, Minnesota, United States": {
     "place": {
       "name": "Renville",
@@ -104110,6 +106237,24 @@
         "scope": ["citywide"],
         "land": ["commercial", "residential, multi-family"],
         "date": "2024-07-23"
+      }
+    ]
+  },
+  "Richfield, North Carolina, United States": {
+    "place": {
+      "name": "Richfield",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "richfield-north-carolina-united-states",
+      "pop": 582,
+      "coord": [-80.2578343, 35.4701406]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -104763,6 +106908,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Riding Mountain West Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Riding Mountain West Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "riding-mountain-west-rural-municipality-manitoba-canada",
+      "pop": 1442,
+      "coord": [-101.24868323403517, 50.96635014808933]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide", "main street / special"],
+        "land": ["all uses"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -105629,15 +107799,15 @@
       }
     ]
   },
-  "Roblin\tRural Municipality, Manitoba, Canada": {
+  "Roblin Rural Municipality, Manitoba, Canada": {
     "place": {
-      "name": "Roblin\tRural Municipality",
+      "name": "Roblin Rural Municipality",
       "state": "Manitoba",
       "country": "Canada",
       "type": "county",
       "encoded": "roblin-rural-municipality-manitoba-canada",
       "pop": 3089,
-      "coord": [-97.4203333, 49.8682525]
+      "coord": [-99.2731825064487, 49.108467845029296]
     },
     "reduce_min": [
       {
@@ -106486,6 +108656,24 @@
       }
     ]
   },
+  "Rocky Ridge, Utah, United States": {
+    "place": {
+      "name": "Rocky Ridge",
+      "state": "Utah",
+      "country": "United States",
+      "type": "city",
+      "encoded": "rocky-ridge-utah-united-states",
+      "pop": 901,
+      "coord": [-111.824287, 39.9331884]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Rocky River, Ohio, United States": {
     "place": {
       "name": "Rocky River",
@@ -106632,6 +108820,30 @@
         "status": "adopted",
         "scope": ["city center / business district", "citywide"],
         "land": ["all uses", "other", "residential, all uses"]
+      }
+    ]
+  },
+  "Roland Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Roland Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "roland-rural-municipality-manitoba-canada",
+      "pop": 1145,
+      "coord": [-97.93691646732827, 49.36588808170252]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density"
+        ]
       }
     ]
   },
@@ -107833,9 +110045,10 @@
     },
     "rm_min": [
       {
-        "status": "adopted",
+        "status": "repealed",
         "scope": ["city center / business district"],
-        "land": ["all uses"]
+        "land": ["all uses"],
+        "date": "2025-01-14"
       }
     ]
   },
@@ -107999,7 +110212,7 @@
       "type": "county",
       "encoded": "russell-binscarth-rural-municipality-manitoba-canada",
       "pop": 2596,
-      "coord": [-101.2095489, 50.7718965]
+      "coord": [-101.3675319394829, 50.73560915723726]
     },
     "rm_min": [
       {
@@ -109084,6 +111297,24 @@
       }
     ]
   },
+  "Salt Lake County, Utah, United States": {
+    "place": {
+      "name": "Salt Lake County",
+      "state": "Utah",
+      "country": "United States",
+      "type": "county",
+      "encoded": "salt-lake-county-utah-united-states",
+      "pop": 1185238,
+      "coord": [-111.9103124, 40.6632297]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Saltillo, Mississippi, United States": {
     "place": {
       "name": "Saltillo",
@@ -109105,6 +111336,24 @@
           "other",
           "residential, all uses"
         ]
+      }
+    ]
+  },
+  "Saluda, North Carolina, United States": {
+    "place": {
+      "name": "Saluda",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "saluda-north-carolina-united-states",
+      "pop": 631,
+      "coord": [-82.3492839, 35.2362264]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -110843,6 +113092,30 @@
         "scope": ["citywide"],
         "land": ["all uses"],
         "date": "2023-03-21"
+      }
+    ]
+  },
+  "Scotland County, North Carolina, United States": {
+    "place": {
+      "name": "Scotland County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "scotland-county-north-carolina-united-states",
+      "pop": 34174,
+      "coord": [-79.4903372, 34.8628902]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density"
+        ]
       }
     ]
   },
@@ -114249,6 +116522,31 @@
       }
     ]
   },
+  "Smith County, Tennessee, United States": {
+    "place": {
+      "name": "Smith County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "smith-county-tennessee-united-states",
+      "pop": 19904,
+      "coord": [-85.99399854625605, 36.249069992690764]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "Smithers, British Columbia, Canada": {
     "place": {
       "name": "Smithers",
@@ -116580,6 +118878,44 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Spencer, North Carolina, United States": {
+    "place": {
+      "name": "Spencer",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "spencer-north-carolina-united-states",
+      "pop": 3308,
+      "coord": [-80.4347596, 35.6920144]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": [
+          "all uses",
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -119115,6 +121451,24 @@
       }
     ]
   },
+  "Stanly County, North Carolina, United States": {
+    "place": {
+      "name": "Stanly County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "stanly-county-north-carolina-united-states",
+      "pop": 62504,
+      "coord": [-80.2391366, 35.3235477]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Stanstead, Quebec, Canada": {
     "place": {
       "name": "Stanstead",
@@ -119141,7 +121495,7 @@
       "type": "county",
       "encoded": "stanton-county-kansas-united-states",
       "pop": 2084,
-      "coord": [-101.7935648, 37.5691072]
+      "coord": [-101.82702812528808, 37.56698537163363]
     },
     "rm_min": [
       {
@@ -119763,6 +122117,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Stetsonville, Wisconsin, United States": {
+    "place": {
+      "name": "Stetsonville",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "stetsonville-wisconsin-united-states",
+      "pop": 563,
+      "coord": [-90.3148557, 45.0770386]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -120674,7 +123046,7 @@
       "type": "county",
       "encoded": "stuartburn-rural-municipality-manitoba-canada",
       "pop": 1731,
-      "coord": [-96.7636727, 49.1338403]
+      "coord": [-96.52928599472779, 49.09116330368536]
     },
     "reduce_min": [
       {
@@ -121235,6 +123607,24 @@
       }
     ]
   },
+  "Summit County, Utah, United States": {
+    "place": {
+      "name": "Summit County",
+      "state": "Utah",
+      "country": "United States",
+      "type": "county",
+      "encoded": "summit-county-utah-united-states",
+      "pop": 42357,
+      "coord": [-111.1233396, 40.8320852]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Summit, Illinois, United States": {
     "place": {
       "name": "Summit",
@@ -121506,6 +123896,24 @@
       }
     ]
   },
+  "Sundre, Alberta, Canada": {
+    "place": {
+      "name": "Sundre",
+      "state": "Alberta",
+      "country": "Canada",
+      "type": "city",
+      "encoded": "sundre-alberta-canada",
+      "pop": 2672,
+      "coord": [-114.6539162, 51.7942911]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses", "residential, multi-family"]
+      }
+    ]
+  },
   "Sundridge, Ontario, Canada": {
     "place": {
       "name": "Sundridge",
@@ -121637,6 +124045,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Superior (Village), Wisconsin, United States": {
+    "place": {
+      "name": "Superior (Village)",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "superior-village-wisconsin-united-states",
+      "pop": 677,
+      "coord": [-92.104358, 46.656885]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -122512,6 +124938,12 @@
         "status": "adopted",
         "scope": ["main street / special", "transit-oriented"],
         "land": ["all uses", "commercial", "residential, low-density"]
+      },
+      {
+        "status": "proposed",
+        "scope": ["citywide"],
+        "land": ["all uses"],
+        "date": "2026-12-01"
       }
     ]
   },
@@ -123078,6 +125510,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Taylor, Nebraska, United States": {
+    "place": {
+      "name": "Taylor",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "city",
+      "encoded": "taylor-nebraska-united-states",
+      "pop": 141,
+      "coord": [-99.3796861, 41.7712841]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -124074,7 +126524,7 @@
       "type": "county",
       "encoded": "thompson-rural-municipality-manitoba-canada",
       "pop": 1518,
-      "coord": [-97.3497256, 49.8726815]
+      "coord": [-98.25440197397786, 49.345361534722855]
     },
     "rm_min": [
       {
@@ -124471,6 +126921,24 @@
         "scope": ["citywide"],
         "land": ["all uses"],
         "date": "2022-12-13"
+      }
+    ]
+  },
+  "Tigerton, Wisconsin, United States": {
+    "place": {
+      "name": "Tigerton",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "tigerton-wisconsin-united-states",
+      "pop": 708,
+      "coord": [-89.0623847, 44.7404426]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "other"]
       }
     ]
   },
@@ -125169,6 +127637,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Topsail Beach, North Carolina, United States": {
+    "place": {
+      "name": "Topsail Beach",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "topsail-beach-north-carolina-united-states",
+      "pop": 461,
+      "coord": [-77.6305293, 34.3651685]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "other"]
       }
     ]
   },
@@ -126084,6 +128570,44 @@
       }
     ]
   },
+  "Troy, North Carolina, United States": {
+    "place": {
+      "name": "Troy",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "troy-north-carolina-united-states",
+      "pop": 2850,
+      "coord": [-79.8944901, 35.3584743]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": [
+          "all uses",
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "Troy, Ohio, United States": {
     "place": {
       "name": "Troy",
@@ -126576,6 +129100,24 @@
       }
     ]
   },
+  "Turkey, North Carolina, United States": {
+    "place": {
+      "name": "Turkey",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "turkey-north-carolina-united-states",
+      "pop": 213,
+      "coord": [-78.183049, 34.9923888]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Turner, Oregon, United States": {
     "place": {
       "name": "Turner",
@@ -126591,6 +129133,24 @@
         "status": "adopted",
         "scope": ["city center / business district", "citywide"],
         "land": ["commercial", "residential, low-density"]
+      }
+    ]
+  },
+  "Turtle Lake, North Dakota, United States": {
+    "place": {
+      "name": "Turtle Lake",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "turtle-lake-north-dakota-united-states",
+      "pop": 542,
+      "coord": [-100.890143, 47.519998]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -126802,9 +129362,9 @@
       }
     ]
   },
-  "Two Borders\tRural Municipality, Manitoba, Canada": {
+  "Two Borders Rural Municipality, Manitoba, Canada": {
     "place": {
-      "name": "Two Borders\tRural Municipality",
+      "name": "Two Borders Rural Municipality",
       "state": "Manitoba",
       "country": "Canada",
       "type": "county",
@@ -127300,6 +129860,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["commercial"]
+      }
+    ]
+  },
+  "Union County, North Carolina, United States": {
+    "place": {
+      "name": "Union County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "union-county-north-carolina-united-states",
+      "pop": 238267,
+      "coord": [-80.50152208883354, 34.95921771813249]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["commercial"]
       }
     ]
@@ -129669,6 +132247,24 @@
       }
     ]
   },
+  "Wagram, North Carolina, United States": {
+    "place": {
+      "name": "Wagram",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "wagram-north-carolina-united-states",
+      "pop": 615,
+      "coord": [-79.3661515, 34.8879397]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "other", "residential, all uses"]
+      }
+    ]
+  },
   "Wahoo, Nebraska, United States": {
     "place": {
       "name": "Wahoo",
@@ -130757,6 +133353,24 @@
       }
     ]
   },
+  "Warrens, Wisconsin, United States": {
+    "place": {
+      "name": "Warrens",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "warrens-wisconsin-united-states",
+      "pop": 544,
+      "coord": [-90.4998472, 44.1305762]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["other"]
+      }
+    ]
+  },
   "Warrensburg, Illinois, United States": {
     "place": {
       "name": "Warrensburg",
@@ -131225,6 +133839,31 @@
         "scope": ["main street / special"],
         "land": ["all uses"],
         "date": "2024-10-15"
+      }
+    ]
+  },
+  "Washington County, Tennessee, United States": {
+    "place": {
+      "name": "Washington County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "washington-county-tennessee-united-states",
+      "pop": 133001,
+      "coord": [-82.4911791, 36.2636501]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -132240,6 +134879,24 @@
       }
     ]
   },
+  "Waukesha County, Wisconsin, United States": {
+    "place": {
+      "name": "Waukesha County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "waukesha-county-wisconsin-united-states",
+      "pop": 406978,
+      "coord": [-88.3123889, 43.0622536]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "medical", "other"]
+      }
+    ]
+  },
   "Waukesha, Wisconsin, United States": {
     "place": {
       "name": "Waukesha",
@@ -132601,6 +135258,30 @@
         "status": "adopted",
         "scope": ["main street / special"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Wayne County, North Carolina, United States": {
+    "place": {
+      "name": "Wayne County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "wayne-county-north-carolina-united-states",
+      "pop": 117333,
+      "coord": [-78.01116985536567, 35.33692622998548]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -134563,7 +137244,7 @@
       "type": "county",
       "encoded": "west-st-paul-rural-municipality-manitoba-canada",
       "pop": 6682,
-      "coord": [-97.06267, 49.9857724]
+      "coord": [-97.0988074847908, 50.01013026248475]
     },
     "add_max": [
       {
@@ -134985,6 +137666,24 @@
       {
         "status": "adopted",
         "scope": ["main street / special"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Westlock County, Alberta, Canada": {
+    "place": {
+      "name": "Westlock County",
+      "state": "Alberta",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "westlock-county-alberta-canada",
+      "pop": 7186,
+      "coord": [-113.8513211, 54.2700377]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
         "land": ["all uses"]
       }
     ]
@@ -136415,6 +139114,24 @@
       }
     ]
   },
+  "Wildrose, North Dakota, United States": {
+    "place": {
+      "name": "Wildrose",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "wildrose-north-dakota-united-states",
+      "pop": 115,
+      "coord": [-103.184351, 48.630584]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Wildwood Crest, New Jersey, United States": {
     "place": {
       "name": "Wildwood Crest",
@@ -137146,6 +139863,24 @@
       }
     ]
   },
+  "Wilson County, North Carolina, United States": {
+    "place": {
+      "name": "Wilson County",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "county",
+      "encoded": "wilson-county-north-carolina-united-states",
+      "pop": 78784,
+      "coord": [-77.92082629980838, 35.67518009482772]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Wilson, North Carolina, United States": {
     "place": {
       "name": "Wilson",
@@ -137593,6 +140328,24 @@
       }
     ]
   },
+  "Wing, North Dakota, United States": {
+    "place": {
+      "name": "Wing",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "wing-north-dakota-united-states",
+      "pop": 132,
+      "coord": [-100.279002, 47.140824]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Wingate, North Carolina, United States": {
     "place": {
       "name": "Wingate",
@@ -137795,6 +140548,24 @@
         "scope": ["city center / business district", "citywide"],
         "land": ["all uses", "residential, all uses"],
         "date": "2024-05-06"
+      }
+    ]
+  },
+  "Winona, Mississippi, United States": {
+    "place": {
+      "name": "Winona",
+      "state": "Mississippi",
+      "country": "United States",
+      "type": "city",
+      "encoded": "winona-mississippi-united-states",
+      "pop": 4505,
+      "coord": [-89.7277222, 33.4822954]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -138368,6 +141139,24 @@
       }
     ]
   },
+  "Wood County, Wisconsin, United States": {
+    "place": {
+      "name": "Wood County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "wood-county-wisconsin-united-states",
+      "pop": 74207,
+      "coord": [-90.0199618, 44.4517617]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Wood Dale, Illinois, United States": {
     "place": {
       "name": "Wood Dale",
@@ -138792,6 +141581,24 @@
       }
     ]
   },
+  "Woodlands County, Alberta, Canada": {
+    "place": {
+      "name": "Woodlands County",
+      "state": "Alberta",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "woodlands-county-alberta-canada",
+      "pop": 4558,
+      "coord": [-115.2252675, 54.3558467]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Woodlawn, Ohio, United States": {
     "place": {
       "name": "Woodlawn",
@@ -139126,6 +141933,12 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial"]
+      },
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["commercial", "industrial", "medical", "other"],
+        "date": "2022-12-19"
       }
     ]
   },
@@ -140193,6 +143006,44 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other", "residential, low-density"]
+      }
+    ]
+  },
+  "Youngsville, North Carolina, United States": {
+    "place": {
+      "name": "Youngsville",
+      "state": "North Carolina",
+      "country": "United States",
+      "type": "city",
+      "encoded": "youngsville-north-carolina-united-states",
+      "pop": 2016,
+      "coord": [-78.4767034, 36.0247769]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": [
+          "all uses",
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
       }
     ]
   },
