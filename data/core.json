@@ -7020,6 +7020,24 @@
       }
     ]
   },
+  "Banner County, Nebraska, United States": {
+    "place": {
+      "name": "Banner County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "banner-county-nebraska-united-states",
+      "pop": 674,
+      "coord": [-103.69961504452341, 41.53229975165552]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Banner Elk, North Carolina, United States": {
     "place": {
       "name": "Banner Elk",
@@ -8305,6 +8323,31 @@
       }
     ]
   },
+  "Bayfield County, Wisconsin, United States": {
+    "place": {
+      "name": "Bayfield County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "bayfield-county-wisconsin-united-states",
+      "pop": 16220,
+      "coord": [-91.1983175, 46.4710241]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "Bayfield, Colorado, United States": {
     "place": {
       "name": "Bayfield",
@@ -9087,6 +9130,24 @@
         "status": "adopted",
         "scope": ["main street / special"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Belgrade, Maine, United States": {
+    "place": {
+      "name": "Belgrade",
+      "state": "Maine",
+      "country": "United States",
+      "type": "city",
+      "encoded": "belgrade-maine-united-states",
+      "pop": 3250,
+      "coord": [-69.833221, 44.447507]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
       }
     ]
   },
@@ -11370,6 +11431,24 @@
       }
     ]
   },
+  "Big Horn County, Wyoming, United States": {
+    "place": {
+      "name": "Big Horn County",
+      "state": "Wyoming",
+      "country": "United States",
+      "type": "county",
+      "encoded": "big-horn-county-wyoming-united-states",
+      "pop": 11521,
+      "coord": [-108.0024782, 44.4952545]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Big Lake, Minnesota, United States": {
     "place": {
       "name": "Big Lake",
@@ -11925,12 +12004,26 @@
       "pop": 73529,
       "coord": [-100.783739, 46.808327]
     },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ],
+        "date": "2026-10-01"
+      }
+    ],
     "reduce_min": [
       {
-        "status": "proposed",
+        "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"],
-        "date": "2017-02-28"
+        "date": "2026-10-01"
       }
     ],
     "rm_min": [
@@ -12258,6 +12351,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Blanchardville, Wisconsin, United States": {
+    "place": {
+      "name": "Blanchardville",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "blanchardville-wisconsin-united-states",
+      "pop": 807,
+      "coord": [-89.8622149, 42.81032]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, multi-family"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, multi-family"]
       }
     ]
   },
@@ -13833,6 +13951,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Box Butte County, Nebraska, United States": {
+    "place": {
+      "name": "Box Butte County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "box-butte-county-nebraska-united-states",
+      "pop": 10842,
+      "coord": [-103.0700157, 42.2130279]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -16383,6 +16526,24 @@
       }
     ]
   },
+  "Buchanan, Virginia, United States": {
+    "place": {
+      "name": "Buchanan",
+      "state": "Virginia",
+      "country": "United States",
+      "type": "city",
+      "encoded": "buchanan-virginia-united-states",
+      "pop": 1196,
+      "coord": [-79.68029577950456, 37.527429537133244]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Buckeye, Arizona, United States": {
     "place": {
       "name": "Buckeye",
@@ -16764,6 +16925,24 @@
         "scope": ["citywide"],
         "land": ["commercial"],
         "date": "2022-04"
+      }
+    ]
+  },
+  "Burleigh County, North Dakota, United States": {
+    "place": {
+      "name": "Burleigh County",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "county",
+      "encoded": "burleigh-county-north-dakota-united-states",
+      "pop": 98458,
+      "coord": [-100.5127667, 46.9498874]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -17374,6 +17553,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Butternut, Wisconsin, United States": {
+    "place": {
+      "name": "Butternut",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "butternut-wisconsin-united-states",
+      "pop": 366,
+      "coord": [-90.4935486, 46.0140355]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -19576,6 +19773,24 @@
       }
     ]
   },
+  "Carmel, Maine, United States": {
+    "place": {
+      "name": "Carmel",
+      "state": "Maine",
+      "country": "United States",
+      "type": "city",
+      "encoded": "carmel-maine-united-states",
+      "pop": 2867,
+      "coord": [-69.0511537, 44.7975688]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Carnation, Washington, United States": {
     "place": {
       "name": "Carnation",
@@ -20344,6 +20559,24 @@
       }
     ]
   },
+  "Cass County, North Dakota, United States": {
+    "place": {
+      "name": "Cass County",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "county",
+      "encoded": "cass-county-north-dakota-united-states",
+      "pop": 184525,
+      "coord": [-97.220631, 46.9241972]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Cassadaga, New York, United States": {
     "place": {
       "name": "Cassadaga",
@@ -20707,6 +20940,31 @@
       }
     ]
   },
+  "Cavalier, North Dakota, United States": {
+    "place": {
+      "name": "Cavalier",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "cavalier-north-dakota-united-states",
+      "pop": 1246,
+      "coord": [-97.6223862741642, 48.79379139636471]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "Cave City, Arkansas, United States": {
     "place": {
       "name": "Cave City",
@@ -20856,6 +21114,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Cedar County, Nebraska, United States": {
+    "place": {
+      "name": "Cedar County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "cedar-county-nebraska-united-states",
+      "pop": 8380,
+      "coord": [-97.2399373, 42.5947161]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -21070,6 +21346,24 @@
       "encoded": "Center_CO",
       "pop": 1929,
       "coord": [-106.108215, 37.7535441]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Center, North Dakota, United States": {
+    "place": {
+      "name": "Center",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "center-north-dakota-united-states",
+      "pop": 588,
+      "coord": [-101.299594, 47.116385]
     },
     "rm_min": [
       {
@@ -21497,6 +21791,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Ceredo, West Virginia, United States": {
+    "place": {
+      "name": "Ceredo",
+      "state": "West Virginia",
+      "country": "United States",
+      "type": "city",
+      "encoded": "ceredo-west-virginia-united-states",
+      "pop": 1408,
+      "coord": [-82.5586979, 38.3964816]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -22320,6 +22632,24 @@
       }
     ]
   },
+  "Chase County, Nebraska, United States": {
+    "place": {
+      "name": "Chase County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "chase-county-nebraska-united-states",
+      "pop": 3893,
+      "coord": [-101.71138233491264, 40.5217576]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Chaska, Minnesota, United States": {
     "place": {
       "name": "Chaska",
@@ -22867,6 +23197,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Cherry County, Nebraska, United States": {
+    "place": {
+      "name": "Cherry County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "cherry-county-nebraska-united-states",
+      "pop": 5455,
+      "coord": [-101.1503042, 42.5560174]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -25428,6 +25783,24 @@
       }
     ]
   },
+  "Clinton, Maine, United States": {
+    "place": {
+      "name": "Clinton",
+      "state": "Maine",
+      "country": "United States",
+      "type": "city",
+      "encoded": "clinton-maine-united-states",
+      "pop": 3370,
+      "coord": [-69.5028049, 44.6371378]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, low-density"]
+      }
+    ]
+  },
   "Clinton, Massachusetts, United States": {
     "place": {
       "name": "Clinton",
@@ -26091,6 +26464,31 @@
       }
     ]
   },
+  "Cochrane, Wisconsin, United States": {
+    "place": {
+      "name": "Cochrane",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "cochrane-wisconsin-united-states",
+      "pop": 423,
+      "coord": [-91.835157, 44.2274643]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Cody, Wyoming, United States": {
     "place": {
       "name": "Cody",
@@ -26404,6 +26802,24 @@
         "status": "adopted",
         "scope": ["transit-oriented"],
         "land": ["residential, multi-family"]
+      }
+    ]
+  },
+  "Coleman, Wisconsin, United States": {
+    "place": {
+      "name": "Coleman",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "coleman-wisconsin-united-states",
+      "pop": 726,
+      "coord": [-88.0342701, 45.0649843]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -29948,6 +30364,24 @@
       }
     ]
   },
+  "Crook County, Wyoming, United States": {
+    "place": {
+      "name": "Crook County",
+      "state": "Wyoming",
+      "country": "United States",
+      "type": "county",
+      "encoded": "crook-county-wyoming-united-states",
+      "pop": 7181,
+      "coord": [-104.5816096, 44.5746536]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Crooks, South Dakota, United States": {
     "place": {
       "name": "Crooks",
@@ -30912,6 +31346,24 @@
       }
     ]
   },
+  "Dane County, Wisconsin, United States": {
+    "place": {
+      "name": "Dane County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "dane-county-wisconsin-united-states",
+      "pop": 561504,
+      "coord": [-89.44581856847948, 43.0515372917588]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Dane, Wisconsin, United States": {
     "place": {
       "name": "Dane",
@@ -31488,6 +31940,31 @@
         "status": "adopted",
         "scope": ["city center / business district", "citywide"],
         "land": ["all uses", "commercial", "other", "residential, all uses"]
+      }
+    ]
+  },
+  "Dawes County, Nebraska, United States": {
+    "place": {
+      "name": "Dawes County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "dawes-county-nebraska-united-states",
+      "pop": 8199,
+      "coord": [-103.1216528, 42.71723]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -34914,6 +35391,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Dubois, Wyoming, United States": {
+    "place": {
+      "name": "Dubois",
+      "state": "Wyoming",
+      "country": "United States",
+      "type": "city",
+      "encoded": "dubois-wyoming-united-states",
+      "pop": 911,
+      "coord": [-109.6309651, 43.5336369]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -39555,6 +40057,24 @@
       }
     ]
   },
+  "Emmons County, North Dakota, United States": {
+    "place": {
+      "name": "Emmons County",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "county",
+      "encoded": "emmons-county-north-dakota-united-states",
+      "pop": 3301,
+      "coord": [-100.25326747228402, 46.227577287171854]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "medical", "other"]
+      }
+    ]
+  },
   "Emporia, Kansas, United States": {
     "place": {
       "name": "Emporia",
@@ -42050,6 +42570,24 @@
       }
     ]
   },
+  "Farmingdale, Maine, United States": {
+    "place": {
+      "name": "Farmingdale",
+      "state": "Maine",
+      "country": "United States",
+      "type": "city",
+      "encoded": "farmingdale-maine-united-states",
+      "pop": 2995,
+      "coord": [-69.7748127, 44.2580122]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, low-density"]
+      }
+    ]
+  },
   "Farmingdale, New Jersey, United States": {
     "place": {
       "name": "Farmingdale",
@@ -42293,6 +42831,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Fayette County, West Virginia, United States": {
+    "place": {
+      "name": "Fayette County",
+      "state": "West Virginia",
+      "country": "United States",
+      "type": "county",
+      "encoded": "fayette-county-west-virginia-united-states",
+      "pop": 40488,
+      "coord": [-81.0722238, 38.0331608]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -43669,6 +44225,24 @@
       }
     ]
   },
+  "Footville, Wisconsin, United States": {
+    "place": {
+      "name": "Footville",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "footville-wisconsin-united-states",
+      "pop": 772,
+      "coord": [-89.2109262, 42.6704893]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Ford City, Pennsylvania, United States": {
     "place": {
       "name": "Ford City",
@@ -43777,6 +44351,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Forest County, Wisconsin, United States": {
+    "place": {
+      "name": "Forest County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "forest-county-wisconsin-united-states",
+      "pop": 9179,
+      "coord": [-88.806738, 45.625108]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -45988,6 +46587,24 @@
       }
     ]
   },
+  "Fremont County, Wyoming, United States": {
+    "place": {
+      "name": "Fremont County",
+      "state": "Wyoming",
+      "country": "United States",
+      "type": "county",
+      "encoded": "fremont-county-wyoming-united-states",
+      "pop": 39234,
+      "coord": [-108.5772551, 43.0293336]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Fremont, California, United States": {
     "place": {
       "name": "Fremont",
@@ -46443,6 +47060,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses", "residential, multi-family"]
+      }
+    ]
+  },
+  "Fryeburg, Maine, United States": {
+    "place": {
+      "name": "Fryeburg",
+      "state": "Maine",
+      "country": "United States",
+      "type": "city",
+      "encoded": "fryeburg-maine-united-states",
+      "pop": 3369,
+      "coord": [-70.9810769, 44.0165424]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, low-density"]
       }
     ]
   },
@@ -47147,6 +47782,31 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Garden County, Nebraska, United States": {
+    "place": {
+      "name": "Garden County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "garden-county-nebraska-united-states",
+      "pop": 1874,
+      "coord": [-102.3392806, 41.6440533]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -49826,6 +50486,24 @@
       }
     ]
   },
+  "Goshen County, Wyoming, United States": {
+    "place": {
+      "name": "Goshen County",
+      "state": "Wyoming",
+      "country": "United States",
+      "type": "county",
+      "encoded": "goshen-county-wyoming-united-states",
+      "pop": 12498,
+      "coord": [-104.3541422, 42.0657096]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Goshen, Indiana, United States": {
     "place": {
       "name": "Goshen",
@@ -50529,6 +51207,24 @@
       }
     ]
   },
+  "Grandin, North Dakota, United States": {
+    "place": {
+      "name": "Grandin",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "grandin-north-dakota-united-states",
+      "pop": 186,
+      "coord": [-97.001473, 47.2369226]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "industrial", "medical", "other"]
+      }
+    ]
+  },
   "Grandview, Missouri, United States": {
     "place": {
       "name": "Grandview",
@@ -50679,11 +51375,12 @@
       "type": "city",
       "encoded": "GraniteQuarry_NC",
       "pop": 2984,
-      "coord": [-80.4467263, 35.6123617]
+      "coord": [-80.4467263, 35.6123617],
+      "repeal": true
     },
     "add_max": [
       {
-        "status": "adopted",
+        "status": "repealed",
         "scope": ["citywide"],
         "land": [
           "commercial",
@@ -50708,6 +51405,14 @@
           "residential, multi-family"
         ],
         "date": "2023-06-30"
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"],
+        "date": "2026-07-06"
       }
     ]
   },
@@ -51355,6 +52060,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Green Lake County, Wisconsin, United States": {
+    "place": {
+      "name": "Green Lake County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "green-lake-county-wisconsin-united-states",
+      "pop": 19018,
+      "coord": [-89.0402508, 43.7971612]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, multi-family"]
       }
     ]
   },
@@ -54122,6 +54845,24 @@
       }
     ]
   },
+  "Hancock, Wisconsin, United States": {
+    "place": {
+      "name": "Hancock",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "hancock-wisconsin-united-states",
+      "pop": 393,
+      "coord": [-89.523177, 44.133584]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, multi-family"]
+      }
+    ]
+  },
   "Hanksville, Utah, United States": {
     "place": {
       "name": "Hanksville",
@@ -55685,6 +56426,24 @@
       }
     ]
   },
+  "Hatley, Wisconsin, United States": {
+    "place": {
+      "name": "Hatley",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "hatley-wisconsin-united-states",
+      "pop": 648,
+      "coord": [-89.3387272, 44.8874704]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, multi-family"]
+      }
+    ]
+  },
   "Hattiesburg, Mississippi, United States": {
     "place": {
       "name": "Hattiesburg",
@@ -55931,6 +56690,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Hayes County, Nebraska, United States": {
+    "place": {
+      "name": "Hayes County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "hayes-county-nebraska-united-states",
+      "pop": 856,
+      "coord": [-101.0605971, 40.5335592]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -58038,6 +58815,24 @@
       }
     ]
   },
+  "Hitchcock County, Nebraska, United States": {
+    "place": {
+      "name": "Hitchcock County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "hitchcock-county-nebraska-united-states",
+      "pop": 2616,
+      "coord": [-101.0402585809724, 40.13845631378061]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Hixton, Wisconsin, United States": {
     "place": {
       "name": "Hixton",
@@ -58588,6 +59383,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Holt County, Nebraska, United States": {
+    "place": {
+      "name": "Holt County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "holt-county-nebraska-united-states",
+      "pop": 10127,
+      "coord": [-98.7540783, 42.4304452]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -65258,6 +66078,31 @@
       }
     ]
   },
+  "Kimball County, Nebraska, United States": {
+    "place": {
+      "name": "Kimball County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "kimball-county-nebraska-united-states",
+      "pop": 3434,
+      "coord": [-103.6997645, 41.1881305]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "Kimball, Nebraska, United States": {
     "place": {
       "name": "Kimball",
@@ -69264,6 +70109,31 @@
       }
     ]
   },
+  "Larimore, North Dakota, United States": {
+    "place": {
+      "name": "Larimore",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "larimore-north-dakota-united-states",
+      "pop": 1260,
+      "coord": [-97.6238516, 47.9047773]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "Larned, Kansas, United States": {
     "place": {
       "name": "Larned",
@@ -72210,6 +73080,24 @@
       }
     ]
   },
+  "Lingle, Wyoming, United States": {
+    "place": {
+      "name": "Lingle",
+      "state": "Wyoming",
+      "country": "United States",
+      "type": "city",
+      "encoded": "lingle-wyoming-united-states",
+      "pop": 403,
+      "coord": [-104.345508, 42.136354]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Lino Lakes, Minnesota, United States": {
     "place": {
       "name": "Lino Lakes",
@@ -72332,6 +73220,24 @@
       "coord": [-112.358124, 33.4933796]
     },
     "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Litchfield, Maine, United States": {
+    "place": {
+      "name": "Litchfield",
+      "state": "Maine",
+      "country": "United States",
+      "type": "city",
+      "encoded": "litchfield-maine-united-states",
+      "pop": 3586,
+      "coord": [-69.9465458, 44.1544363]
+    },
+    "add_max": [
       {
         "status": "adopted",
         "scope": ["citywide"],
@@ -74379,6 +75285,24 @@
       }
     ]
   },
+  "Lyndon Station, Wisconsin, United States": {
+    "place": {
+      "name": "Lyndon Station",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "lyndon-station-wisconsin-united-states",
+      "pop": 498,
+      "coord": [-89.9004665, 43.7117126]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "medical", "other"]
+      }
+    ]
+  },
   "Lyndon, Kansas, United States": {
     "place": {
       "name": "Lyndon",
@@ -75693,6 +76617,24 @@
         "status": "adopted",
         "scope": ["city center / business district", "main street / special"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Man, West Virginia, United States": {
+    "place": {
+      "name": "Man",
+      "state": "West Virginia",
+      "country": "United States",
+      "type": "city",
+      "encoded": "man-west-virginia-united-states",
+      "pop": 772,
+      "coord": [-81.8739423, 37.743736]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -77464,6 +78406,30 @@
       }
     ]
   },
+  "Marquette County, Wisconsin, United States": {
+    "place": {
+      "name": "Marquette County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "marquette-county-wisconsin-united-states",
+      "pop": 15592,
+      "coord": [-89.3926785, 43.8122244]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density"
+        ]
+      }
+    ]
+  },
   "Marquette, Iowa, United States": {
     "place": {
       "name": "Marquette",
@@ -77752,11 +78718,12 @@
       "type": "city",
       "encoded": "Marshville_NC",
       "pop": 2522,
-      "coord": [-80.3670085, 34.988486]
+      "coord": [-80.3670085, 34.988486],
+      "repeal": true
     },
     "add_max": [
       {
-        "status": "adopted",
+        "status": "repealed",
         "scope": ["citywide"],
         "land": [
           "commercial",
@@ -77779,6 +78746,14 @@
           "residential, all uses",
           "residential, multi-family"
         ]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"],
+        "date": "2026-07-06"
       }
     ]
   },
@@ -79106,6 +80081,31 @@
       }
     ]
   },
+  "McHenry County, North Dakota, United States": {
+    "place": {
+      "name": "McHenry County",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "county",
+      "encoded": "mchenry-county-north-dakota-united-states",
+      "pop": 5345,
+      "coord": [-100.65378, 48.1907427]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "McHenry, Illinois, United States": {
     "place": {
       "name": "McHenry",
@@ -79984,6 +80984,11 @@
           "other",
           "residential, all uses"
         ]
+      },
+      {
+        "status": "proposed",
+        "scope": ["citywide", "main street / special"],
+        "land": ["all uses", "residential, all uses"]
       }
     ],
     "rm_min": [
@@ -79992,6 +80997,12 @@
         "scope": ["city center / business district"],
         "land": ["all uses", "commercial", "other"],
         "date": "2024-08-20"
+      },
+      {
+        "status": "proposed",
+        "scope": ["main street / special"],
+        "land": ["all uses"],
+        "date": "2026"
       }
     ]
   },
@@ -82480,6 +83491,24 @@
       }
     ]
   },
+  "Mineral County, West Virginia, United States": {
+    "place": {
+      "name": "Mineral County",
+      "state": "West Virginia",
+      "country": "United States",
+      "type": "county",
+      "encoded": "mineral-county-west-virginia-united-states",
+      "pop": 26938,
+      "coord": [-78.9416922, 39.3839905]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Mineral Point, Wisconsin, United States": {
     "place": {
       "name": "Mineral Point",
@@ -84905,6 +85934,24 @@
       }
     ]
   },
+  "Morrill County, Nebraska, United States": {
+    "place": {
+      "name": "Morrill County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "morrill-county-nebraska-united-states",
+      "pop": 4555,
+      "coord": [-103.0100258, 41.683432]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Morrilton, Arkansas, United States": {
     "place": {
       "name": "Morrilton",
@@ -85454,6 +86501,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["commercial", "medical", "other", "residential, all uses"]
+      }
+    ]
+  },
+  "Mossey River Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Mossey River Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "mossey-river-rural-municipality-manitoba-canada",
+      "pop": 1450,
+      "coord": [-99.97298894651678, 51.69797956238928]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -87064,6 +88129,30 @@
       }
     ]
   },
+  "Muscoda, Wisconsin, United States": {
+    "place": {
+      "name": "Muscoda",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "muscoda-wisconsin-united-states",
+      "pop": 1307,
+      "coord": [-90.4430489, 43.1853502]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density"
+        ]
+      }
+    ]
+  },
   "Muskegon Charter Township, Michigan, United States": {
     "place": {
       "name": "Muskegon Charter Township",
@@ -87716,6 +88805,13 @@
       {
         "status": "adopted",
         "scope": ["city center / business district", "main street / special"],
+        "land": ["all uses"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ],
@@ -93905,6 +95001,24 @@
       }
     ]
   },
+  "Oceana, West Virginia, United States": {
+    "place": {
+      "name": "Oceana",
+      "state": "West Virginia",
+      "country": "United States",
+      "type": "city",
+      "encoded": "oceana-west-virginia-united-states",
+      "pop": 1449,
+      "coord": [-81.623752, 37.6920026]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Oceanport, New Jersey, United States": {
     "place": {
       "name": "Oceanport",
@@ -94816,6 +95930,24 @@
       {
         "status": "adopted",
         "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Oneida County, Wisconsin, United States": {
+    "place": {
+      "name": "Oneida County",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "county",
+      "encoded": "oneida-county-wisconsin-united-states",
+      "pop": 37845,
+      "coord": [-89.4779558, 45.6879163]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
         "land": ["all uses"]
       }
     ]
@@ -97462,6 +98594,30 @@
       }
     ]
   },
+  "Park River, North Dakota, United States": {
+    "place": {
+      "name": "Park River",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "park-river-north-dakota-united-states",
+      "pop": 1424,
+      "coord": [-97.7411999, 48.3986043]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density"
+        ]
+      }
+    ]
+  },
   "Parker, Colorado, United States": {
     "place": {
       "name": "Parker",
@@ -97818,6 +98974,24 @@
       }
     ]
   },
+  "Parsons, West Virginia, United States": {
+    "place": {
+      "name": "Parsons",
+      "state": "West Virginia",
+      "country": "United States",
+      "type": "city",
+      "encoded": "parsons-west-virginia-united-states",
+      "pop": 1327,
+      "coord": [-79.6809332, 39.0968695]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Pasadena, California, United States": {
     "place": {
       "name": "Pasadena",
@@ -98125,6 +99299,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Pawnee County, Nebraska, United States": {
+    "place": {
+      "name": "Pawnee County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "pawnee-county-nebraska-united-states",
+      "pop": 2544,
+      "coord": [-96.2629022, 40.1223248]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -98668,6 +99860,24 @@
       }
     ]
   },
+  "Pembina, North Dakota, United States": {
+    "place": {
+      "name": "Pembina",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "pembina-north-dakota-united-states",
+      "pop": 512,
+      "coord": [-97.24750574335795, 48.9678663799765]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Pembroke, Georgia, United States": {
     "place": {
       "name": "Pembroke",
@@ -99187,6 +100397,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["commercial", "industrial", "medical", "other"]
+      }
+    ]
+  },
+  "Perkins County, Nebraska, United States": {
+    "place": {
+      "name": "Perkins County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "perkins-county-nebraska-united-states",
+      "pop": 2858,
+      "coord": [-101.6522162, 40.8501242]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -100584,6 +101812,30 @@
       }
     ]
   },
+  "Piney Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Piney Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "piney-rural-municipality-manitoba-canada",
+      "pop": 1843,
+      "coord": [-95.9789109, 49.0747053]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density"
+        ]
+      }
+    ]
+  },
   "Pinson, Alabama, United States": {
     "place": {
       "name": "Pinson",
@@ -100894,6 +102146,30 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Plain, Wisconsin, United States": {
+    "place": {
+      "name": "Plain",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "plain-wisconsin-united-states",
+      "pop": 749,
+      "coord": [-90.0437354, 43.2788776]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density"
+        ]
       }
     ]
   },
@@ -103629,6 +104905,24 @@
       }
     ]
   },
+  "Princeton, Wisconsin, United States": {
+    "place": {
+      "name": "Princeton",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "princeton-wisconsin-united-states",
+      "pop": 1267,
+      "coord": [-89.1301893, 43.8501519]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, multi-family"]
+      }
+    ]
+  },
   "Princeville, Illinois, United States": {
     "place": {
       "name": "Princeville",
@@ -105567,6 +106861,24 @@
       }
     ]
   },
+  "Reedsville, West Virginia, United States": {
+    "place": {
+      "name": "Reedsville",
+      "state": "West Virginia",
+      "country": "United States",
+      "type": "city",
+      "encoded": "reedsville-west-virginia-united-states",
+      "pop": 530,
+      "coord": [-79.7983924, 39.5106408]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Reeseville, Wisconsin, United States": {
     "place": {
       "name": "Reeseville",
@@ -106629,6 +107941,24 @@
           "other",
           "residential, multi-family"
         ]
+      }
+    ]
+  },
+  "Richmond, Maine, United States": {
+    "place": {
+      "name": "Richmond",
+      "state": "Maine",
+      "country": "United States",
+      "type": "city",
+      "encoded": "richmond-maine-united-states",
+      "pop": 3522,
+      "coord": [-69.8010647, 44.0878744]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, low-density"]
       }
     ]
   },
@@ -111064,6 +112394,24 @@
       }
     ]
   },
+  "Saline County, Nebraska, United States": {
+    "place": {
+      "name": "Saline County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "saline-county-nebraska-united-states",
+      "pop": 14292,
+      "coord": [-97.175536, 40.5079612]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Saline, Michigan, United States": {
     "place": {
       "name": "Saline",
@@ -114708,6 +116056,30 @@
       }
     ]
   },
+  "Shelby County, Tennessee, United States": {
+    "place": {
+      "name": "Shelby County",
+      "state": "Tennessee",
+      "country": "United States",
+      "type": "county",
+      "encoded": "shelby-county-tennessee-united-states",
+      "pop": 929744,
+      "coord": [-89.86259523707216, 35.13561599937138]
+    },
+    "reduce_min": [
+      {
+        "status": "proposed",
+        "scope": ["citywide"],
+        "land": ["all uses"],
+        "date": "2026"
+      },
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Shelby, Iowa, United States": {
     "place": {
       "name": "Shelby",
@@ -115019,6 +116391,24 @@
         "scope": ["citywide"],
         "land": ["all uses"],
         "date": "2025-04-08"
+      }
+    ]
+  },
+  "Sheridan County, Nebraska, United States": {
+    "place": {
+      "name": "Sheridan County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "sheridan-county-nebraska-united-states",
+      "pop": 5127,
+      "coord": [-102.4089285, 42.4542885]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -116095,6 +117485,31 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Sioux County, Nebraska, United States": {
+    "place": {
+      "name": "Sioux County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "sioux-county-nebraska-united-states",
+      "pop": 1135,
+      "coord": [-103.7745337, 42.5055628]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
       }
     ]
   },
@@ -121214,6 +122629,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Stafford County, Virginia, United States": {
+    "place": {
+      "name": "Stafford County",
+      "state": "Virginia",
+      "country": "United States",
+      "type": "county",
+      "encoded": "stafford-county-virginia-united-states",
+      "pop": 156927,
+      "coord": [-77.4579783, 38.4167265]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -126586,6 +128019,24 @@
       }
     ]
   },
+  "Thompson, North Dakota, United States": {
+    "place": {
+      "name": "Thompson",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "city",
+      "encoded": "thompson-north-dakota-united-states",
+      "pop": 1101,
+      "coord": [-97.109805, 47.7735899]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "medical", "other"]
+      }
+    ]
+  },
   "Thornapple Township, Michigan, United States": {
     "place": {
       "name": "Thornapple Township",
@@ -130547,6 +131998,24 @@
       }
     ]
   },
+  "Valley County, Nebraska, United States": {
+    "place": {
+      "name": "Valley County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "valley-county-nebraska-united-states",
+      "pop": 4059,
+      "coord": [-98.9805484, 41.5595723]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Valley Falls, Kansas, United States": {
     "place": {
       "name": "Valley Falls",
@@ -133077,6 +134546,24 @@
       }
     ]
   },
+  "Ward County, North Dakota, United States": {
+    "place": {
+      "name": "Ward County",
+      "state": "North Dakota",
+      "country": "United States",
+      "type": "county",
+      "encoded": "ward-county-north-dakota-united-states",
+      "pop": 69919,
+      "coord": [-101.6242607, 48.2488309]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Ward, Arkansas, United States": {
     "place": {
       "name": "Ward",
@@ -133350,6 +134837,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Warren, Vermont, United States": {
+    "place": {
+      "name": "Warren",
+      "state": "Vermont",
+      "country": "United States",
+      "type": "city",
+      "encoded": "warren-vermont-united-states",
+      "pop": 1977,
+      "coord": [-72.8555364, 44.1139265]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -135025,6 +136530,24 @@
       }
     ]
   },
+  "Wausaukee, Wisconsin, United States": {
+    "place": {
+      "name": "Wausaukee",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "wausaukee-wisconsin-united-states",
+      "pop": 596,
+      "coord": [-87.9526082, 45.3760926]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, multi-family"]
+      }
+    ]
+  },
   "Wauseon, Ohio, United States": {
     "place": {
       "name": "Wauseon",
@@ -135258,6 +136781,24 @@
         "status": "adopted",
         "scope": ["main street / special"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "Wayne County, Nebraska, United States": {
+    "place": {
+      "name": "Wayne County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "wayne-county-nebraska-united-states",
+      "pop": 9697,
+      "coord": [-97.14775985147573, 42.20449516377462]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -135591,6 +137132,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Webster County, Nebraska, United States": {
+    "place": {
+      "name": "Webster County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "webster-county-nebraska-united-states",
+      "pop": 3411,
+      "coord": [-98.5260923, 40.1677552]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -140479,12 +142038,24 @@
       "pop": 749534,
       "coord": [-97.1384584, 49.8955367]
     },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide", "transit-oriented"],
+        "land": ["all uses", "residential, low-density"]
+      }
+    ],
     "reduce_min": [
       {
         "status": "adopted",
         "scope": ["citywide", "main street / special"],
         "land": ["all uses", "residential, multi-family"],
         "date": "2008"
+      },
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ],
     "rm_min": [
@@ -142600,6 +144171,31 @@
       }
     ]
   },
+  "Yellowhead Rural Municipality, Manitoba, Canada": {
+    "place": {
+      "name": "Yellowhead Rural Municipality",
+      "state": "Manitoba",
+      "country": "Canada",
+      "type": "county",
+      "encoded": "yellowhead-rural-municipality-manitoba-canada",
+      "pop": 1841,
+      "coord": [-100.50823740308361, 50.46532247898595]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, low-density",
+          "residential, multi-family"
+        ]
+      }
+    ]
+  },
   "Yellowknife, Northwest Territories, Canada": {
     "place": {
       "name": "Yellowknife",
@@ -142725,6 +144321,24 @@
         "status": "adopted",
         "scope": ["main street / special"],
         "land": ["commercial"]
+      }
+    ]
+  },
+  "York County, Nebraska, United States": {
+    "place": {
+      "name": "York County",
+      "state": "Nebraska",
+      "country": "United States",
+      "type": "county",
+      "encoded": "york-county-nebraska-united-states",
+      "pop": 14125,
+      "coord": [-97.5768835560748, 40.82489469160628]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
