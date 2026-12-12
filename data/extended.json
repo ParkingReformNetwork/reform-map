@@ -14086,6 +14086,30 @@
       }
     ]
   },
+  "Banner County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Banner County has no zoning or parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18086,
+            "description": "Banner County FAQs",
+            "url": "https://bannercountyne.gov/government/faqs",
+            "notes": null,
+            "attachments": [],
+            "screenshots": [
+              {
+                "fileName": "banner-county-nebraska-united-states-screenshot.png",
+                "directusId": "e68672bd-3f3d-48f1-913a-763280bf4595"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Banner Elk, North Carolina, United States": {
     "add_max": [
       {
@@ -16431,6 +16455,30 @@
       }
     ]
   },
+  "Bayfield County, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to campgrounds and mobile homes.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18122,
+            "description": "Bayfield Zoning Code",
+            "url": "https://bayfieldcounty.wi.gov/DocumentCenter/View/17587/ZONING-SECTION-13-Article-B-Sec-13-1-20-thru-13-1-39-doc-Revised-7-30-2024-General-Provisions",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "bayfield-county-wisconsin-united-states-attachment.pdf",
+                "directusId": "51428142-381f-4e6a-8d6e-8d4c4c6096fc"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Bayfield, Colorado, United States": {
     "reduce_min": [
       {
@@ -18004,6 +18052,35 @@
               {
                 "fileName": "belfast-maine-united-states-remove-min-screenshot2.jpg",
                 "directusId": "6b171fb1-6b9b-4743-b711-f50aea987d37"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Belgrade, Maine, United States": {
+    "reduce_min": [
+      {
+        "summary": "Commercial uses in the Belgrade Lakes Village may pay a fee in lieu of parking.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["in-lieu fees"],
+        "citations": [
+          {
+            "id": 18096,
+            "description": "Belgrade Commercial Development Review Ordinance",
+            "url": "https://www.townofbelgrade.com/sites/g/files/vyhlif2791/f/pages/2022_cdr_final_-_amended_11-08-2022.pdf",
+            "notes": "9.5.b.\nPage 31",
+            "attachments": [
+              {
+                "fileName": "belgrade-maine-united-states-attachment.pdf",
+                "directusId": "e9d0af92-2736-4ab7-a074-98bdae7a5c9e"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "belgrade-maine-united-states-screenshot.png",
+                "directusId": "c6bc872b-edb0-4a55-87fd-3cb870dca1c7"
               }
             ]
           }
@@ -22327,6 +22404,30 @@
       }
     ]
   },
+  "Big Horn County, Wyoming, United States": {
+    "rm_min": [
+      {
+        "summary": "Big Horn County has no zoning or parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18105,
+            "description": "Big Horn County Zoning",
+            "url": "https://www.bighorncountywy.gov/departments/land-planning/planning-zoning",
+            "notes": null,
+            "attachments": [],
+            "screenshots": [
+              {
+                "fileName": "big-horn-county-wyoming-united-states-screenshot.png",
+                "directusId": "c6658858-d0ba-48e7-a08a-50c1fd36c5a1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Big Lake, Minnesota, United States": {
     "add_max": [
       {
@@ -23518,27 +23619,67 @@
     ]
   },
   "Bismarck, North Dakota, United States": {
-    "reduce_min": [
+    "add_max": [
       {
-        "summary": "The 2017 Infill and Redevelopment Plan recommended parking reductions for on-street parking, transit access, or bike parking.",
+        "summary": "Parking maximums apply to most multi-family and nonresidential uses since 2026.",
         "reporter": "Samuel Deetz",
-        "requirements": ["bike parking", "frequent transit", "other"],
+        "requirements": ["by right"],
         "citations": [
           {
-            "id": 15066,
-            "description": "Bismarck Infill and Redevelopment Plan",
-            "url": "https://www.bismarcknd.gov/DocumentCenter/View/27981/2017---Infill-and-Redevelopment-Plan",
-            "notes": "Page 43",
+            "id": 18069,
+            "description": "Bismarck Land Development Code",
+            "url": "https://www.bismarcknd.gov/DocumentCenter/View/55775/Land-Development-Code?bidId=",
+            "notes": "Table 14-13-1\nPages 195-196",
             "attachments": [
               {
-                "fileName": "bismarck-north-dakota-united-states-reduce-min-attachment.pdf",
-                "directusId": "e82d4ac9-2701-440a-b227-d57df7164cb3"
+                "fileName": "bismarck-north-dakota-united-states-add-max-attachment.pdf",
+                "directusId": "106a2cf7-183c-48e9-bdfa-fc22c2afa429"
               }
             ],
             "screenshots": [
               {
-                "fileName": "bismarck-north-dakota-united-states-reduce-min-screenshot.png",
-                "directusId": "1fce3a80-2283-4cc9-b6a1-7ecb40c5bde0"
+                "fileName": "bismarck-north-dakota-united-states-add-max-screenshot.png",
+                "directusId": "062c7bd6-fe8d-40cd-8968-ba13addd573f"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "summary": "Since 2026, on-street parking may count towards parking requirements and requirements may be further reduced through bike parking, transit proximity, or transportation demand management.",
+        "reporter": "Samuel Deetz",
+        "requirements": [
+          "bike parking",
+          "frequent transit",
+          "other",
+          "transportation demand management"
+        ],
+        "citations": [
+          {
+            "id": 18068,
+            "description": "Bismarck Land Development Code",
+            "url": "https://www.bismarcknd.gov/DocumentCenter/View/55775/Land-Development-Code?bidId=",
+            "notes": "14-13-04.1.;\n14-13-08.3.;\nPages 192, 197-198",
+            "attachments": [
+              {
+                "fileName": "bismarck-north-dakota-united-states-reduce-min-attachment.pdf",
+                "directusId": "20abaabb-78e4-4e4a-9c2a-ef5e2a2be918"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "bismarck-north-dakota-united-states-reduce-min-screenshot1.png",
+                "directusId": "79b07575-4204-4a3a-99e1-79173d322a0e"
+              },
+              {
+                "fileName": "bismarck-north-dakota-united-states-reduce-min-screenshot2.png",
+                "directusId": "c44915eb-4505-48eb-8340-fb9b9db7bb30"
+              },
+              {
+                "fileName": "bismarck-north-dakota-united-states-reduce-min-screenshot3.png",
+                "directusId": "2662ad8e-5ef5-4435-bacc-551d73100503"
               }
             ]
           }
@@ -23553,19 +23694,37 @@
         "citations": [
           {
             "id": 8306,
-            "description": "City Code",
+            "description": "Bismarck City Code (Former)",
             "url": "https://www.bismarcknd.gov/DocumentCenter/View/1962/Title-14---Zoning?bidId=",
             "notes": "14-04-21.1 DC Downtown Core District. Part 5",
             "attachments": [
               {
-                "fileName": "bismarck-north-dakota-united-states-remove-min-attachment.pdf",
+                "fileName": "bismarck-north-dakota-united-states-remove-min-citation1-attachment.pdf",
                 "directusId": "4ca01c97-52c0-47ff-978a-600cc8d15cda"
               }
             ],
             "screenshots": [
               {
-                "fileName": "bismarck-north-dakota-united-states-remove-min-screenshot.png",
+                "fileName": "bismarck-north-dakota-united-states-remove-min-citation1-screenshot.png",
                 "directusId": "26b068f5-b847-4aac-b936-7ce9e1c2aff7"
+              }
+            ]
+          },
+          {
+            "id": 18067,
+            "description": "Bismarck Land Development Code",
+            "url": "https://www.bismarcknd.gov/DocumentCenter/View/55775/Land-Development-Code?bidId=",
+            "notes": "14-13-03.1.\nPage 192",
+            "attachments": [
+              {
+                "fileName": "bismarck-north-dakota-united-states-remove-min-citation2-attachment.pdf",
+                "directusId": "8c2c22b8-2c7e-4047-be64-41b95bcbcb31"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "bismarck-north-dakota-united-states-remove-min-citation2-screenshot.png",
+                "directusId": "acd2b658-9bbc-47cd-93ae-e75169b8844d"
               }
             ]
           }
@@ -24163,6 +24322,62 @@
               {
                 "fileName": "blaine-washington-united-states-remove-min-screenshot.png",
                 "directusId": "eed62a04-f666-49fb-b20e-6fe2cdd25c81"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Blanchardville, Wisconsin, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums apply to multi-family uses.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18134,
+            "description": "Blanchardville Zoning Code",
+            "url": "https://ecode360.com/45515881",
+            "notes": "§ 520-35F",
+            "attachments": [
+              {
+                "fileName": "blanchardville-wisconsin-united-states-add-max-attachment.pdf",
+                "directusId": "c18c2cdf-90da-4210-b436-da0d06013f80"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "blanchardville-wisconsin-united-states-add-max-screenshot.png",
+                "directusId": "46351ada-ca9e-49b2-a535-74a36751091b"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "summary": "Multi-family uses are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18135,
+            "description": "Blanchardville Zoning Code",
+            "url": "https://ecode360.com/45515881",
+            "notes": "§ 520-35F",
+            "attachments": [
+              {
+                "fileName": "blanchardville-wisconsin-united-states-remove-min-attachment.pdf",
+                "directusId": "21c7cb4a-f80a-4b44-8d1d-51b1d9772e74"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "blanchardville-wisconsin-united-states-remove-min-screenshot.png",
+                "directusId": "8113c6c9-d333-4b81-bdb3-bf2f62f74dda"
               }
             ]
           }
@@ -27456,6 +27671,30 @@
                 "directusId": "29756e71-f209-4004-af3e-676501e57cbb"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Box Butte County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to home occupations.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18087,
+            "description": "Box Butte County Zoning Code",
+            "url": "https://boxbuttecountyne.gov/wp-content/uploads/sites/36/2025/06/zoning_regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "box-butte-county-nebraska-united-states-attachment.pdf",
+                "directusId": "82351d72-e695-4a3c-ab00-7e4a4c04aa43"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -32525,6 +32764,30 @@
       }
     ]
   },
+  "Buchanan, Virginia, United States": {
+    "rm_min": [
+      {
+        "summary": "The TR Trade District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18102,
+            "description": "Buchanan Zoning Code",
+            "url": "https://library.municode.com/va/buchanan/codes/code_of_ordinances?nodeId=APXAZOOR_ARTIIDIRE_S207RADI",
+            "notes": "Sec. 207.",
+            "attachments": [
+              {
+                "fileName": "buchanan-virginia-united-states-attachment.pdf",
+                "directusId": "273d291c-b2b2-40b6-9265-352dc678ae8a"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Buckeye, Arizona, United States": {
     "reduce_min": [
       {
@@ -33194,6 +33457,108 @@
                 "directusId": "06036380-4f0e-4ded-80db-876d8f8c5434"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Burleigh County, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Apple Creek, Cromwell, Ecklund, Esthersville, Naughton, Morton, and Painted Woods townships are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18023,
+            "description": "Apple Creek Township Zoning Code",
+            "url": "https://www.burleigh.gov/media/h5yjuz5z/apple-creek-township-june-2011.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "burleigh-county-north-dakota-united-states-citation1-attachment.pdf",
+                "directusId": "f118afb9-52cf-49a8-893f-a55653436006"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18024,
+            "description": "Cromwell Township Zoning Code",
+            "url": "https://www.burleigh.gov/media/chzbawpd/cromwell-township-zoning-ordinance.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "burleigh-county-north-dakota-united-states-citation2-attachment.pdf",
+                "directusId": "4484171a-2d90-440c-adbf-3c54dcb19f5f"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18025,
+            "description": "Ecklund Township Zoning Code",
+            "url": "https://www.burleigh.gov/media/dejmozmb/ecklund-township-zoning-ordinance.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "burleigh-county-north-dakota-united-states-citation3-attachment.pdf",
+                "directusId": "a0561960-7571-4dc0-b693-b7a1b84843d0"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18026,
+            "description": "Estherville Township Zoning Code",
+            "url": "https://www.burleigh.gov/media/smak0c1y/esterville-township-zoning-ordinance.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "burleigh-county-north-dakota-united-states-citation4-attachment.pdf",
+                "directusId": "82a4fc57-98dd-40fd-a449-91fa6548b625"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18027,
+            "description": "Naughton Township Zoning Code",
+            "url": "https://www.burleigh.gov/media/nf3ja0jm/naughton-township-zoning-ordinance.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "burleigh-county-north-dakota-united-states-citation5-attachment.pdf",
+                "directusId": "b552370c-6a8c-4eee-978c-5c0696d9b7d1"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18028,
+            "description": "Morton Township Zoning Code",
+            "url": "https://www.burleigh.gov/media/4zaf2o1w/morton-township-ordinance.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "burleigh-county-north-dakota-united-states-citation6-attachment.pdf",
+                "directusId": "99c48f97-bd2f-4f3a-a259-4ce0a661015c"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18029,
+            "description": "Painted Woods Township Zoning Code",
+            "url": "https://www.burleigh.gov/media/l5mjj2wr/painted-woods-township-zoning-ordinance.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "burleigh-county-north-dakota-united-states-citation7-attachment.pdf",
+                "directusId": "fe6dcdda-d535-4007-a3d5-492d729771ad"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -34464,6 +34829,30 @@
                 "directusId": "faf7e0ce-cff0-4a1d-9a3a-35f53d9acc39"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Butternut, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "The Business District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18124,
+            "description": "Butternut Zoning Code",
+            "url": "http://www.butternutwi.com/PDF/ORDINANCE%20BOOK.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "butternut-wisconsin-united-states-attachment.pdf",
+                "directusId": "22a64230-dd39-4fee-81df-8fe5de728d68"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -38707,6 +39096,30 @@
       }
     ]
   },
+  "Carmel, Maine, United States": {
+    "rm_min": [
+      {
+        "summary": "Carmel has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18094,
+            "description": "Carmel Land Use and Zoning Ordinance",
+            "url": "https://townofcarmel.org/vertical/sites/%7BD1EF89BD-66BA-4656-9721-62E4F9C122DD%7D/uploads/Carmel_Land_Use_Ordinance_Amended_11-18-24.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "carmel-maine-united-states-attachment.pdf",
+                "directusId": "7ba30902-ce18-4972-9af1-75822454d904"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Carnation, Washington, United States": {
     "rm_min": [
       {
@@ -40108,6 +40521,329 @@
       }
     ]
   },
+  "Cass County, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Addison, Amenia, Ayr, Barnes, Bell, Buffalo, Casselton, Clifton, Cornell, Dows, Durbin, Eldred, Gunkel, Highland, Howes, Kinyon, Lake, Leonard, Maple River, Pontiac, Raymond, Rich, Watson, and Wiser townships are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18042,
+            "description": "Addison Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4801/639132285384370000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation1-attachment.pdf",
+                "directusId": "cafa92d5-8c91-4a0a-b84e-c4019e0d524e"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18043,
+            "description": "Amenia Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4803/636403066350900000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation2-attachment.pdf",
+                "directusId": "8798b498-7ac9-4e2f-b8a0-6319d70bfb64"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18044,
+            "description": "Ayr Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4807/636403067062770000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation3-attachment.pdf",
+                "directusId": "3587900b-7e14-49fe-822b-a2257ebc9277"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18045,
+            "description": "Barnes Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4809/636403070360800000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation4-attachment.pdf",
+                "directusId": "d23b9c1f-3e40-47d1-ad37-7216819b6b22"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18046,
+            "description": "Bell Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4811/636403070717070000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation5-attachment.pdf",
+                "directusId": "310133be-4f0d-440f-bcbe-fa7675eed1a6"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18047,
+            "description": "Buffalo Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4916/636425361843230000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation6-attachment.pdf",
+                "directusId": "bcce806b-b586-4f49-b438-4d854ef35457"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18048,
+            "description": "Casselton Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4815/636403071830070000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation7-attachment.pdf",
+                "directusId": "3a4269d8-4221-43b5-9a93-bc1f3ee9969d"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18049,
+            "description": "Clifton Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4817/636403072349930000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation8-attachment.pdf",
+                "directusId": "eb403916-fa9d-4b9f-aa20-d6b0d2729074"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18050,
+            "description": "Cornell Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4819/636403073249470000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation9-attachment.pdf",
+                "directusId": "0dbd0f8c-64bb-4d92-a9f7-ad698e0ea222"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18051,
+            "description": "Dows Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4821/636403073725430000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation10-attachment.pdf",
+                "directusId": "f027f58e-913b-4472-93c1-63cf197b78ba"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18052,
+            "description": "Durbin Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4823/636403074187600000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation11-attachment.pdf",
+                "directusId": "966e312b-b908-4fdb-9df4-7f16b1beeff9"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18053,
+            "description": "Eldred Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4825/636403074571230000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation12-attachment.pdf",
+                "directusId": "bab434cf-c5d9-44e5-b58b-6743c645bfc0"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18054,
+            "description": "Gunkel Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4831/636403075994070000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation13-attachment.pdf",
+                "directusId": "ea0931f9-af25-4c1e-83bc-d9ababc64d71"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18055,
+            "description": "Highland Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4833/636403077567830000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation14-attachment.pdf",
+                "directusId": "da201834-20a9-4905-a459-074c068a9a6d"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18056,
+            "description": "Howes Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4837/636403079698200000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation15-attachment.pdf",
+                "directusId": "5a5b0f94-b6d0-470a-8478-e0c3f4748e97"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18057,
+            "description": "Kinyon Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4839/636403080344300000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation16-attachment.pdf",
+                "directusId": "2993bbd8-0d64-4027-8b32-34ce5dffb4c4"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18058,
+            "description": "Lake Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4841/636403080738070000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation17-attachment.pdf",
+                "directusId": "97582594-9686-4271-905b-aea434479b7e"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18059,
+            "description": "Leonard Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4843/636403081526200000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation18-attachment.pdf",
+                "directusId": "a6929c55-8819-401f-842d-c222e071fefd"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18060,
+            "description": "Maple River Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4845/636403082218270000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation19-attachment.pdf",
+                "directusId": "d037402a-d329-4cbc-beeb-b6088e12f863"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18061,
+            "description": "Pontiac Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4847/636403083148900000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation20-attachment.pdf",
+                "directusId": "e84f87f6-df1e-4dcc-bbf4-e5b33a8c060c"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18062,
+            "description": "Raymond Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4849/636403083644230000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation21-attachment.pdf",
+                "directusId": "fb99acfd-23c5-4a3a-9237-9f5d078f285b"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18063,
+            "description": "Rich Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/5286/639047644915700000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation22-attachment.pdf",
+                "directusId": "57728c82-feb2-4828-91d0-c577080f1e7f"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18064,
+            "description": "Watson Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4855/636403086278030000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation23-attachment.pdf",
+                "directusId": "7b32b1da-9571-4aed-b544-57553c125959"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18065,
+            "description": "Wiser Township Zoning Code",
+            "url": "https://www.casscountynd.gov/home/showpublisheddocument/4857/636403086711800000",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cass-county-north-dakota-united-states-citation24-attachment.pdf",
+                "directusId": "a76d03df-8664-45dc-acc7-2b8297a83e29"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Cassadaga, New York, United States": {
     "reduce_min": [
       {
@@ -40697,6 +41433,30 @@
       }
     ]
   },
+  "Cavalier, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to mobile homes.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18017,
+            "description": "Cavalier Zoning Code",
+            "url": "https://cavaliernd.gov/wp-content/uploads/2025/10/New-Ordinances-most-current-as-of-8.4.25.pdf",
+            "notes": "Page 62",
+            "attachments": [
+              {
+                "fileName": "cavalier-north-dakota-united-states-attachment.pdf",
+                "directusId": "faa677c2-e741-4854-b06c-9ee7f14cb10c"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Cave City, Arkansas, United States": {
     "rm_min": [
       {
@@ -40989,6 +41749,30 @@
                 "directusId": "c71365dd-3b6d-4b65-81e2-ef74ca10a00c"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Cedar County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Cedar County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18070,
+            "description": "Cedar County Zoning Code",
+            "url": "https://cedarcountyne.gov/wp-content/uploads/sites/59/2026/04/Zoning-Regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cedar-county-nebraska-united-states-attachment.pdf",
+                "directusId": "cccdfad8-acfa-49cb-a4b1-d02263e8ea9c"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -41398,6 +42182,30 @@
                 "directusId": "857ee884-c34f-4bc9-8c54-e6281019650f"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Center, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "The C Commercial District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18021,
+            "description": "Center Zoning Code",
+            "url": "https://centernd.net/city/#zone",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "center-north-dakota-united-states-attachment.pdf",
+                "directusId": "8298e583-9e79-4d62-b172-2e6aa7d06067"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -42229,6 +43037,30 @@
               {
                 "fileName": "centuria-wisconsin-united-states-screenshot.png",
                 "directusId": "7ec14074-c70a-4fbc-beeb-4ee43f4a0310"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Ceredo, West Virginia, United States": {
+    "rm_min": [
+      {
+        "summary": "Ceredo has no zoning or parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18116,
+            "description": "Ceredo Planning and Zoning Code",
+            "url": "https://library.municode.com/wv/ceredo/codes/code_of_ordinances?nodeId=PTTHIRTEEN--PLANNING_ZONING_CODE",
+            "notes": null,
+            "attachments": [],
+            "screenshots": [
+              {
+                "fileName": "ceredo-west-virginia-united-states-screenshot.png",
+                "directusId": "0721b356-80a1-424a-8fd6-6af718cc2220"
               }
             ]
           }
@@ -43984,6 +44816,30 @@
       }
     ]
   },
+  "Chase County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Chase County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18089,
+            "description": "Cherry County Zoning Code",
+            "url": "https://chasecounty.nebraska.gov/sites/default/files/doc/Proposed%20Chase%20County%20Zoning%20Regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "chase-county-nebraska-united-states-attachment.pdf",
+                "directusId": "387d6d7a-d343-45f6-aa2c-db9613bed86f"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Chaska, Minnesota, United States": {
     "reduce_min": [
       {
@@ -45155,6 +46011,30 @@
                 "directusId": "0352d874-391b-4450-8f46-b3a12af62acc"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Cherry County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to RV parks, bed & breakfasts, and self-storage facilities.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18088,
+            "description": "Cherry County Zoning Code",
+            "url": "https://cherrycountyne.gov/wp-content/uploads/sites/51/2025/10/Zoning-Regulations-2025-Draft.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "cherry-county-nebraska-united-states-attachment.pdf",
+                "directusId": "e3108dab-2422-4c41-a8eb-479abf0de5d3"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -50021,6 +50901,35 @@
       }
     ]
   },
+  "Clinton, Maine, United States": {
+    "rm_min": [
+      {
+        "summary": "Accessory dwelling units are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["accessory dwelling units", "by right"],
+        "citations": [
+          {
+            "id": 18092,
+            "description": "Clinton Land Use Ordinance",
+            "url": "https://www.clinton-me.us/vertical/sites/%7B8223271E-6464-4357-A7AA-9AD738BDD5C8%7D/uploads/Land_Use_Ordinance.pdf",
+            "notes": "4.A.14.\nPage 29",
+            "attachments": [
+              {
+                "fileName": "clinton-maine-united-states-attachment.pdf",
+                "directusId": "929fb4a5-df17-4e51-b720-dd62e57f1ced"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "clinton-maine-united-states-screenshot.png",
+                "directusId": "d89c8114-9bb7-4bbc-a848-0a6d93196ce8"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Clinton, Massachusetts, United States": {
     "rm_min": [
       {
@@ -51248,6 +52157,62 @@
       }
     ]
   },
+  "Cochrane, Wisconsin, United States": {
+    "add_max": [
+      {
+        "summary": "Parking may not exceed 200% of the gross building area.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18126,
+            "description": "Cochrane Zoning Code",
+            "url": "https://storage.googleapis.com/juniper-media-library/337/2026/09/ORD%20%2383%20ZONING.pdf",
+            "notes": "Sec. 3-3.(a)\nPage 5",
+            "attachments": [
+              {
+                "fileName": "cochrane-wisconsin-united-states-add-max-attachment.pdf",
+                "directusId": "76fcb3fc-6f10-4804-a088-374579a4aeac"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "cochrane-wisconsin-united-states-add-max-screenshot.png",
+                "directusId": "a0d17d58-db31-4d68-8cf0-ce1370ae979d"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "summary": "There are no specific parking requirements but the Village Board may require off-street parking spaces to be developed or maintained in association with the establishment of a land use.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18127,
+            "description": "Cochrane Zoning Code",
+            "url": "https://storage.googleapis.com/juniper-media-library/337/2026/09/ORD%20%2383%20ZONING.pdf",
+            "notes": "Sec. 3-3.\nPages 5-6",
+            "attachments": [
+              {
+                "fileName": "cochrane-wisconsin-united-states-remove-min-attachment.pdf",
+                "directusId": "485e6126-7ef2-42d9-9da8-ef1697fce30a"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "cochrane-wisconsin-united-states-remove-min-screenshot.png",
+                "directusId": "bd4b307e-d2fb-4ab6-af20-0963903bf2c8"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Cody, Wyoming, United States": {
     "rm_min": [
       {
@@ -51937,6 +52902,30 @@
                 "directusId": "6c999746-70fd-4f37-9e69-40aaac76bd4e"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Coleman, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "The B-1 General Commercial District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18131,
+            "description": "Coleman Zoning Code",
+            "url": "https://villageofcoleman.com/wp-content/uploads/2021/04/Zoning-Ordiance-2.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "coleman-wisconsin-united-states-attachment.pdf",
+                "directusId": "55edc286-cfba-4858-b528-56f22a8a7404"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -58827,6 +59816,35 @@
       }
     ]
   },
+  "Crook County, Wyoming, United States": {
+    "rm_min": [
+      {
+        "summary": "Crook County has no zoning or parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18106,
+            "description": "Crook County Zoning",
+            "url": "https://cms2.revize.com/revize/crookscountynew/departments/growth_and_development/docs/2024/Land%20Use%20Zoning%20Building%20Permit%20Information.pdf?t=202412022024060",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "crook-county-wyoming-united-states-attachment.pdf",
+                "directusId": "161494e4-4237-4619-a81a-a39220ecb131"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "crook-county-wyoming-united-states-screenshot.png",
+                "directusId": "e25759d0-78fd-4921-aa10-4ded0489666d"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Crooks, South Dakota, United States": {
     "rm_min": [
       {
@@ -60676,6 +61694,35 @@
       }
     ]
   },
+  "Dane County, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "Parking requirements may be reduced by the zoning administrator through bike parking or transit proximity.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["bike parking", "frequent transit"],
+        "citations": [
+          {
+            "id": 18121,
+            "description": "Dane County Zoning Code",
+            "url": "https://danecountyplanning.com/documents/pdf/Zoning-Information/Chapter-10-Revised.pdf",
+            "notes": "10.102.(8)(f)\nPage 84",
+            "attachments": [
+              {
+                "fileName": "dane-county-wisconsin-united-states-attachment.pdf",
+                "directusId": "83025488-5c03-40e7-9d32-8ab26390314f"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "dane-county-wisconsin-united-states-screenshot.png",
+                "directusId": "418c7f85-e235-4db2-899f-cdcfcfbd6eb1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Dane, Wisconsin, United States": {
     "rm_min": [
       {
@@ -61747,6 +62794,30 @@
                 "directusId": "e4078eb4-a6ba-4be4-85ed-6b4d30137a61"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Dawes County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to home occupations.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18085,
+            "description": "Dawes County Zoning Code",
+            "url": "https://dawescounty.ne.gov/file_download/inline/e5224833-307b-42e8-af39-3a727159ba97",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "dawes-county-nebraska-united-states-attachment.pdf",
+                "directusId": "b4ab9523-1e2b-4ef7-b579-e185e6552e2a"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -68198,6 +69269,30 @@
                 "directusId": "82613831-1576-4f65-9619-fe46ee5a40fa"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Dubois, Wyoming, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to mobile homes, RV parks, home occupations, and uses in the G Health & Retirement District.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18110,
+            "description": "Dubois Zoning Code",
+            "url": "https://www.townofdubois.org/DocumentCenter/View/1187/Title-14---Zoning-",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "dubois-wyoming-united-states-attachment.pdf",
+                "directusId": "f78b3a4d-1bfe-4442-a54d-4a017682f218"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -77210,6 +78305,35 @@
       }
     ]
   },
+  "Emmons County, North Dakota, United States": {
+    "reduce_min": [
+      {
+        "summary": "In commercial, industrial, special use and conditions use areas, there are no specific parking minimums. However, off-street parking must be adequate, as determined by the Planning Commission.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18015,
+            "description": "Emmons County Zoning Code",
+            "url": "https://emmonsnd.com/wp-content/uploads/2025/08/Emmons-County-Zoning-Ordinance-2025.pdf",
+            "notes": "IX.F.2.\nPage 29",
+            "attachments": [
+              {
+                "fileName": "emmons-county-north-dakota-united-states-attachment.pdf",
+                "directusId": "baa52a9b-0e4e-4be8-b7eb-4ae63f24183e"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "emmons-county-north-dakota-united-states-screenshot.png",
+                "directusId": "19fc2268-50ca-47eb-aa6f-5344bd06e01a"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Emporia, Kansas, United States": {
     "add_max": [
       {
@@ -82063,6 +83187,35 @@
       }
     ]
   },
+  "Farmingdale, Maine, United States": {
+    "rm_min": [
+      {
+        "summary": "Accessory dwelling units are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["accessory dwelling units", "by right"],
+        "citations": [
+          {
+            "id": 18095,
+            "description": "Farmingdale Land Use Control",
+            "url": "https://www.farmingdalemaine.org/vertical/sites/%7B32B44972-31FB-40C4-A8E7-7D872AE7C7A6%7D/uploads/Ch4.pdf",
+            "notes": "Sec. 4-604.10.\nPage 17",
+            "attachments": [
+              {
+                "fileName": "farmingdale-maine-united-states-attachment.pdf",
+                "directusId": "dad50c4d-b8e7-43e6-a3db-13305f40157e"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "farmingdale-maine-united-states-screenshot.png",
+                "directusId": "40222af9-0b90-42da-9a78-e5715b13a3d8"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Farmingdale, New Jersey, United States": {
     "reduce_min": [
       {
@@ -82462,6 +83615,30 @@
                 "directusId": "090cb484-36b1-4569-920f-e7ba9c0f49ab"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Fayette County, West Virginia, United States": {
+    "rm_min": [
+      {
+        "summary": "Fayette County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18112,
+            "description": "Fayette County Unified Development Code",
+            "url": "https://fayettecounty.wv.gov/zoning/Documents/FayetteCountyUDC%202009.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "fayette-county-west-virginia-united-states-attachment.pdf",
+                "directusId": "20ebffc8-66f6-4b0b-ba1a-378ae4b77329"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -85276,6 +86453,30 @@
       }
     ]
   },
+  "Footville, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "The C1 and C2 commercial districts are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18133,
+            "description": "Footville Zoning Code",
+            "url": "https://ecode360.com/32748673",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "footville-wisconsin-united-states-attachment.pdf",
+                "directusId": "41b53a39-e50a-403e-85ad-14ed0e7d5182"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Ford City, Pennsylvania, United States": {
     "reduce_min": [
       {
@@ -85492,6 +86693,30 @@
                 "directusId": "8a8d6ad6-a07f-41d6-ad37-9dc073b49b76"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Forest County, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to guest house rentals.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18123,
+            "description": "Forest County Zoning Code",
+            "url": "https://co.forest.wi.gov/zoning-land-use-1",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "forest-county-wisconsin-united-states-attachment.pdf",
+                "directusId": "1e4e5c16-ac66-4247-be51-93d9d059eacf"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -90193,6 +91418,30 @@
       }
     ]
   },
+  "Fremont County, Wyoming, United States": {
+    "rm_min": [
+      {
+        "summary": "Fremont County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18107,
+            "description": "Fremont County Codes",
+            "url": "https://www.fremontcountywy.org/government/departments/planning_department/building_codes.php",
+            "notes": null,
+            "attachments": [],
+            "screenshots": [
+              {
+                "fileName": "fremont-county-wyoming-united-states-screenshot.png",
+                "directusId": "73753fd0-afe9-4cc0-b448-005daeb918f4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Fremont, California, United States": {
     "add_max": [
       {
@@ -91089,6 +92338,35 @@
               {
                 "fileName": "fruitvale-british-columbia-canada-screenshot2.png",
                 "directusId": "99308563-a409-434c-bf95-d7cc2a7622d0"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Fryeburg, Maine, United States": {
+    "rm_min": [
+      {
+        "summary": "Accessory dwelling units are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["accessory dwelling units", "by right"],
+        "citations": [
+          {
+            "id": 18093,
+            "description": "Fryeburg Land Use Ordinance",
+            "url": "https://www.fryeburgmaine.org/DocumentCenter/View/260/Land-Use-Ordinance",
+            "notes": "16.I.2.\nPage 80",
+            "attachments": [
+              {
+                "fileName": "fryeburg-maine-united-states-attachment.pdf",
+                "directusId": "b836d7f3-1afd-4627-a87d-83dceed4a6c0"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "fryeburg-maine-united-states-screenshot.png",
+                "directusId": "45d306bf-2d01-440c-b2bd-0c23a7c58554"
               }
             ]
           }
@@ -92370,6 +93648,30 @@
                 "directusId": "c51691d5-8ef2-4f0c-ac2f-e2bd6d676731"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Garden County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to home occupations.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18084,
+            "description": "Garden County Zoning Code",
+            "url": "https://gardencounty.ne.gov/wp-content/uploads/sites/32/2025/11/Garden-County-Zoning-Regulations-1.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "garden-county-nebraska-united-states-attachment.pdf",
+                "directusId": "8d86be36-32a6-444b-a4b5-dd9c15d860f6"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -97358,6 +98660,30 @@
       }
     ]
   },
+  "Goshen County, Wyoming, United States": {
+    "rm_min": [
+      {
+        "summary": "Goshen County has no zoning or parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18108,
+            "description": "Goshen County Planning",
+            "url": "https://www.goshencountywy.gov/210/Planning-and-GIS",
+            "notes": null,
+            "attachments": [],
+            "screenshots": [
+              {
+                "fileName": "goshen-county-wyoming-united-states-screenshot.png",
+                "directusId": "16c40aa3-922d-4b09-9919-0842fe739d66"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Goshen, Indiana, United States": {
     "rm_min": [
       {
@@ -98818,6 +100144,30 @@
       }
     ]
   },
+  "Grandin, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to residential uses in residential districts.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18016,
+            "description": "Grandin Zoning Code",
+            "url": "https://grandin.municipalimpact.com/documents/629/Zoning_2008.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "grandin-north-dakota-united-states-attachment.pdf",
+                "directusId": "4967c338-a30c-4d4b-91c9-30b2ab8f58f1"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Grandview, Missouri, United States": {
     "add_max": [
       {
@@ -99082,7 +100432,7 @@
   "Granite Quarry, North Carolina, United States": {
     "add_max": [
       {
-        "summary": "Parking maximums apply to most uses.",
+        "summary": "Parking maximums applied to most uses until July 6, 2026, when all parking minimums and maximums were removed.",
         "reporter": "Samuel Deetz",
         "requirements": ["by right"],
         "citations": [
@@ -99109,7 +100459,7 @@
     ],
     "reduce_min": [
       {
-        "summary": "Parking requirements may be reduced in the Main Street (MS) District through shared parking or a fee in lieu of parking. Existing buildings in the district may change uses without requiring parking. Parking requirements may be reduced citywide where fully enclosed bicycle lockers are provided, except for single family detached dwellings.",
+        "summary": "Prior to the full elimination of parking mandates, parking requirements could be reduced in the Main Street (MS) District through shared parking or a fee in lieu of parking. Existing buildings in the district could change uses without requiring parking. Parking requirements could be reduced citywide where fully enclosed bicycle lockers were provided, except for single family detached dwellings.",
         "reporter": "Samuel Deetz",
         "requirements": ["bike parking", "in-lieu fees", "other"],
         "citations": [
@@ -99134,6 +100484,28 @@
                 "directusId": "002fbfdb-82c8-4e9b-ac6c-0ab8d0c6fbe0"
               }
             ]
+          }
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "summary": "Parking mandates were removed citywide in July 2026.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 17943,
+            "description": "Granite Quarry Development Ordinance",
+            "url": "https://granitequarrync.gov/wp-content/uploads/2026/08/Granite-Quarry-Article-12-Parking-Loading-AMENDED-per-SL-2026-39.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "granite-quarry-north-carolina-united-states-remove-min-attachment.pdf",
+                "directusId": "ef56328c-14e5-470d-9d7d-534c1cf4e62b"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -100344,6 +101716,35 @@
               {
                 "fileName": "green-forest-arkansas-united-states-screenshot.png",
                 "directusId": "6a90fba7-22c0-432f-aed2-e698b74c4d08"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Green Lake County, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "Parking may be land banked for housing for the elderly.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18120,
+            "description": "Green Lake County Zoning Code",
+            "url": "https://ecode360.com/9770765",
+            "notes": "§ 350-21E(4)",
+            "attachments": [
+              {
+                "fileName": "green-lake-county-wisconsin-united-states-attachment.pdf",
+                "directusId": "6c7f1999-2df3-48f6-9851-7c6d26cc7358"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "green-lake-county-wisconsin-united-states-screenshot.png",
+                "directusId": "c332f83c-c078-4b38-9c9e-705c248c8b9d"
               }
             ]
           }
@@ -105589,6 +106990,35 @@
       }
     ]
   },
+  "Hancock, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "Parking may be land banked for housing for the elderly.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18125,
+            "description": "Hancock Zoning Code",
+            "url": "https://cdn.sanity.io/files/k7nef3aj/production/5dbd989c0cc1e0cd3213cd98a41a0fa0eef9e9a5.pdf",
+            "notes": "Sec. 13-1-122(g)\nPage 11",
+            "attachments": [
+              {
+                "fileName": "hancock-wisconsin-united-states-attachment.pdf",
+                "directusId": "be8250c8-6fc1-404f-92ad-27a0f5ff3f55"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "hancock-wisconsin-united-states-screenshot.png",
+                "directusId": "a85e91c9-f76d-42ef-9687-67b58d77e0bb"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Hanksville, Utah, United States": {
     "rm_min": [
       {
@@ -108426,6 +109856,35 @@
       }
     ]
   },
+  "Hatley, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "Housing for the elderly may land bank parking.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18130,
+            "description": "Hatley Zoning Code",
+            "url": "https://villageofhatley.org/wp-content/uploads/2017/02/13-Zoning.pdf",
+            "notes": "Sec. 13-1-122(g)\nPage 111",
+            "attachments": [
+              {
+                "fileName": "hatley-wisconsin-united-states-attachment.pdf",
+                "directusId": "2812a949-3092-46da-a9ed-c8db9a5639eb"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "hatley-wisconsin-united-states-screenshot.png",
+                "directusId": "db7db430-26ea-4567-9367-b5a1a3edb5c3"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Hattiesburg, Mississippi, United States": {
     "reduce_min": [
       {
@@ -108860,6 +110319,30 @@
                 "directusId": "4ad4fd4d-aa74-4c81-bb44-df508caa6994"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Hayes County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Hayes County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18078,
+            "description": "Hayes County Zoning Code",
+            "url": "https://hayescounty.ne.gov/wp-content/uploads/sites/61/2026/10/2011_zoning_regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "hayes-county-nebraska-united-states-attachment.pdf",
+                "directusId": "2d4a624a-37aa-42cf-afa9-f0e52b27a894"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -112691,6 +114174,30 @@
       }
     ]
   },
+  "Hitchcock County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Hitchcock County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18079,
+            "description": "Hitchcock County Zoning Code",
+            "url": "https://hitchcockcounty.ne.gov/wp-content/uploads/sites/62/2026/10/zoning_regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "hitchcock-county-nebraska-united-states-attachment.pdf",
+                "directusId": "e62962a4-9dc4-4b44-9568-7968ecb83d19"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Hixton, Wisconsin, United States": {
     "rm_min": [
       {
@@ -113751,6 +115258,30 @@
                 "directusId": "f3989cfc-cf25-48d1-bd79-018eb31cedb1"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Holt County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to RV parks and bed & breakfasts.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18083,
+            "description": "Holt County Zoning Code",
+            "url": "https://holtcounty.nebraska.gov/sites/default/files/doc/Holt%20Co%20Zoning%20Update%20Final.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "holt-county-nebraska-united-states-attachment.pdf",
+                "directusId": "74146791-3aaa-459d-8ae6-26181c6714b9"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -126857,6 +128388,30 @@
       }
     ]
   },
+  "Kimball County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to home occupations.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18082,
+            "description": "Kimball County Zoning Code",
+            "url": "https://irp.cdn-website.com/82f946ac/files/uploaded/2025_Zoning_Regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "kimball-county-nebraska-united-states-attachment.pdf",
+                "directusId": "044e8fa8-685d-4a5c-aeaf-7a063265087e"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Kimball, Nebraska, United States": {
     "rm_min": [
       {
@@ -134861,6 +136416,30 @@
       }
     ]
   },
+  "Larimore, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to mobile homes.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18018,
+            "description": "Larimore Zoning Code",
+            "url": "http://larimorend.com/ubweb/tab.jsp?TAB=486",
+            "notes": "Page 107",
+            "attachments": [
+              {
+                "fileName": "larimore-north-dakota-united-states-attachment.pdf",
+                "directusId": "bd030237-6d85-4d31-82de-e8c4d3866e67"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Larned, Kansas, United States": {
     "rm_min": [
       {
@@ -140716,6 +142295,30 @@
       }
     ]
   },
+  "Lingle, Wyoming, United States": {
+    "rm_min": [
+      {
+        "summary": "Nonresidential districts are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18109,
+            "description": "Lingle Zoning Code",
+            "url": "https://codelibrary.amlegal.com/codes/linglewy/latest/lingle_wy/0-0-0-2318",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "lingle-wyoming-united-states-attachment.pdf",
+                "directusId": "ba413015-509b-4ec4-9ebb-5d49a0642b28"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Lino Lakes, Minnesota, United States": {
     "reduce_min": [
       {
@@ -140957,6 +142560,35 @@
               {
                 "fileName": "litchfield-park-arizona-united-states-screenshot.png",
                 "directusId": "6b206cd3-3774-4a10-a085-b80a92a95459"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Litchfield, Maine, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums are set at 125% of the minimums.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18090,
+            "description": "Litchfield Land Use Ordinance",
+            "url": "https://www.litchfieldmaine.org/wp-content/uploads/LUO-2025.pdf",
+            "notes": "10.3.4.(3)\nPage 56",
+            "attachments": [
+              {
+                "fileName": "litchfield-maine-united-states-attachment.pdf",
+                "directusId": "0b022158-88e4-48c7-ae7b-f583faabc17e"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "litchfield-maine-united-states-screenshot.png",
+                "directusId": "6cada30d-b82c-4615-b9a0-e30305c70cb8"
               }
             ]
           }
@@ -144943,6 +146575,35 @@
       }
     ]
   },
+  "Lyndon Station, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "Nonresidential uses are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18128,
+            "description": "Lyndon Station Zoning Code",
+            "url": "https://img1.wsimg.com/blobby/go/c607e180-23b8-4e02-87cb-8c2ec07e1dd0/downloads/4284156c-53d8-41bf-838c-3ad6bf6e2bda/Chapter%20395%20-%20Zoning%20Update%2010-26-2024.pdf?ver=1789396337732",
+            "notes": "§ 395-15.\nPage 7",
+            "attachments": [
+              {
+                "fileName": "lyndon-station-wisconsin-united-states-attachment.pdf",
+                "directusId": "66f62952-819c-4a87-b9a6-b677e54e0cfa"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "lyndon-station-wisconsin-united-states-screenshot.png",
+                "directusId": "461fd89a-59df-46f6-93bf-2f719c4f0c52"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Lyndon, Kansas, United States": {
     "rm_min": [
       {
@@ -147465,6 +149126,30 @@
                 "directusId": "2fdea104-9872-4457-b535-e8bd1e314651"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Man, West Virginia, United States": {
+    "rm_min": [
+      {
+        "summary": "Man has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18114,
+            "description": "Man Building Zone Regulations",
+            "url": "https://codelibrary.amlegal.com/codes/manwv/latest/man_wv/0-0-0-4398",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "man-west-virginia-united-states-attachment.pdf",
+                "directusId": "be49c387-739c-407f-8ca5-8337aadd73a0"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -150860,6 +152545,30 @@
       }
     ]
   },
+  "Marquette County, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to multi-family, manufactured homes, and campgrounds.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18119,
+            "description": "Marquette County Zoning Code",
+            "url": "https://www.marquettecountywi.gov/wp-content/uploads/2026/02/Chapter-62_Comprehensive-Zoning-searchable.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "marquette-county-wisconsin-united-states-attachment.pdf",
+                "directusId": "cb684ba1-14cf-4612-8d63-9a5d7db4dbd0"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Marquette, Iowa, United States": {
     "rm_min": [
       {
@@ -151350,7 +153059,7 @@
   "Marshville, North Carolina, United States": {
     "add_max": [
       {
-        "summary": "Parking maximums apply to most multi-family and nonresidential uses.",
+        "summary": "Parking maximums applied to most multi-family and nonresidential uses until 2026, when all parking minimums and maximums were removed.",
         "reporter": "Samuel Deetz",
         "requirements": ["by right"],
         "citations": [
@@ -151377,7 +153086,7 @@
     ],
     "reduce_min": [
       {
-        "summary": "On-street parking may be counted toward the parking requirements for residential uses. Minimum required parking may be reduced where fully enclosed bicycle lockers are provided on a one-for-one exchange ratio, except for single family detached dwellings. In the Main Street (MS) District, existing buildings that were legally constructed without on-site parking are considered conforming. Such buildings are eligible for change of use permits, and for building up-fits. A fee-in-lieu of parking may be paid in order to reduce parking requirements.",
+        "summary": "Prior to the removal of parking mandates, on-street parking could be counted toward the parking requirements for residential uses. Minimum required parking could be reduced where fully enclosed bicycle lockers were provided on a one-for-one exchange ratio, except for single family detached dwellings. In the Main Street (MS) District, existing buildings that were legally constructed without on-site parking were considered conforming. Such buildings were eligible for change of use permits, and for building up-fits. A fee-in-lieu of parking could be paid in order to reduce parking requirements.",
         "reporter": "Samuel Deetz",
         "requirements": ["bike parking", "in-lieu fees", "other"],
         "citations": [
@@ -151406,6 +153115,28 @@
                 "directusId": "029e3d9c-b821-4f21-a4c5-6991c26c2c35"
               }
             ]
+          }
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "summary": "Parking requirements were removed citywide in July 2026.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 17942,
+            "description": "Marshville Zoning Code",
+            "url": "https://www.marshville.org/DocumentCenter/View/1225/Article-12?bidId=",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "marshville-north-carolina-united-states-remove-min-attachment.pdf",
+                "directusId": "26d1accb-4d33-4b8d-89fd-e9ca977a7fef"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -153796,6 +155527,30 @@
       }
     ]
   },
+  "McHenry County, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking minimums only apply to mobile home parks.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18014,
+            "description": "McHenry County Zoning Code",
+            "url": "https://www.mchenrycountynd.gov/image/cache/Zoning_ordinance_4.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "mc-henry-county-north-dakota-united-states-attachment.pdf",
+                "directusId": "1890d3af-b2b6-43df-8044-9c863b9a8909"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "McHenry, Illinois, United States": {
     "rm_min": [
       {
@@ -155615,16 +157370,45 @@
             "attachments": [],
             "screenshots": [
               {
-                "fileName": "memphis-tennessee-united-states-reduce-min-screenshot1.png",
+                "fileName": "memphis-tennessee-united-states-reduce-min1-screenshot1.png",
                 "directusId": "31b6337b-39bf-445a-9aca-8f7b40d04c51"
               },
               {
-                "fileName": "memphis-tennessee-united-states-reduce-min-screenshot2.png",
+                "fileName": "memphis-tennessee-united-states-reduce-min1-screenshot2.png",
                 "directusId": "7adb690c-19eb-4fda-afb4-a067826bf1da"
               },
               {
-                "fileName": "memphis-tennessee-united-states-reduce-min-screenshot3.png",
+                "fileName": "memphis-tennessee-united-states-reduce-min1-screenshot3.png",
                 "directusId": "d8bd03a9-0bfc-4ee0-8633-4846a85c158c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "summary": "The draft UDC would reduce parking requirements to one space per dwelling unit and expand the districts with reduced parking requirements.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18098,
+            "description": "Memphis Draft UDC",
+            "url": "https://static1.squarespace.com/static/677ebeed302db1040aa8f4d8/t/69dfe0f13c673242125b2ae5/1776279824936/DRAFT_MemphisShelbyUDC+032026.pdf",
+            "notes": "Table 13-2;\n13.3.;\nPages 159-163",
+            "attachments": [
+              {
+                "fileName": "memphis-tennessee-united-states-reduce-min2-attachment.pdf",
+                "directusId": "2ae950e1-c590-4a22-9d02-0d2f9421740a"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "memphis-tennessee-united-states-reduce-min2-screenshot1.png",
+                "directusId": "f03549cf-6399-43e9-8d18-0f74c828ccf1"
+              },
+              {
+                "fileName": "memphis-tennessee-united-states-reduce-min2-screenshot2.png",
+                "directusId": "6d9d27e4-bdfe-4397-9972-8a619cddb37c"
               }
             ]
           }
@@ -155645,15 +157429,15 @@
             "attachments": [],
             "screenshots": [
               {
-                "fileName": "memphis-tennessee-united-states-remove-min-citation1-screenshot1.png",
+                "fileName": "memphis-tennessee-united-states-remove-min1-citation1-screenshot1.png",
                 "directusId": "31b6337b-39bf-445a-9aca-8f7b40d04c51"
               },
               {
-                "fileName": "memphis-tennessee-united-states-remove-min-citation1-screenshot2.png",
+                "fileName": "memphis-tennessee-united-states-remove-min1-citation1-screenshot2.png",
                 "directusId": "7adb690c-19eb-4fda-afb4-a067826bf1da"
               },
               {
-                "fileName": "memphis-tennessee-united-states-remove-min-citation1-screenshot3.png",
+                "fileName": "memphis-tennessee-united-states-remove-min1-citation1-screenshot3.png",
                 "directusId": "d8bd03a9-0bfc-4ee0-8633-4846a85c158c"
               }
             ]
@@ -155665,18 +157449,43 @@
             "notes": "4.5.3.B.;\n8.3.10.E.;\nPages 173, 353",
             "attachments": [
               {
-                "fileName": "memphis-tennessee-united-states-remove-min-citation2-attachment.pdf",
+                "fileName": "memphis-tennessee-united-states-remove-min1-citation2-attachment.pdf",
                 "directusId": "6b94cc6c-a7c5-4a42-8e1b-53a97d4c6b4e"
               }
             ],
             "screenshots": [
               {
-                "fileName": "memphis-tennessee-united-states-remove-min-citation2-screenshot1.png",
+                "fileName": "memphis-tennessee-united-states-remove-min1-citation2-screenshot1.png",
                 "directusId": "77fbee18-ea32-4af5-8d35-e8f861027d51"
               },
               {
-                "fileName": "memphis-tennessee-united-states-remove-min-citation2-screenshot2.png",
+                "fileName": "memphis-tennessee-united-states-remove-min1-citation2-screenshot2.png",
                 "directusId": "0810d41a-8b89-4470-9128-712580f061d8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "summary": "The draft UDC would expand the exempted districts to include the CMP Campus District, DD Downtown District, MS-3 Main Street District, and MS-2 Main Street District.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18099,
+            "description": "Memphis Draft UDC",
+            "url": "https://static1.squarespace.com/static/677ebeed302db1040aa8f4d8/t/69dfe0f13c673242125b2ae5/1776279824936/DRAFT_MemphisShelbyUDC+032026.pdf",
+            "notes": "13.3.C.1.\nPage 163",
+            "attachments": [
+              {
+                "fileName": "memphis-tennessee-united-states-remove-min2-attachment.pdf",
+                "directusId": "ba89f0da-3e89-44fc-aa43-55d398208ae1"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "memphis-tennessee-united-states-remove-min2-screenshot.png",
+                "directusId": "2d42dd14-03e1-47bc-9681-047cd4c52b9c"
               }
             ]
           }
@@ -160614,6 +162423,30 @@
       }
     ]
   },
+  "Mineral County, West Virginia, United States": {
+    "rm_min": [
+      {
+        "summary": "Mineral County has no zoning or parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18111,
+            "description": "Mineral County Planning",
+            "url": "https://www.mineralwv.gov/planning-commission-additional-info/",
+            "notes": null,
+            "attachments": [],
+            "screenshots": [
+              {
+                "fileName": "mineral-county-west-virginia-united-states-screenshot.png",
+                "directusId": "a226e00a-e37f-4d72-912c-1dd99c2d0460"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Mineral Point, Wisconsin, United States": {
     "rm_min": [
       {
@@ -165253,6 +167086,30 @@
       }
     ]
   },
+  "Morrill County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Morrill County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18077,
+            "description": "Morrill County Zoning Code",
+            "url": "https://nebula.wsimg.com/e3e7841886078b4fc3c5b6845b6123ba?AccessKeyId=21B889C7B87AEB69559C&disposition=0&alloworigin=1",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "morrill-county-nebraska-united-states-attachment.pdf",
+                "directusId": "6b756a0f-b2b9-4934-a434-e0dcc31d68bd"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Morrilton, Arkansas, United States": {
     "rm_min": [
       {
@@ -166283,6 +168140,43 @@
               {
                 "fileName": "mossbank-saskatchewan-canada-attachment.pdf",
                 "directusId": "418952bf-f687-4792-83e2-d0a43d38bcc4"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
+  "Mossey River Rural Municipality, Manitoba, Canada": {
+    "rm_min": [
+      {
+        "summary": "All uses outside the former village of Winnipegosis are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18010,
+            "description": "Mossey River Rural Municipality Zoning Bylaw",
+            "url": "https://mosseyrivermunicipality.com/uploads/dm/42248/ByLaw_72001_Zoning_Rural",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "mossey-river-rural-municipality-manitoba-canada-citation1-attachment.pdf",
+                "directusId": "755c011a-cf1b-43b4-92fb-117e5215be16"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18011,
+            "description": "Mossey River - Winnipegosis Zoning Bylaw",
+            "url": "https://mosseyrivermunicipality.com/uploads/dm/42246/ByLaw_52001_Zoning_Urban",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "mossey-river-rural-municipality-manitoba-canada-citation2-attachment.pdf",
+                "directusId": "1d488335-b79e-422b-919c-145aa679b9aa"
               }
             ],
             "screenshots": []
@@ -169368,6 +171262,30 @@
       }
     ]
   },
+  "Muscoda, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to multi-family uses.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18136,
+            "description": "Muscoda Zoning Code",
+            "url": "https://www.muscoda.com/wp-content/uploads/sites/3/2026/01/13-1-Zoning-Code-10-20-14.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "muscoda-wisconsin-united-states-attachment.pdf",
+                "directusId": "a6e84af7-d907-4cbc-a43c-2748802b6301"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Muskegon Charter Township, Michigan, United States": {
     "add_max": [
       {
@@ -170705,6 +172623,33 @@
               {
                 "fileName": "nashville-tennessee-united-states-add-max-screenshot.jpg",
                 "directusId": "bf16183f-7ba6-4c03-a4ed-d56b8653b90b"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "summary": "Parking requirements may be reduced for tree preservation.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["tree preservation"],
+        "citations": [
+          {
+            "id": 18097,
+            "description": "Nashville Zoning Code",
+            "url": "https://library.municode.com/tn/metro_government_of_nashville_and_davidson_county/codes/code_of_ordinances?nodeId=CD_TIT17ZO_CH17.20PALOAC_ARTIIPALORE_17.20.110PAREPRPRHETR",
+            "notes": "17.20.110",
+            "attachments": [
+              {
+                "fileName": "nashville-tennessee-united-states-reduce-min-attachment.pdf",
+                "directusId": "14752419-d1e0-42eb-9b57-339c8a635d0b"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "nashville-tennessee-united-states-reduce-min-screenshot.png",
+                "directusId": "fce8a7e9-89e4-41a9-83f1-722f007aedb7"
               }
             ]
           }
@@ -183107,6 +185052,30 @@
       }
     ]
   },
+  "Oceana, West Virginia, United States": {
+    "rm_min": [
+      {
+        "summary": "Oceana has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18115,
+            "description": "Oceana Planning and Zoning Code",
+            "url": "https://codelibrary.amlegal.com/codes/oceanawv/latest/oceana_wv/0-0-0-6121",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "oceana-west-virginia-united-states-attachment.pdf",
+                "directusId": "1514f7b7-8ee7-4a2f-8d12-787b353703c3"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Oceanport, New Jersey, United States": {
     "reduce_min": [
       {
@@ -184842,6 +186811,35 @@
               {
                 "fileName": "oneida-charter-township-michigan-united-states-screenshot.png",
                 "directusId": "84dd50e4-1754-4898-8931-7edfbf0438b1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Oneida County, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "In business districts developed prior to zoning where no parking could be provided without relocating or tearing down buildings, parking is determined after conferring with and receiving recommendations from the town board.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18118,
+            "description": "Oneida County Zoning Code",
+            "url": "https://www.oneidacountywi.gov/wp-content/uploads/Chapter-9-Article-7-4.pdf",
+            "notes": "9.77.F.1.\nPage 9",
+            "attachments": [
+              {
+                "fileName": "oneida-county-wisconsin-united-states-attachment.pdf",
+                "directusId": "9a8f4d0c-c49b-4bd2-bea9-2b766edeb2d3"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "oneida-county-wisconsin-united-states-screenshot.png",
+                "directusId": "121711fd-fa69-4f2f-8d04-309f23ed5048"
               }
             ]
           }
@@ -189751,6 +191749,35 @@
       }
     ]
   },
+  "Park River, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to multi-family uses in the R-2 Residence District.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18019,
+            "description": "Park River Zoning Code",
+            "url": "https://cityofparkriver.com/wp-content/uploads/2024/02/Ordinance_30_-_Zoning.pdf",
+            "notes": "Page 7",
+            "attachments": [
+              {
+                "fileName": "park-river-north-dakota-united-states-attachment.pdf",
+                "directusId": "1877ef16-ca1b-4bdc-a991-062db276662b"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "park-river-north-dakota-united-states-screenshot.png",
+                "directusId": "2a2f2c82-c50b-4f61-9041-da3ce65117c2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Parker, Colorado, United States": {
     "add_max": [
       {
@@ -190460,6 +192487,30 @@
       }
     ]
   },
+  "Parsons, West Virginia, United States": {
+    "rm_min": [
+      {
+        "summary": "Parsons has no zoning or parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18117,
+            "description": "Parsons Planning and Zoning Code",
+            "url": "https://codelibrary.amlegal.com/codes/parsonswv/latest/parsons_wv/0-0-0-17098",
+            "notes": null,
+            "attachments": [],
+            "screenshots": [
+              {
+                "fileName": "parsons-west-virginia-united-states-screenshot.png",
+                "directusId": "cac6a903-6a8c-4a85-a68d-59c565099a86"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Pasadena, California, United States": {
     "add_max": [
       {
@@ -191077,6 +193128,30 @@
                 "directusId": "2f318a12-50e3-4ddd-8da4-1d03801cd724"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Pawnee County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Pawnee County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18076,
+            "description": "Pawnee County Zoning Code",
+            "url": "https://pawneecountyne.gov/wp-content/uploads/sites/66/2026/04/Zoning-Book.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "pawnee-county-nebraska-united-states-attachment.pdf",
+                "directusId": "5a5e4186-9499-4618-a0c2-b02ae3d07ae0"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -192073,6 +194148,30 @@
                 "directusId": "e58e1d6a-eade-471b-888f-3f840cc6ddc8"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Pembina, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Nonresidential districts are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18020,
+            "description": "Pembina Zoning Code",
+            "url": "https://pembina.govoffice.com/vertical/Sites/%7BB5F87B27-D588-4CFF-B615-3F90D0E545BA%7D/uploads/Chapter_Six_-_Zoning_-_Land_Use_Planning.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "pembina-north-dakota-united-states-attachment.pdf",
+                "directusId": "36acbc0c-4a5f-4704-b894-7f061fbd27fc"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -193077,6 +195176,30 @@
                 "directusId": "66c78b58-36f4-42b1-bb80-f460889bfcac"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Perkins County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Perkins County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18075,
+            "description": "Perkins County Zoning Code",
+            "url": "https://perkinscounty.ne.gov/wp-content/uploads/sites/74/2026/03/zoning_regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "perkins-county-nebraska-united-states-attachment.pdf",
+                "directusId": "3815148c-eb74-4110-b9c4-e1529eb38ed2"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -195851,6 +197974,30 @@
       }
     ]
   },
+  "Piney Rural Municipality, Manitoba, Canada": {
+    "rm_min": [
+      {
+        "summary": "Parking minimums only apply to attached dwellings.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18009,
+            "description": "Piney Rural Municipality Zoning Bylaw",
+            "url": "https://rmofpiney.mb.ca/wp-content/uploads/2022/10/By-Law-145-2022-Zoning-Appendix-A.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "piney-rural-municipality-manitoba-canada-attachment.pdf",
+                "directusId": "6b88c5c1-ec41-4ff5-a86d-9ea4043ad794"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Pinson, Alabama, United States": {
     "add_max": [
       {
@@ -196489,6 +198636,30 @@
                 "directusId": "60471c57-cf70-466c-9c7d-71a7ec0b8a8e"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Plain, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to multi-family uses and adult establishments.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18132,
+            "description": "Plain Zoning Code",
+            "url": "https://www.villageofplain.com/vertical/sites/%7B2539A27B-682B-4658-BAF5-ABA39634A1A0%7D/uploads/CHAPTER_17_Zoning_Code.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "plain-wisconsin-united-states-attachment.pdf",
+                "directusId": "d0e62f1d-9f64-4840-a40e-877ae5ec31a7"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -201938,6 +204109,35 @@
       }
     ]
   },
+  "Princeton, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "Housing for the elderly may land bank parking.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18137,
+            "description": "Princeton Zoning Code",
+            "url": "https://ecode360.com/27337157",
+            "notes": "§ 430-53D",
+            "attachments": [
+              {
+                "fileName": "princeton-wisconsin-united-states-attachment.pdf",
+                "directusId": "9e12d6be-97ab-4ec4-b7bc-174498030546"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "princeton-wisconsin-united-states-screenshot.png",
+                "directusId": "6dc7cda8-48af-45a1-a1e2-ebc0ddc7ca88"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Princeville, Illinois, United States": {
     "rm_min": [
       {
@@ -205521,6 +207721,30 @@
       }
     ]
   },
+  "Reedsville, West Virginia, United States": {
+    "rm_min": [
+      {
+        "summary": "Reedsville has no zoning or parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18113,
+            "description": "Reedsville Ordinances",
+            "url": "https://reedsvillewv.gov/codified-town-ordinances",
+            "notes": "13.",
+            "attachments": [],
+            "screenshots": [
+              {
+                "fileName": "reedsville-west-virginia-united-states-screenshot.png",
+                "directusId": "78416e55-61d4-463e-bb02-2f379b414327"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Reeseville, Wisconsin, United States": {
     "rm_min": [
       {
@@ -207737,6 +209961,35 @@
               {
                 "fileName": "richmond-kentucky-united-states-reduce-min-screenshot2.png",
                 "directusId": "b97d7f62-3963-4f98-a7de-234e6bafd5fe"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Richmond, Maine, United States": {
+    "rm_min": [
+      {
+        "summary": "Accessory dwelling units are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["accessory dwelling units", "by right"],
+        "citations": [
+          {
+            "id": 18091,
+            "description": "Richmond Zoning Code",
+            "url": "https://www.richmondmaine.com/media/Uploads/article-5-june-9-2026.pdf",
+            "notes": "5.R.2.j.\nPage 21",
+            "attachments": [
+              {
+                "fileName": "richmond-maine-united-states-attachment.pdf",
+                "directusId": "623f4616-a500-4c5a-b1c2-0db29504cbcd"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "richmond-maine-united-states-screenshot.png",
+                "directusId": "1a6344e3-8529-487f-bc84-1112d0e12244"
               }
             ]
           }
@@ -216428,6 +218681,30 @@
       }
     ]
   },
+  "Saline County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Saline County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18074,
+            "description": "Saline County Zoning Code",
+            "url": "https://salinecountyne.gov/wp-content/uploads/sites/14/2024/11/Zoning-Regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "saline-county-nebraska-united-states-attachment.pdf",
+                "directusId": "cb27cbb5-be3f-4887-aadd-66d0ce13ff27"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Saline, Michigan, United States": {
     "reduce_min": [
       {
@@ -223956,6 +226233,68 @@
       }
     ]
   },
+  "Shelby County, Tennessee, United States": {
+    "reduce_min": [
+      {
+        "summary": "The draft UDC would reduce parking requirements, and allow reductions for on-street parking, adaptive reuse, or cross-access.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right", "other"],
+        "citations": [
+          {
+            "id": 18100,
+            "description": "Shelby County UDC",
+            "url": "https://static1.squarespace.com/static/677ebeed302db1040aa8f4d8/t/69dfe0f13c673242125b2ae5/1776279824936/DRAFT_MemphisShelbyUDC+032026.pdf",
+            "notes": "13.1.D.;\nTable 13-2;\n13.3.D.;\nPages 157, 159-163",
+            "attachments": [
+              {
+                "fileName": "shelby-county-tennessee-united-states-reduce-min1-attachment.pdf",
+                "directusId": "c045db99-d890-4fae-9e42-27e1f3fee9ff"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "shelby-county-tennessee-united-states-reduce-min1-screenshot1.png",
+                "directusId": "d85f116b-392d-411d-8abc-7765d8c1ba46"
+              },
+              {
+                "fileName": "shelby-county-tennessee-united-states-reduce-min1-screenshot2.png",
+                "directusId": "22476a9b-aebe-404d-94dd-8d188951fced"
+              },
+              {
+                "fileName": "shelby-county-tennessee-united-states-reduce-min1-screenshot3.png",
+                "directusId": "5816ee80-1cea-445a-ad86-b8c875d1b6b7"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "summary": "Parking requirements may be reduced for transit, pedestrian access, public parking, on-street parking, bike parking, or tree preservation.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["bike parking", "other", "tree preservation"],
+        "citations": [
+          {
+            "id": 18101,
+            "description": "Shelby County UDC",
+            "url": "https://www.shelbycountytn.gov/DocumentCenter/View/40803/Unified-Development-Code-ZTA-24-2?bidId=",
+            "notes": "4.5.3.E.\nPage 179",
+            "attachments": [
+              {
+                "fileName": "shelby-county-tennessee-united-states-reduce-min2-attachment.pdf",
+                "directusId": "1e113b00-aa8e-4304-8d81-50befc848e1f"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "shelby-county-tennessee-united-states-reduce-min2-screenshot.png",
+                "directusId": "8c0f173a-edf3-4dba-a961-b938a7881569"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Shelby, Iowa, United States": {
     "rm_min": [
       {
@@ -224485,6 +226824,30 @@
                 "directusId": "e208f868-fb2c-466a-b19d-63c4e542496d"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Sheridan County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Sheridan County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18073,
+            "description": "Sheridan County Zoning Code",
+            "url": "https://sheridancounty.ne.gov/pdfs/planning_zoning/Zoning_Regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "sheridan-county-nebraska-united-states-attachment.pdf",
+                "directusId": "4e769898-017a-4595-be9a-1ab74a90d50f"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -226546,6 +228909,30 @@
                 "directusId": "4b669b11-c9c1-42ed-a786-b0355b2b4976"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Sioux County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking mandates only apply to home occupations.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18081,
+            "description": "Sioux County Zoning Code",
+            "url": "https://siouxcountyne.gov/wp-content/uploads/sites/24/2025/01/Zoning-Regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "sioux-county-nebraska-united-states-attachment.pdf",
+                "directusId": "b319065b-64c8-4e5f-8ca6-566ec7761a4e"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -236515,6 +238902,35 @@
               {
                 "fileName": "st-thomas-ontario-canada-screenshot.png",
                 "directusId": "cbf85fb4-df4f-4229-97db-9016d7a298e5"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Stafford County, Virginia, United States": {
+    "reduce_min": [
+      {
+        "summary": "Parking requirements may be reduced for transit proximity or structured parking.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["frequent transit", "other"],
+        "citations": [
+          {
+            "id": 18103,
+            "description": "Stafford County Zoning Code",
+            "url": "https://library.municode.com/va/stafford_county/codes/code_of_ordinances?nodeId=COCO_CH28ZOOR_ARTVIIPALOROACRE_S28-102OREPA",
+            "notes": "Sec. 28-102.(15)",
+            "attachments": [
+              {
+                "fileName": "stafford-county-virginia-united-states-attachment.pdf",
+                "directusId": "16c260e6-8158-4995-b2d1-41efb4e9c2c7"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "stafford-county-virginia-united-states-screenshot.png",
+                "directusId": "efa0cf68-f134-4966-b36f-ddf5bb9cd61f"
               }
             ]
           }
@@ -246998,6 +249414,35 @@
       }
     ]
   },
+  "Thompson, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Nonresidential uses are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18022,
+            "description": "Thompson Zoning Code",
+            "url": "https://www.cityofthompsonnd.com/vertical/sites/%7B5AAD52F0-62CA-429F-91F5-0588A0FB9A8C%7D/uploads/Thompson_ND_City_Ordinance_261005.pdf",
+            "notes": "17.713\nPage 346",
+            "attachments": [
+              {
+                "fileName": "thompson-north-dakota-united-states-attachment.pdf",
+                "directusId": "00f95409-9698-44ad-a423-0841c8596296"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "thompson-north-dakota-united-states-screenshot.png",
+                "directusId": "4af1152b-579f-4ff5-b186-1f0297fc0c84"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Thornapple Township, Michigan, United States": {
     "add_max": [
       {
@@ -254637,6 +257082,30 @@
       }
     ]
   },
+  "Valley County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Valley County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18072,
+            "description": "Valley County Zoning Code",
+            "url": "https://valleycountyne.gov/wp-content/uploads/sites/54/2025/11/Zoning-Regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "valley-county-nebraska-united-states-attachment.pdf",
+                "directusId": "44f8ec97-cd0a-4aa5-b2ff-63a7a1053aee"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Valley Falls, Kansas, United States": {
     "rm_min": [
       {
@@ -259320,6 +261789,173 @@
       }
     ]
   },
+  "Ward County, North Dakota, United States": {
+    "rm_min": [
+      {
+        "summary": "Brillian, Burt, Carbondale, Hiddenwood, Mandan, Maryland, Newman, Passport, Rolling Green, Shealy, Tolgen, and Torning townships are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18030,
+            "description": "Brillian Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3610/Brillian-Township-1993",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation1-attachment.pdf",
+                "directusId": "7324e489-7a0c-463f-a226-d92f0ad0b242"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18031,
+            "description": "Burt Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3611/Burt-Township-1980",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation2-attachment.pdf",
+                "directusId": "db72e2d0-3f37-4f48-b724-59297106656d"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18032,
+            "description": "Carbondale Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3612/Carbondale-Township-1982",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation3-attachment.pdf",
+                "directusId": "ad18bc3e-5ccd-42ef-ac5b-51b81c1db34d"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18033,
+            "description": "Hiddenwood Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3614/Hiddenwood-Township-1988",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation4-attachment.pdf",
+                "directusId": "8b148e1f-9c23-419e-a0a2-d03b68e19f66"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18034,
+            "description": "Mandan Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3615/Mandan-Township-2005",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation5-attachment.pdf",
+                "directusId": "feda1f1c-35e7-4368-a585-901971b79f67"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18035,
+            "description": "Maryland Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3617/Maryland-Township-Ordinances-1995",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation6-attachment.pdf",
+                "directusId": "7cefd0c9-f8ca-4b4f-a12b-bc59713c9d64"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18036,
+            "description": "Newman Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3618/Newman-Township-1993",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation7-attachment.pdf",
+                "directusId": "8f9e121c-e6fe-4392-ae06-793c39b380ae"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18037,
+            "description": "Passport Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3620/Passport-Township-Ordinance-2011",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation8-attachment.pdf",
+                "directusId": "e947d4c1-424f-4247-a86c-ff36ba0a6b0f"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18038,
+            "description": "Rolling Green Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3621/Rolling-Green-Township-1978",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation9-attachment.pdf",
+                "directusId": "0e5c5ba5-f7e3-4199-ae5b-7f928d9148ad"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18039,
+            "description": "Shealy Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3852/Shealy-Township-2003",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation10-attachment.pdf",
+                "directusId": "aa32f778-db19-45a6-acd2-c5a68f47dd64"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18040,
+            "description": "Tolgen Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3624/Tolgen-Township-1981",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation11-attachment.pdf",
+                "directusId": "10cb5285-91dc-46a8-9f31-994086dba668"
+              }
+            ],
+            "screenshots": []
+          },
+          {
+            "id": 18041,
+            "description": "Torning Township Zoning Code",
+            "url": "https://www.co.ward.nd.us/DocumentCenter/View/3628/Torning-Township-2001",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "ward-county-north-dakota-united-states-citation12-attachment.pdf",
+                "directusId": "70b7b042-b4e3-4f6c-8f07-ecce25ece7bd"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Ward, Arkansas, United States": {
     "add_max": [
       {
@@ -259804,6 +262440,35 @@
               {
                 "fileName": "warren-rhode-island-united-states-screenshot.png",
                 "directusId": "d5353403-31ed-4c1c-8f33-7d7b63178184"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Warren, Vermont, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums are set at 200% of the minimums.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18104,
+            "description": "Warren Land Use and Development Regulations",
+            "url": "https://www.warrenvt.org/wp-content/uploads/2026/04/Warren-LUDR-Final-03-18-2026.pdf",
+            "notes": "3104.D(2)\nPage 116",
+            "attachments": [
+              {
+                "fileName": "warren-vermont-united-states-attachment.pdf",
+                "directusId": "58dc9f22-5229-4465-bb13-c81b6c0a5e68"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "warren-vermont-united-states-screenshot.png",
+                "directusId": "70700200-9235-4c7a-a051-a0ba6874afb6"
               }
             ]
           }
@@ -263261,6 +265926,35 @@
       }
     ]
   },
+  "Wausaukee, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "Housing for the elderly may land bank parking.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18129,
+            "description": "Wausaukee Zoning Code",
+            "url": "https://www.villageofwausaukee.com/ordinances#occdrw",
+            "notes": "Sec. 13-1-122(g)\nPage 55",
+            "attachments": [
+              {
+                "fileName": "wausaukee-wisconsin-united-states-attachment.pdf",
+                "directusId": "53585045-8261-4476-af5e-9c24b0dd7f78"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "wausaukee-wisconsin-united-states-screenshot.png",
+                "directusId": "d2e35c0f-f09d-4dae-a330-922d8a1cca6e"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Wauseon, Ohio, United States": {
     "reduce_min": [
       {
@@ -263715,6 +266409,30 @@
               {
                 "fileName": "wayland-massachusetts-united-states-screenshot.png",
                 "directusId": "ea1dd989-d211-479a-8c80-ee05a41e14ab"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Wayne County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Wayne County has no zoning or parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18080,
+            "description": "Wayne County Zoning Regulations",
+            "url": "https://waynecountyne.gov/83/County-Zoning",
+            "notes": null,
+            "attachments": [],
+            "screenshots": [
+              {
+                "fileName": "wayne-county-nebraska-united-states-screenshot.png",
+                "directusId": "c2b7ba5a-f055-4e35-bb4f-c81380490106"
               }
             ]
           }
@@ -264322,6 +267040,30 @@
                 "directusId": "3f76c0f7-1f27-43a5-9b56-d2164f5f98ab"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Webster County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "Webster County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18071,
+            "description": "Webster County Zoning Code",
+            "url": "https://webstercounty.ne.gov/pdfs/planning_zoning/zoning_regulations.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "webster-county-nebraska-united-states-attachment.pdf",
+                "directusId": "b3978a6a-8255-49c8-b787-fde916b2f26a"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -273636,6 +276378,41 @@
     ]
   },
   "Winnipeg, Manitoba, Canada": {
+    "add_max": [
+      {
+        "summary": "Parking maximums apply to large surface parking lots, low-density residential uses, and to all uses in the TOD zoning district.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right", "frequent transit", "size of project"],
+        "citations": [
+          {
+            "id": 18012,
+            "description": "Winnipeg Zoning Bylaw",
+            "url": "https://dmis.winnipeg.ca/ViewByLaw?bylawId=9111&version=C",
+            "notes": "161.(3);\nTABLE 5-9;\n171.(6);\nPages 139, 147",
+            "attachments": [
+              {
+                "fileName": "winnipeg-manitoba-canada-add-max-attachment.pdf",
+                "directusId": "befb1c23-94c1-4837-8a38-28865a01db18"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "winnipeg-manitoba-canada-add-max-screenshot1.png",
+                "directusId": "3b1d1183-1fff-453a-97b4-4effa131e6c0"
+              },
+              {
+                "fileName": "winnipeg-manitoba-canada-add-max-screenshot2.png",
+                "directusId": "0a072a17-1935-4e22-a55b-5a88e6448ac6"
+              },
+              {
+                "fileName": "winnipeg-manitoba-canada-add-max-screenshot3.png",
+                "directusId": "82fb779e-839b-42b7-bdc0-fabf0a00d4ac"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "reduce_min": [
       {
         "summary": "Since 2008, a 20% reduction is allowed citywide if the building is mixed-use and which may be doubled with an infill reduction near transit, totaling 40%. In July 2024, parking requirements for multi-family uses in infill areas were further reduced while parking requirements for affordable housing were reduced from 1.5 to 0.15 spaces per unit.",
@@ -273645,22 +276422,47 @@
           {
             "id": 12922,
             "description": "Winnipeg Zoning By-law",
-            "url": "https://clkapps.winnipeg.ca/dmis/docext/viewdoc.asp?documenttypeid=1&docid=3943&doctype=c",
+            "url": "https://dmis.winnipeg.ca/ViewByLaw?bylawId=9111&version=C",
             "notes": "TABLE 5-9;\n171.(2);\n171.(3);\nPages 137, 144 of pdf, pages 136, 143 of original document",
             "attachments": [
               {
-                "fileName": "winnipeg-manitoba-canada-reduce-min-attachment.pdf",
+                "fileName": "winnipeg-manitoba-canada-reduce-min1-attachment.pdf",
                 "directusId": "e6557a95-d132-43c6-a584-36b35e9be757"
               }
             ],
             "screenshots": [
               {
-                "fileName": "winnipeg-manitoba-canada-reduce-min-screenshot1.png",
+                "fileName": "winnipeg-manitoba-canada-reduce-min1-screenshot1.png",
                 "directusId": "d8c541e7-ad36-4cd6-b294-271bdf3d9eb5"
               },
               {
-                "fileName": "winnipeg-manitoba-canada-reduce-min-screenshot2.png",
+                "fileName": "winnipeg-manitoba-canada-reduce-min1-screenshot2.png",
                 "directusId": "8ceb9a0b-3a54-43e8-9498-7eea8d6b5417"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "summary": "Parking requirements may be reduced to accommodate a transit centre, bus loop, upgraded bus stop, or park-and-ride facility.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["frequent transit", "other"],
+        "citations": [
+          {
+            "id": 18013,
+            "description": "Winnipeg Zoning Bylaw",
+            "url": "https://dmis.winnipeg.ca/ViewByLaw?bylawId=9111&version=C",
+            "notes": "166.\nPage 143",
+            "attachments": [
+              {
+                "fileName": "winnipeg-manitoba-canada-reduce-min2-attachment.pdf",
+                "directusId": "8e44d36d-2c8f-4fd8-ab44-1d8a30dacdc1"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "winnipeg-manitoba-canada-reduce-min2-screenshot.png",
+                "directusId": "80cec376-a57b-4f8a-9c5e-32c17c6b71e2"
               }
             ]
           }
@@ -273676,7 +276478,7 @@
           {
             "id": 12919,
             "description": "Winnipeg Downtown Zoning By-law",
-            "url": "https://clkapps.winnipeg.ca/dmis/docext/ViewDoc.asp?DocumentTypeId=1&DocId=1770",
+            "url": "https://dmis.winnipeg.ca/ViewByLaw?bylawId=8901&version=C",
             "notes": "230(1)\nPage 29 of pdf, page 25 of original document",
             "attachments": [
               {
@@ -273701,7 +276503,7 @@
           {
             "id": 12920,
             "description": "Winnipeg Zoning By-law",
-            "url": "https://clkapps.winnipeg.ca/dmis/docext/viewdoc.asp?documenttypeid=1&docid=3943&doctype=c",
+            "url": "https://dmis.winnipeg.ca/ViewByLaw?bylawId=9111&version=C",
             "notes": "161.(5);\nSchedule C;\nPages 136, 235-236 of pdf, pages 135, 234-235 of original document",
             "attachments": [
               {
@@ -273727,7 +276529,7 @@
           {
             "id": 12921,
             "description": "Winnipeg By-law 26-2024",
-            "url": "https://clkapps.winnipeg.ca/dmis/docext/ViewDoc.asp?DocumentTypeId=1&DocId=8770",
+            "url": "https://dmis.winnipeg.ca/ViewByLaw?bylawId=8798",
             "notes": null,
             "attachments": [
               {
@@ -277763,6 +280565,30 @@
       }
     ]
   },
+  "Yellowhead Rural Municipality, Manitoba, Canada": {
+    "rm_min": [
+      {
+        "summary": "Parking minimums only apply to bed & breakfasts and secondary suites.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18008,
+            "description": "Yellowhead Rural Municipality Zoning Bylaw",
+            "url": "https://www.yellowheadmunicipality.ca/Home/DownloadDocument?docId=b743fb71-bda8-4e38-949c-77c3060e3107",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "yellowhead-rural-municipality-manitoba-canada-attachment.pdf",
+                "directusId": "619bb437-763a-4587-93f9-be8f34afc74a"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Yellowknife, Northwest Territories, Canada": {
     "reduce_min": [
       {
@@ -278036,6 +280862,30 @@
                 "directusId": "6d949c8b-273c-44af-9e9b-295160ceaaf6"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "York County, Nebraska, United States": {
+    "rm_min": [
+      {
+        "summary": "York County has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18066,
+            "description": "York County Zoning Code",
+            "url": "https://www.yorkcounty.ne.gov/uploads/1/4/5/5/145507130/york_county_ne_2015_adopted_zoning_regulations__6_.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "york-county-nebraska-united-states-attachment.pdf",
+                "directusId": "e4a23978-e731-499d-b253-efe713848788"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
