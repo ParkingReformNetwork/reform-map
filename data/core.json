@@ -54,6 +54,24 @@
       }
     ]
   },
+  "Abbeville, Louisiana, United States": {
+    "place": {
+      "name": "Abbeville",
+      "state": "Louisiana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "abbeville-louisiana-united-states",
+      "pop": 11186,
+      "coord": [-92.1342921, 29.9746502]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Abbeville, South Carolina, United States": {
     "place": {
       "name": "Abbeville",
@@ -7436,6 +7454,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Barrington, New Hampshire, United States": {
+    "place": {
+      "name": "Barrington",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "barrington-new-hampshire-united-states",
+      "pop": 9326,
+      "coord": [-71.047211, 43.223191]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -16147,6 +16183,24 @@
           "residential, multi-family"
         ],
         "date": "2025-05-13"
+      }
+    ]
+  },
+  "Broussard, Louisiana, United States": {
+    "place": {
+      "name": "Broussard",
+      "state": "Louisiana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "broussard-louisiana-united-states",
+      "pop": 13417,
+      "coord": [-91.9612413, 30.1471506]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -29701,11 +29755,19 @@
       "pop": 11564,
       "coord": [-90.1009108, 30.4754702]
     },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
         "scope": ["city center / business district"],
-        "land": ["commercial"]
+        "land": ["commercial"],
+        "date": "2015-11-17"
       }
     ]
   },
@@ -44861,6 +44923,24 @@
       }
     ]
   },
+  "Fort Benton, Montana, United States": {
+    "place": {
+      "name": "Fort Benton",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "fort-benton-montana-united-states",
+      "pop": 1449,
+      "coord": [-110.6716371, 47.8176482]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Fort Bragg, California, United States": {
     "place": {
       "name": "Fort Bragg",
@@ -54893,6 +54973,24 @@
       }
     ]
   },
+  "Hampton, New Hampshire, United States": {
+    "place": {
+      "name": "Hampton",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "hampton-new-hampshire-united-states",
+      "pop": 16214,
+      "coord": [-70.8378746, 42.9417199]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
+      }
+    ]
+  },
   "Hampton, New Jersey, United States": {
     "place": {
       "name": "Hampton",
@@ -60299,6 +60397,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Houma, Louisiana, United States": {
+    "place": {
+      "name": "Houma",
+      "state": "Louisiana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "houma-louisiana-united-states",
+      "pop": 33406,
+      "coord": [-90.7195348, 29.5957696]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
       }
     ]
   },
@@ -85726,6 +85842,24 @@
       }
     ]
   },
+  "Moore, Montana, United States": {
+    "place": {
+      "name": "Moore",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "moore-montana-united-states",
+      "pop": 194,
+      "coord": [-109.696854, 46.975523]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Moore, Oklahoma, United States": {
     "place": {
       "name": "Moore",
@@ -88984,6 +89118,37 @@
       }
     ]
   },
+  "Nashua, New Hampshire, United States": {
+    "place": {
+      "name": "Nashua",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "nashua-new-hampshire-united-states",
+      "pop": 91322,
+      "coord": [-71.4677032, 42.7656251]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Nashville, Arkansas, United States": {
     "place": {
       "name": "Nashville",
@@ -90678,6 +90843,13 @@
         "land": ["all uses"]
       }
     ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": ["all uses", "commercial", "industrial", "medical", "other"]
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
@@ -91430,6 +91602,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Newmarket, New Hampshire, United States": {
+    "place": {
+      "name": "Newmarket",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "newmarket-new-hampshire-united-states",
+      "pop": 9430,
+      "coord": [-70.9357843, 43.0796182]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["residential, all uses"]
       }
     ]
   },
@@ -112538,6 +112728,24 @@
       }
     ]
   },
+  "Salem, New Hampshire, United States": {
+    "place": {
+      "name": "Salem",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "salem-new-hampshire-united-states",
+      "pop": 30089,
+      "coord": [-71.2009035, 42.7884957]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Salem, Ohio, United States": {
     "place": {
       "name": "Salem",
@@ -117218,7 +117426,27 @@
       "coord": [-93.7477839, 32.5135356],
       "repeal": true
     },
+    "add_max": [
+      {
+        "status": "repealed",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "medical", "other"],
+        "date": "2025-10-28"
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
     "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": ["all uses", "commercial", "industrial", "other"]
+      },
       {
         "status": "adopted",
         "scope": ["citywide"],
@@ -132273,6 +132501,24 @@
       }
     ]
   },
+  "Valier, Montana, United States": {
+    "place": {
+      "name": "Valier",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "valier-montana-united-states",
+      "pop": 530,
+      "coord": [-112.2497259, 48.3078354]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
+      }
+    ]
+  },
   "Vallejo, California, United States": {
     "place": {
       "name": "Vallejo",
@@ -140891,6 +141137,24 @@
         "status": "adopted",
         "scope": ["transit-oriented"],
         "land": ["residential, multi-family"]
+      }
+    ]
+  },
+  "Wibaux, Montana, United States": {
+    "place": {
+      "name": "Wibaux",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "wibaux-montana-united-states",
+      "pop": 462,
+      "coord": [-104.2215171, 46.910018]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },

@@ -90,6 +90,25 @@
       }
     ]
   },
+  "Abbeville, Louisiana, United States": {
+    "rm_min": [
+      {
+        "summary": "Abbeville only has zoning restrictions for mobile homes and historic preservation. There are no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18161,
+            "description": "Abbeville Building Permits",
+            "url": "https://cityofabbeville.net/building-permit/",
+            "notes": null,
+            "attachments": [],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Abbeville, South Carolina, United States": {
     "rm_min": [
       {
@@ -3282,7 +3301,7 @@
           {
             "id": 11453,
             "description": "Alexandria Land Development Code",
-            "url": "https://www.cityofalexandriala.com/sites/default/files/2015%20COA%20Land%20Development%20Code_3.pdf",
+            "url": "https://www.cityofalexandriala.com/wp-content/uploads/2024/12/2015-COA-Land-Development-Code_3.pdf",
             "notes": "§7.2.6. Maximum\nPage 122",
             "attachments": [
               {
@@ -3309,7 +3328,7 @@
           {
             "id": 11454,
             "description": "Alexandria Land Development Code",
-            "url": "https://www.cityofalexandriala.com/sites/default/files/2015%20COA%20Land%20Development%20Code_3.pdf",
+            "url": "https://www.cityofalexandriala.com/wp-content/uploads/2024/12/2015-COA-Land-Development-Code_3.pdf",
             "notes": "§4.3.2.D.\n§7.2.2.C.\nPages 46, 118",
             "attachments": [
               {
@@ -14841,6 +14860,35 @@
               {
                 "fileName": "barrington-illinois-united-states-screenshot.png",
                 "directusId": "4ed7487a-c3cb-48a5-bde1-b876fb98e17c"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Barrington, New Hampshire, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums are set at 110% of the minimums.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18172,
+            "description": "Barrington Site Plan Regulations",
+            "url": "https://www.barrington.nh.gov/sites/g/files/vyhlif2766/f/uploads/barrington_site_plan_review_regulations_amended_01_apr_2025_1.pdf",
+            "notes": "5.23.13(1)\nPage 70",
+            "attachments": [
+              {
+                "fileName": "barrington-new-hampshire-united-states-attachment.pdf",
+                "directusId": "e620f7d8-f050-4d34-b480-fe08751df38c"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "barrington-new-hampshire-united-states-screenshot.png",
+                "directusId": "f448646a-e783-4e9b-9675-f03ee9245ed0"
               }
             ]
           }
@@ -32026,6 +32074,30 @@
                 "directusId": "454605b2-8771-43ad-bc9b-295b92d658e1"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Broussard, Louisiana, United States": {
+    "rm_min": [
+      {
+        "summary": "Broussard has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18162,
+            "description": "Broussard Zoning Code",
+            "url": "https://cityofbroussard.com/documents/legacy-home-showpublisheddocument-1306-638803925562770000.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "broussard-louisiana-united-states-attachment.pdf",
+                "directusId": "6a39977f-87f4-4f4c-8a0b-60b01d81ad93"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -58551,6 +58623,33 @@
     ]
   },
   "Covington, Louisiana, United States": {
+    "add_max": [
+      {
+        "summary": "Surface parking maximums are set at 125% of the minimums.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18166,
+            "description": "Covington Zoning Code",
+            "url": "https://library.municode.com/la/covington/codes/code_of_ordinances?nodeId=PTIICOOR_APXBCOZOOR2010_PT4GEPR_S4.1OREPA",
+            "notes": "4.109.",
+            "attachments": [
+              {
+                "fileName": "covington-louisiana-united-states-add-max-attachment.pdf",
+                "directusId": "7bc3e957-ef00-45ba-b354-a6130208f2b2"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "covington-louisiana-united-states-add-max-screenshot.png",
+                "directusId": "779dfb39-20eb-4216-a5c1-588e6e3391a3"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "rm_min": [
       {
         "summary": "Commercial establishments in the Division of St. John do not have any off-street parking requirements.",
@@ -58564,14 +58663,32 @@
             "notes": "PART 4. - GENERAL PROVISIONS\nSec. 4.1. - Off-street parking.\n4.101.1. Applicability.\n5.",
             "attachments": [
               {
-                "fileName": "covington-louisiana-united-states-attachment.pdf",
+                "fileName": "covington-louisiana-united-states-remove-min-citation1-attachment.pdf",
                 "directusId": "ec2a3cda-c2dc-4f2b-b9d7-20f6b555859f"
               }
             ],
             "screenshots": [
               {
-                "fileName": "covington-louisiana-united-states-screenshot.png",
+                "fileName": "covington-louisiana-united-states-remove-min-citation1-screenshot.png",
                 "directusId": "6c47a6de-5bd0-44cd-89b0-09b8bf909b14"
+              }
+            ]
+          },
+          {
+            "id": 18167,
+            "description": "Covington Ordinance 2015-24",
+            "url": "https://covla.com/wp-content/uploads/2020/04/11202015_Untitled__2015112011314700.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "covington-louisiana-united-states-remove-min-citation2-attachment.pdf",
+                "directusId": "96dde8d0-a416-4274-aee7-a9a45577c322"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "covington-louisiana-united-states-remove-min-citation2-screenshot.png",
+                "directusId": "fdb967f8-94de-4215-9860-f4495a865b12"
               }
             ]
           }
@@ -87706,6 +87823,35 @@
       }
     ]
   },
+  "Fort Benton, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "The central business district is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18168,
+            "description": "Fort Benton Zoning Code",
+            "url": "https://static1.squarespace.com/static/5c13cdd98ab722d32119ec08/t/67e1a90413fa1157296d5213/1742842120621/City+Ordinances+%282017%29.pdf",
+            "notes": "17.28.080\nPage 236",
+            "attachments": [
+              {
+                "fileName": "fort-benton-montana-united-states-attachment.pdf",
+                "directusId": "ad9c72a2-eb45-47ed-b7b7-c522c6d30320"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "fort-benton-montana-united-states-screenshot.png",
+                "directusId": "0e547592-633e-4828-a974-96abf95cd07a"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Fort Bragg, California, United States": {
     "add_max": [
       {
@@ -103746,7 +103892,7 @@
           {
             "id": 9288,
             "description": "Gretna Unified Development Code",
-            "url": "https://www.gretnala.com/wp-content/uploads/2024/05/Gretna-UDC-4-11-24.pdf",
+            "url": "https://www.gretnala.com/wp-content/uploads/2026/09/Gretna-UDC-10-8-25-rev1.pdf",
             "notes": "ARTICLE IV: SITE DEVELOPMENT AND DESIGN STANDARDS\nDivision 2. Off-Street Parking and Loading\nSec. 58-182 Parking Specifications\n(b)(2)\nPage 217",
             "attachments": [
               {
@@ -107019,6 +107165,35 @@
               {
                 "fileName": "hampton-new-brunswick-canada-screenshot.png",
                 "directusId": "aa9aac03-4def-499d-a959-5bce31643926"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Hampton, New Hampshire, United States": {
+    "rm_min": [
+      {
+        "summary": "No off-street parking is required for any commercial building in the Business-Seasonal District south of 1st Street not providing sleeping quarters.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18175,
+            "description": "Hampton Zoning Code",
+            "url": "https://ecode360.com/45494226#45494227",
+            "notes": "§ ZO-6.1.6.1.1",
+            "attachments": [
+              {
+                "fileName": "hampton-new-hampshire-united-states-attachment.pdf",
+                "directusId": "2a3b34b4-1e47-4fe6-85bd-1e196b473ed3"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "hampton-new-hampshire-united-states-screenshot.png",
+                "directusId": "5deb9c94-81a8-4e88-a14f-fd082cb1a518"
               }
             ]
           }
@@ -116917,6 +117092,35 @@
               {
                 "fileName": "houghton-michigan-united-states-screenshot2.png",
                 "directusId": "2f29080d-33a6-4442-a44f-effe5617f1b6"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Houma, Louisiana, United States": {
+    "reduce_min": [
+      {
+        "summary": "Banks, offices, and commercial uses excepting restaurants have reduced parking requirements in the C-1 Central Business District.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18163,
+            "description": "Houma-Terrebonne Parish Zoning Code",
+            "url": "https://library.municode.com/la/terrebonne_parish/codes/code_of_ordinances?nodeId=PTIIPACO_CH28ZO_ARTVIIOREPAORETRLO_S28-138OREPAORELOREZO",
+            "notes": "Sec. 28-138.",
+            "attachments": [
+              {
+                "fileName": "houma-louisiana-united-states-attachment.pdf",
+                "directusId": "0436e4f5-a60c-47f9-889f-9c7febcf71b9"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "houma-louisiana-united-states-screenshot.png",
+                "directusId": "01addedc-3e43-4e0b-92d0-0aea135bcd82"
               }
             ]
           }
@@ -166639,6 +166843,35 @@
       }
     ]
   },
+  "Moore, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "The C-1 Commercial District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18169,
+            "description": "Moore Zoning Code",
+            "url": "https://codelibrary.amlegal.com/codes/mooremt/latest/moore_mt/0-0-0-1904",
+            "notes": "§ 152.03(C)(5)",
+            "attachments": [
+              {
+                "fileName": "moore-montana-united-states-attachment.pdf",
+                "directusId": "b3e1ba76-af7d-471c-8ff0-0d2f63feec06"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "moore-montana-united-states-screenshot.png",
+                "directusId": "7164a78d-62d4-4f6f-a4ec-007e21634991"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Moore, Oklahoma, United States": {
     "reduce_min": [
       {
@@ -172927,6 +173160,62 @@
       }
     ]
   },
+  "Nashua, New Hampshire, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums apply to most multi-family and nonresidential uses.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18177,
+            "description": "Nashua Land Use Code",
+            "url": "https://ecode360.com/8733048#8733089",
+            "notes": "§ 190-198A",
+            "attachments": [
+              {
+                "fileName": "nashua-new-hampshire-united-states-add-max-attachment.pdf",
+                "directusId": "cd90bdd7-935c-4bf2-9328-0f175b572d75"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "nashua-new-hampshire-united-states-add-max-screenshot.png",
+                "directusId": "04e3f868-bc7a-45e1-9df6-aa790086822f"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "summary": "The  D-1 Downtown District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18176,
+            "description": "Nashua Land Use Code",
+            "url": "https://ecode360.com/8730754",
+            "notes": "§ 190-20B(8)(a)",
+            "attachments": [
+              {
+                "fileName": "nashua-new-hampshire-united-states-remove-min-attachment.pdf",
+                "directusId": "712e4a3a-78e3-4f00-b084-989f55ba9ed4"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "nashua-new-hampshire-united-states-remove-min-screenshot.png",
+                "directusId": "ab3bd838-1ea2-4d9e-a155-dfd9bec08913"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Nashville, Arkansas, United States": {
     "rm_min": [
       {
@@ -176239,6 +176528,37 @@
         ]
       }
     ],
+    "reduce_min": [
+      {
+        "summary": "On-street parking may count towards requirements for commercial uses in the HU-MU, C-1, C-2, C-3, MU-1 and MU-2 Districts. Nonresidential uses may substitute bike parking for car parking, and all uses may reduce requirements by providing EV chargers.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["bike parking", "other"],
+        "citations": [
+          {
+            "id": 18165,
+            "description": "New Orleans Zoning Code",
+            "url": "https://czo.nola.gov/article-22/#22-5",
+            "notes": "22.5.B;\n22.5.E;\n22.5.F",
+            "attachments": [
+              {
+                "fileName": "new-orleans-louisiana-united-states-reduce-min-attachment.pdf",
+                "directusId": "9c7bc6f4-d81e-4046-94c6-7fc55bed7ded"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "new-orleans-louisiana-united-states-reduce-min-screenshot1.png",
+                "directusId": "ad2df907-d10f-4fcf-9d4f-6c930b97354e"
+              },
+              {
+                "fileName": "new-orleans-louisiana-united-states-reduce-min-screenshot2.png",
+                "directusId": "b30f82da-ed47-4305-bbc2-fa2e254a3a36"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "rm_min": [
       {
         "summary": "No parking minimum requirements in the Historic Core, part of the Historic Urban Neighborhood (HU-B1A) and Central Business District. Also exempt, in Historic Urban Neighborhood Districts: 1) all single-family and two-family dwellings on lots 30 feet or less. 2) a single-family or two-family dwelling on a blockface where 40% of those existing dwellings have no off-street parking. Also exempt: the first 3,000 square feet in gross floor area for commercial uses in the HMC-2 district, and the first 5,000 square feet in gross floor area for commercial uses in HU-B1, HU-MU and MU-1 Districts, except for shopping center configurations.",
@@ -177750,6 +178070,35 @@
               {
                 "fileName": "newington-connecticut-united-states-screenshot.png",
                 "directusId": "ec5afaf6-a6e3-4900-b842-9a98f5fe176a"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Newmarket, New Hampshire, United States": {
+    "rm_min": [
+      {
+        "summary": "Residential uses in the Village corridor, center are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18173,
+            "description": "Newmarket Zoning Code",
+            "url": "https://library.municode.com/nh/newmarket/codes/code_of_ordinances?nodeId=PTIICOOR_CH32ZO_ARTIIBAZODI_S32-45VICODI",
+            "notes": "Sec. 32-45.(d)(4)b.",
+            "attachments": [
+              {
+                "fileName": "newmarket-new-hampshire-united-states-attachment.pdf",
+                "directusId": "84f9cb5c-369d-4896-9fe0-6aca3949aca2"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "newmarket-new-hampshire-united-states-screenshot.png",
+                "directusId": "11a04ffe-ac84-4827-af8e-2cf3a721fb86"
               }
             ]
           }
@@ -218817,6 +219166,35 @@
       }
     ]
   },
+  "Salem, New Hampshire, United States": {
+    "rm_min": [
+      {
+        "summary": "The Commercial-Industrial Subdistrict A is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18174,
+            "description": "Salem Zoning Code",
+            "url": "https://www.salemnh.gov/DocumentCenter/View/6536/Chapter-490---Zoning-with-attachments",
+            "notes": "§ 490-701.B.(1)(c)\nPage 67",
+            "attachments": [
+              {
+                "fileName": "salem-new-hampshire-united-states-attachment.pdf",
+                "directusId": "7c161f13-4b5d-4283-98a7-ddb500d88dc6"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "salem-new-hampshire-united-states-screenshot.png",
+                "directusId": "1eef72f2-91ff-4070-9ec4-fcf9b8a0817f"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Salem, Ohio, United States": {
     "rm_min": [
       {
@@ -228355,7 +228733,94 @@
     ]
   },
   "Shreveport, Louisiana, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums were set at 115% of the minimums for nonresidential uses over 15,000 square feet excluding restaurants until 2025.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right", "size of project"],
+        "citations": [
+          {
+            "id": 11610,
+            "description": "Shreveport Zoning Code",
+            "url": "https://library.municode.com/la/shreveport/codes/unified_development_code?nodeId=ART8OREPALO_8.1GEPR",
+            "notes": "8.1.D.2.",
+            "attachments": [
+              {
+                "fileName": "shreveport-louisiana-united-states-add-max-attachment.pdf",
+                "directusId": "5ffb14dc-0955-430e-84d8-2b71e55d21be"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "shreveport-louisiana-united-states-add-max-screenshot.png",
+                "directusId": "62a6d465-dde8-457b-a626-5126cae3872e"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "summary": "Prior to the removal of parking mandates, existing non-residential structures 60 years of age or older were exempt from parking requirements regardless of any change in use or intensity of use. Parking requirements could also be reduced through motorcycle parking or bikeshare facilities.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["historic preservation", "other"],
+        "citations": [
+          {
+            "id": 11611,
+            "description": "Shreveport Zoning Code",
+            "url": "https://library.municode.com/la/shreveport/codes/unified_development_code?nodeId=ART8OREPALO_8.3REOREVEBIPASP",
+            "notes": "8.3.A.6.\n8.3.B.2.\n8.12.B.",
+            "attachments": [
+              {
+                "fileName": "shreveport-louisiana-united-states-reduce-min-attachment.pdf",
+                "directusId": "bb479b06-ec9b-43b8-8595-4e05786009e3"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "shreveport-louisiana-united-states-reduce-min-screenshot1.png",
+                "directusId": "49c153b1-8888-4d47-ac8c-6ef5606427a4"
+              },
+              {
+                "fileName": "shreveport-louisiana-united-states-reduce-min-screenshot2.png",
+                "directusId": "05c94ffc-401e-4b45-a044-03c49e6ded12"
+              },
+              {
+                "fileName": "shreveport-louisiana-united-states-reduce-min-screenshot3.png",
+                "directusId": "28b5ab9a-8d82-4f72-8901-d3546c7d95f9"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "rm_min": [
+      {
+        "summary": "Prior to the full removal of parking mandates, the D-1 District and the use \"neighborhood commercial establishment\" were exempt from all parking requirements. Lots of 5,000 square feet or less in lot area in the R-UC District, and non-residential uses of 2,500 square feet or less in the C-1, C-UC, and I-MU Districts were exempt from parking requirements.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right", "size of project"],
+        "citations": [
+          {
+            "id": 11612,
+            "description": "Shreveport Zoning Code",
+            "url": "https://library.municode.com/la/shreveport/codes/unified_development_code?nodeId=ART8OREPALO_8.13PAEX",
+            "notes": "8.13.B.",
+            "attachments": [
+              {
+                "fileName": "shreveport-louisiana-united-states-remove-min1-attachment.pdf",
+                "directusId": "2a3c4408-2a83-419f-8424-da7cbfc15e55"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "shreveport-louisiana-united-states-remove-min1-screenshot.png",
+                "directusId": "cc99cec9-c77f-47d9-95a8-a21104bbe134"
+              }
+            ]
+          }
+        ]
+      },
       {
         "summary": "Shreveport removed all parking mandates in October 2025.",
         "reporter": "Chris Lyon",
@@ -228368,17 +228833,17 @@
             "notes": null,
             "attachments": [
               {
-                "fileName": "shreveport-louisiana-united-states-citation1-attachment.pdf",
+                "fileName": "shreveport-louisiana-united-states-remove-min2-citation1-attachment.pdf",
                 "directusId": "ba5b2de2-0966-460d-bc1b-c072642c43b1"
               }
             ],
             "screenshots": [
               {
-                "fileName": "shreveport-louisiana-united-states-citation1-screenshot1.png",
+                "fileName": "shreveport-louisiana-united-states-remove-min2-citation1-screenshot1.png",
                 "directusId": "7b09f4a9-67a9-486b-bf60-e0378c6f7f3f"
               },
               {
-                "fileName": "shreveport-louisiana-united-states-citation1-screenshot2.png",
+                "fileName": "shreveport-louisiana-united-states-remove-min2-citation1-screenshot2.png",
                 "directusId": "5b07c957-2158-4f1f-9858-dc14c84ad257"
               }
             ]
@@ -228389,6 +228854,19 @@
             "url": "https://shreveportla.primegov.com/Portal/Meeting?meetingTemplateId=1401",
             "notes": null,
             "attachments": [],
+            "screenshots": []
+          },
+          {
+            "id": 18164,
+            "description": "Shreveport Unified Development Code",
+            "url": "https://library.municode.com/la/shreveport/codes/unified_development_code?nodeId=ART8OREPALO",
+            "notes": "Article 8",
+            "attachments": [
+              {
+                "fileName": "shreveport-louisiana-united-states-remove-min2-citation3-attachment.pdf",
+                "directusId": "bf73e130-0a74-4539-8f65-1206e9e5cc2a"
+              }
+            ],
             "screenshots": []
           }
         ]
@@ -257533,6 +258011,35 @@
       }
     ]
   },
+  "Valier, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "Retail uses in the Commercial D Zone are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18171,
+            "description": "Valier Zoning Code",
+            "url": "https://codelibrary.amlegal.com/codes/valiermt/latest/valier_mt/0-0-0-1469",
+            "notes": "11-7-2",
+            "attachments": [
+              {
+                "fileName": "valier-montana-united-states-attachment.pdf",
+                "directusId": "0965a6ad-d586-4152-8156-bac90d0c465d"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "valier-montana-united-states-screenshot.png",
+                "directusId": "fe64f9d3-2ff6-47eb-9e02-e404f83e3d1f"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Vallejo, California, United States": {
     "reduce_min": [
       {
@@ -270039,7 +270546,7 @@
           {
             "id": 13459,
             "description": "West Monroe Zoning Code",
-            "url": "https://library.municode.com/LA/West%20Monroe/codes/code_of_ordinances?nodeId=PT12PLDE_CH5ZO_ARTBDI_S12-5020DODEDI",
+            "url": "https://library.municode.com/la/west_monroe/codes/code_of_ordinances?nodeId=PT12PLDE_CH5ZO_ARTBDI_S12-5020DODEDI",
             "notes": "Sec. 12-5020.(b)(4);\nSec. 12-5020.1.(b)(4)",
             "attachments": [
               {
@@ -273989,6 +274496,35 @@
               {
                 "fileName": "whitman-massachusetts-united-states-screenshot.png",
                 "directusId": "95630c18-fdb9-46e2-be90-100a52cc5a24"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Wibaux, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "The C-1 Central Business District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18170,
+            "description": "Wibaux Zoning Code",
+            "url": "https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Ftownofwibaux.com%2Fwp-content%2Fuploads%2F2026%2F08%2Ftown-of-wibaux-code-of-ordinances-title-15-land-usage.docx&wdOrigin=BROWSELINK",
+            "notes": "153.238(B)(2)\nPage 111",
+            "attachments": [
+              {
+                "fileName": "wibaux-montana-united-states-attachment.docx",
+                "directusId": "282323cf-0b77-40fd-8b49-4976554ecd15"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "wibaux-montana-united-states-screenshot.png",
+                "directusId": "4c57a7b7-648e-4a7d-ac9d-b41096fd1344"
               }
             ]
           }
