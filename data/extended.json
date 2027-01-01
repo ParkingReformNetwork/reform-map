@@ -90,6 +90,25 @@
       }
     ]
   },
+  "Abbeville, Louisiana, United States": {
+    "rm_min": [
+      {
+        "summary": "Abbeville only has zoning restrictions for mobile homes and historic preservation. There are no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18161,
+            "description": "Abbeville Building Permits",
+            "url": "https://cityofabbeville.net/building-permit/",
+            "notes": null,
+            "attachments": [],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Abbeville, South Carolina, United States": {
     "rm_min": [
       {
@@ -3282,7 +3301,7 @@
           {
             "id": 11453,
             "description": "Alexandria Land Development Code",
-            "url": "https://www.cityofalexandriala.com/sites/default/files/2015%20COA%20Land%20Development%20Code_3.pdf",
+            "url": "https://www.cityofalexandriala.com/wp-content/uploads/2024/12/2015-COA-Land-Development-Code_3.pdf",
             "notes": "§7.2.6. Maximum\nPage 122",
             "attachments": [
               {
@@ -3309,7 +3328,7 @@
           {
             "id": 11454,
             "description": "Alexandria Land Development Code",
-            "url": "https://www.cityofalexandriala.com/sites/default/files/2015%20COA%20Land%20Development%20Code_3.pdf",
+            "url": "https://www.cityofalexandriala.com/wp-content/uploads/2024/12/2015-COA-Land-Development-Code_3.pdf",
             "notes": "§4.3.2.D.\n§7.2.2.C.\nPages 46, 118",
             "attachments": [
               {
@@ -4906,14 +4925,14 @@
   "Altoona, Wisconsin, United States": {
     "add_max": [
       {
-        "summary": "Parking maximums exist for all uses citywide.",
+        "summary": "Parking maximums existed for all uses citywide until 2026.",
         "reporter": "Samuel Deetz",
         "requirements": ["by right"],
         "citations": [
           {
             "id": 11455,
             "description": "Altoona Zoning Code",
-            "url": "https://cms2.revize.com/revize/altoonawi/Municipal%20Code/19.52%20Parking%20and%20Loading%20Spaces%20(click%20to%20view).pdf?t=202510091346530&t=202510091346530",
+            "url": "https://cms2.revize.com/revize/altoonawi/Municipal%20Code/Updated%20Title%2019_Clean_20261026.pdf",
             "notes": "19.52.030.A.\nPages 4-6",
             "attachments": [
               {
@@ -4933,25 +4952,59 @@
     ],
     "reduce_min": [
       {
-        "summary": "In Blocks 1, 2, 7, and 8 of the original plat of East Eau Claire, now City of Altoona, the minimum automobile parking requirement for commercial uses is fifty percent (50%) of the minimums set forth in the tables.",
+        "summary": "In Blocks 1, 2, 7, and 8 of the original plat of East Eau Claire, now City of Altoona, the minimum automobile parking requirement for commercial uses was fifty percent (50%) of the minimums set forth in the tables until 2026.",
         "reporter": "Samuel Deetz",
         "requirements": ["by right"],
         "citations": [
           {
             "id": 11456,
             "description": "Altoona Zoning Code",
-            "url": "https://cms2.revize.com/revize/altoonawi/Municipal%20Code/19.52%20Parking%20and%20Loading%20Spaces%20(click%20to%20view).pdf?t=202510091346530&t=202510091346530",
+            "url": "https://cms2.revize.com/revize/altoonawi/Municipal%20Code/Updated%20Title%2019_Clean_20261026.pdf",
             "notes": "19.52.040.E.\nPage 6",
             "attachments": [
               {
-                "fileName": "altoona-wisconsin-united-states-reduce-min-attachment.pdf",
+                "fileName": "altoona-wisconsin-united-states-reduce-min1-attachment.pdf",
                 "directusId": "ac64bda9-2d0b-4065-b0c4-44bf9e7df6a2"
               }
             ],
             "screenshots": [
               {
-                "fileName": "altoona-wisconsin-united-states-reduce-min-screenshot.png",
+                "fileName": "altoona-wisconsin-united-states-reduce-min1-screenshot.png",
                 "directusId": "8d5efe3c-b0af-4b0d-8130-366fe1dc51e1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "summary": "Parking requirements may be reduced for transit proximity, tree preservation, on-street parking, affordable housing, or universal design.",
+        "reporter": "Samuel Deetz",
+        "requirements": [
+          "frequent transit",
+          "other",
+          "supportive housing",
+          "tree preservation"
+        ],
+        "citations": [
+          {
+            "id": 18196,
+            "description": "Altoona Zoning and Subdivision Code",
+            "url": "https://cms2.revize.com/revize/altoonawi/Municipal%20Code/Updated%20Title%2019_Clean_20261026.pdf",
+            "notes": "Table 19.06.06(B)(5)(a)\nPages 149-150",
+            "attachments": [
+              {
+                "fileName": "altoona-wisconsin-united-states-reduce-min2-attachment.pdf",
+                "directusId": "9e17114f-dd53-4786-b591-0c1254c23a84"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "altoona-wisconsin-united-states-reduce-min2-screenshot1.png",
+                "directusId": "49ca21c8-9fe1-4b03-b068-ec13bedcb89f"
+              },
+              {
+                "fileName": "altoona-wisconsin-united-states-reduce-min2-screenshot2.png",
+                "directusId": "55257231-4746-4a21-ac2f-d1459b100470"
               }
             ]
           }
@@ -14848,6 +14901,35 @@
       }
     ]
   },
+  "Barrington, New Hampshire, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums are set at 110% of the minimums.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18172,
+            "description": "Barrington Site Plan Regulations",
+            "url": "https://www.barrington.nh.gov/sites/g/files/vyhlif2766/f/uploads/barrington_site_plan_review_regulations_amended_01_apr_2025_1.pdf",
+            "notes": "5.23.13(1)\nPage 70",
+            "attachments": [
+              {
+                "fileName": "barrington-new-hampshire-united-states-attachment.pdf",
+                "directusId": "e620f7d8-f050-4d34-b480-fe08751df38c"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "barrington-new-hampshire-united-states-screenshot.png",
+                "directusId": "f448646a-e783-4e9b-9675-f03ee9245ed0"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Barrington, New Jersey, United States": {
     "reduce_min": [
       {
@@ -16590,6 +16672,62 @@
       }
     ]
   },
+  "Bayside, Wisconsin, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums apply to single-family dwellings.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18203,
+            "description": "Bayside Zoning Code",
+            "url": "https://ecode360.com/42796871#42797423",
+            "notes": "§ 125-103(q)(1)",
+            "attachments": [
+              {
+                "fileName": "bayside-wisconsin-united-states-add-max-attachment.pdf",
+                "directusId": "ef9f395a-a142-482f-8c4c-f18b12ab2f37"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "bayside-wisconsin-united-states-add-max-screenshot.png",
+                "directusId": "59be7c78-c515-4253-b106-e67e634a9402"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "summary": "When the application of the off-street parking regulations results in a requirement of not more than three spaces on a single lot in a business district, such parking spaces need not be provided.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right", "size of project"],
+        "citations": [
+          {
+            "id": 18202,
+            "description": "Bayside Zoning Code",
+            "url": "https://ecode360.com/42796871#42797423",
+            "notes": "§ 125-103(h)",
+            "attachments": [
+              {
+                "fileName": "bayside-wisconsin-united-states-remove-min-attachment.pdf",
+                "directusId": "abf2db27-d0c9-4c91-8767-3d497564abc5"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "bayside-wisconsin-united-states-remove-min-screenshot.png",
+                "directusId": "114d6570-ef61-46ea-8d3a-8c4514ac9960"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Bazine, Kansas, United States": {
     "rm_min": [
       {
@@ -16840,6 +16978,30 @@
                 "directusId": "1f9fd81c-6b4a-4df1-8398-ff0efad05628"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Bearcreek, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "Bearcreek has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18180,
+            "description": "Bearcreek Zoning Code",
+            "url": "https://townofbearcreekmt.com/wp-content/uploads/2023/02/8.ZoningRegs.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "bearcreek-montana-united-states-attachment.pdf",
+                "directusId": "d3c53975-2c42-44b2-bc1c-36def11dd5cf"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -18076,6 +18238,35 @@
               {
                 "fileName": "belfast-maine-united-states-remove-min-screenshot2.jpg",
                 "directusId": "6b171fb1-6b9b-4743-b711-f50aea987d37"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Belgium, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "Commercial and industrial use may land bank parking.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18188,
+            "description": "Belgium Zoning Code",
+            "url": "https://ecode360.com/9038300",
+            "notes": "§ 270-50C",
+            "attachments": [
+              {
+                "fileName": "belgium-wisconsin-united-states-attachment.pdf",
+                "directusId": "9aa5a359-cec2-48b0-9640-7b8f4d82362b"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "belgium-wisconsin-united-states-screenshot.png",
+                "directusId": "57b2ba59-90cc-4fd5-a4e2-68749e0455d9"
               }
             ]
           }
@@ -32026,6 +32217,30 @@
                 "directusId": "454605b2-8771-43ad-bc9b-295b92d658e1"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Broussard, Louisiana, United States": {
+    "rm_min": [
+      {
+        "summary": "Broussard has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18162,
+            "description": "Broussard Zoning Code",
+            "url": "https://cityofbroussard.com/documents/legacy-home-showpublisheddocument-1306-638803925562770000.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "broussard-louisiana-united-states-attachment.pdf",
+                "directusId": "6a39977f-87f4-4f4c-8a0b-60b01d81ad93"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -54728,6 +54943,62 @@
       }
     ]
   },
+  "Columbus, Wisconsin, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums may only exceed the minimums with specific and reasonable justification.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18191,
+            "description": "Columbus Zoning Code",
+            "url": "https://library.municode.com/wi/columbus/codes/code_of_ordinances?nodeId=MUCO_CH114ZO_ARTVSUUSSTRE_DIV5OREPALO_S114-125PALO",
+            "notes": "Sec. 114-125.(12)(a)",
+            "attachments": [
+              {
+                "fileName": "columbus-wisconsin-united-states-add-max-attachment.pdf",
+                "directusId": "75a43803-6963-4831-a65c-3766a4a5a5eb"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "columbus-wisconsin-united-states-add-max-screenshot.png",
+                "directusId": "3b5fc87c-814c-4200-9d35-5d8db6d87879"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "summary": "Parking may be land banked.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18192,
+            "description": "Columbus Zoning Code",
+            "url": "https://library.municode.com/wi/columbus/codes/code_of_ordinances?nodeId=MUCO_CH114ZO_ARTVSUUSSTRE_DIV5OREPALO_S114-125PALO",
+            "notes": "Sec. 114-125.(12)(b)",
+            "attachments": [
+              {
+                "fileName": "columbus-wisconsin-united-states-reduce-min-attachment.pdf",
+                "directusId": "9951a03e-b295-48c7-900f-1292a8978978"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "columbus-wisconsin-united-states-reduce-min-screenshot.png",
+                "directusId": "111e6bfb-2d4b-459b-820d-15b762260c9a"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Colville, Washington, United States": {
     "reduce_min": [
       {
@@ -58551,6 +58822,33 @@
     ]
   },
   "Covington, Louisiana, United States": {
+    "add_max": [
+      {
+        "summary": "Surface parking maximums are set at 125% of the minimums.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18166,
+            "description": "Covington Zoning Code",
+            "url": "https://library.municode.com/la/covington/codes/code_of_ordinances?nodeId=PTIICOOR_APXBCOZOOR2010_PT4GEPR_S4.1OREPA",
+            "notes": "4.109.",
+            "attachments": [
+              {
+                "fileName": "covington-louisiana-united-states-add-max-attachment.pdf",
+                "directusId": "7bc3e957-ef00-45ba-b354-a6130208f2b2"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "covington-louisiana-united-states-add-max-screenshot.png",
+                "directusId": "779dfb39-20eb-4216-a5c1-588e6e3391a3"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "rm_min": [
       {
         "summary": "Commercial establishments in the Division of St. John do not have any off-street parking requirements.",
@@ -58564,14 +58862,32 @@
             "notes": "PART 4. - GENERAL PROVISIONS\nSec. 4.1. - Off-street parking.\n4.101.1. Applicability.\n5.",
             "attachments": [
               {
-                "fileName": "covington-louisiana-united-states-attachment.pdf",
+                "fileName": "covington-louisiana-united-states-remove-min-citation1-attachment.pdf",
                 "directusId": "ec2a3cda-c2dc-4f2b-b9d7-20f6b555859f"
               }
             ],
             "screenshots": [
               {
-                "fileName": "covington-louisiana-united-states-screenshot.png",
+                "fileName": "covington-louisiana-united-states-remove-min-citation1-screenshot.png",
                 "directusId": "6c47a6de-5bd0-44cd-89b0-09b8bf909b14"
+              }
+            ]
+          },
+          {
+            "id": 18167,
+            "description": "Covington Ordinance 2015-24",
+            "url": "https://covla.com/wp-content/uploads/2020/04/11202015_Untitled__2015112011314700.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "covington-louisiana-united-states-remove-min-citation2-attachment.pdf",
+                "directusId": "96dde8d0-a416-4274-aee7-a9a45577c322"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "covington-louisiana-united-states-remove-min-citation2-screenshot.png",
+                "directusId": "fdb967f8-94de-4215-9860-f4495a865b12"
               }
             ]
           }
@@ -64910,6 +65226,62 @@
       }
     ]
   },
+  "Delafield, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "A fee in lieu of parking may be paid in the CBD-2 Central Business District and CBD-4 Central Business District.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["in-lieu fees"],
+        "citations": [
+          {
+            "id": 18200,
+            "description": "Delafield Zoning Code",
+            "url": "https://library.municode.com/wi/delafield/codes/code_of_ordinances?nodeId=COOR_CH52ZO_ARTIVZODI_S52-111ZODI",
+            "notes": "Sec. 52-111.(af)(13)b.;\nSec. 52-111.(ah)(16)b.",
+            "attachments": [
+              {
+                "fileName": "delafield-wisconsin-united-states-reduce-min-attachment.pdf",
+                "directusId": "16001193-7820-4ab0-80e1-07388df89eb1"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "delafield-wisconsin-united-states-reduce-min-screenshot.png",
+                "directusId": "77fe3290-3f9d-446e-95f6-b5e3f4697f2b"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "summary": "The CBD-1 Central Business District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18199,
+            "description": "Delafield Zoning Code",
+            "url": "https://library.municode.com/wi/delafield/codes/code_of_ordinances?nodeId=COOR_CH52ZO_ARTIVZODI_S52-111ZODI",
+            "notes": "Sec. 52-111.(ae)(14)",
+            "attachments": [
+              {
+                "fileName": "delafield-wisconsin-united-states-remove-min-attachment.pdf",
+                "directusId": "6ae99ac8-d292-4ea9-91fe-2528f32105df"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "delafield-wisconsin-united-states-remove-min-screenshot.png",
+                "directusId": "a27093b3-bd0e-4696-b3a4-4f012512f8c1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Delano, Minnesota, United States": {
     "rm_min": [
       {
@@ -67533,6 +67905,35 @@
               {
                 "fileName": "dillon-colorado-united-states-screenshot.png",
                 "directusId": "8b3e1b18-d7ef-407b-8874-b8ed5bfe00aa"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Dillon, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "The C-3 Central Business District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18178,
+            "description": "Dillon Zoning Code",
+            "url": "https://static1.squarespace.com/static/64a82dcb4a2f1d2ee0bd65c6/t/678856c3f23f6b4f87895770/1736988356250/CHAPTER-17-64+Current.pdf",
+            "notes": "17.64.050.B.\nPage 4",
+            "attachments": [
+              {
+                "fileName": "dillon-montana-united-states-attachment.pdf",
+                "directusId": "5ba9fd79-85a0-4224-be1b-f2d7a6ed72c0"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "dillon-montana-united-states-screenshot.png",
+                "directusId": "d439507c-ee68-47c1-92b9-c1e0387118ed"
               }
             ]
           }
@@ -70890,6 +71291,30 @@
       }
     ]
   },
+  "Dutton, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "Dutton has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18182,
+            "description": "Dutton Zoning Code",
+            "url": "https://static1.squarespace.com/static/58c1b0e7e58c62c4d3b537f8/t/697ced190696ff2251bb0da8/1769794852539/2026+Ordinance+Book+Scan.pdf",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "dutton-montana-united-states-attachment.pdf",
+                "directusId": "5dbe599a-0894-4869-bb2a-d4321790eed7"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Duvall, Washington, United States": {
     "add_max": [
       {
@@ -73860,7 +74285,7 @@
           {
             "id": 16697,
             "description": "Eau Claire Land Development Code",
-            "url": "https://www.eauclairewi.gov/home/showpublisheddocument/49843/638949923476900000",
+            "url": "https://www.eauclairewi.gov/DocumentCenter/View/1033/Land-Development-Ordinance-PDF",
             "notes": "17.08.05.C.4.\nPage 231",
             "attachments": [
               {
@@ -73911,7 +74336,7 @@
           {
             "id": 16698,
             "description": "Eau Claire Land Development Code",
-            "url": "https://www.eauclairewi.gov/home/showpublisheddocument/49843/638949923476900000",
+            "url": "https://www.eauclairewi.gov/DocumentCenter/View/1033/Land-Development-Ordinance-PDF",
             "notes": "17.08.05.D.1.\nPages 231-232",
             "attachments": [
               {
@@ -73942,7 +74367,7 @@
           {
             "id": 16696,
             "description": "Eau Claire Land Development  Code",
-            "url": "https://www.eauclairewi.gov/home/showpublisheddocument/49843/638949923476900000",
+            "url": "https://www.eauclairewi.gov/DocumentCenter/View/1033/Land-Development-Ordinance-PDF",
             "notes": "17.08.05.C.1.\nPage 226",
             "attachments": [
               {
@@ -87699,6 +88124,35 @@
               {
                 "fileName": "fort-atkinson-wisconsin-united-states-remove-min-screenshot.png",
                 "directusId": "762c9082-0a43-496a-83bb-8ebe83e1d9e1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Fort Benton, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "The central business district is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18168,
+            "description": "Fort Benton Zoning Code",
+            "url": "https://static1.squarespace.com/static/5c13cdd98ab722d32119ec08/t/67e1a90413fa1157296d5213/1742842120621/City+Ordinances+%282017%29.pdf",
+            "notes": "17.28.080\nPage 236",
+            "attachments": [
+              {
+                "fileName": "fort-benton-montana-united-states-attachment.pdf",
+                "directusId": "ad9c72a2-eb45-47ed-b7b7-c522c6d30320"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "fort-benton-montana-united-states-screenshot.png",
+                "directusId": "0e547592-633e-4828-a974-96abf95cd07a"
               }
             ]
           }
@@ -101643,6 +102097,33 @@
         ]
       }
     ],
+    "reduce_min": [
+      {
+        "summary": "Bike parking may substitute for car parking.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["bike parking"],
+        "citations": [
+          {
+            "id": 18185,
+            "description": "Great Falls Land Development Code",
+            "url": "https://library.municode.com/mt/great_falls_/codes/code_of_ordinances?nodeId=TIT17LADECO_CH36PA_ART3BIPA_17.36.3.010BIPA",
+            "notes": "17.36.3.010.A.",
+            "attachments": [
+              {
+                "fileName": "great-falls-montana-united-states-reduce-min-attachment.pdf",
+                "directusId": "2d1b9923-51b7-4f47-904d-158ccef07575"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "great-falls-montana-united-states-reduce-min-screenshot.png",
+                "directusId": "e72c752c-28dc-4dcb-a803-f044283ca213"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "rm_min": [
       {
         "summary": "In the central business core (C-4) and central business periphery (C-5) zoning districts, the number of parking spaces may be reduced below the minimums.",
@@ -103746,7 +104227,7 @@
           {
             "id": 9288,
             "description": "Gretna Unified Development Code",
-            "url": "https://www.gretnala.com/wp-content/uploads/2024/05/Gretna-UDC-4-11-24.pdf",
+            "url": "https://www.gretnala.com/wp-content/uploads/2026/09/Gretna-UDC-10-8-25-rev1.pdf",
             "notes": "ARTICLE IV: SITE DEVELOPMENT AND DESIGN STANDARDS\nDivision 2. Off-Street Parking and Loading\nSec. 58-182 Parking Specifications\n(b)(2)\nPage 217",
             "attachments": [
               {
@@ -107019,6 +107500,35 @@
               {
                 "fileName": "hampton-new-brunswick-canada-screenshot.png",
                 "directusId": "aa9aac03-4def-499d-a959-5bce31643926"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Hampton, New Hampshire, United States": {
+    "rm_min": [
+      {
+        "summary": "No off-street parking is required for any commercial building in the Business-Seasonal District south of 1st Street not providing sleeping quarters.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18175,
+            "description": "Hampton Zoning Code",
+            "url": "https://ecode360.com/45494226#45494227",
+            "notes": "§ ZO-6.1.6.1.1",
+            "attachments": [
+              {
+                "fileName": "hampton-new-hampshire-united-states-attachment.pdf",
+                "directusId": "2a3b34b4-1e47-4fe6-85bd-1e196b473ed3"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "hampton-new-hampshire-united-states-screenshot.png",
+                "directusId": "5deb9c94-81a8-4e88-a14f-fd082cb1a518"
               }
             ]
           }
@@ -114430,6 +114940,34 @@
       }
     ]
   },
+  "Hingham, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "Hingham has no parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18181,
+            "description": "Hingham Zoning Code",
+            "url": "https://hingham.myruralwater.com/ordinances",
+            "notes": "Chapter 14",
+            "attachments": [
+              {
+                "fileName": "hingham-montana-united-states-attachment1.pdf",
+                "directusId": "da23b0e6-e5c9-4553-bfed-2686a6ef23d8"
+              },
+              {
+                "fileName": "hingham-montana-united-states-attachment2.pdf",
+                "directusId": "f1890766-b44a-43ba-9df6-a8afe4b8e11b"
+              }
+            ],
+            "screenshots": []
+          }
+        ]
+      }
+    ]
+  },
   "Hinsdale, Illinois, United States": {
     "reduce_min": [
       {
@@ -116917,6 +117455,35 @@
               {
                 "fileName": "houghton-michigan-united-states-screenshot2.png",
                 "directusId": "2f29080d-33a6-4442-a44f-effe5617f1b6"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Houma, Louisiana, United States": {
+    "reduce_min": [
+      {
+        "summary": "Banks, offices, and commercial uses excepting restaurants have reduced parking requirements in the C-1 Central Business District.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18163,
+            "description": "Houma-Terrebonne Parish Zoning Code",
+            "url": "https://library.municode.com/la/terrebonne_parish/codes/code_of_ordinances?nodeId=PTIIPACO_CH28ZO_ARTVIIOREPAORETRLO_S28-138OREPAORELOREZO",
+            "notes": "Sec. 28-138.",
+            "attachments": [
+              {
+                "fileName": "houma-louisiana-united-states-attachment.pdf",
+                "directusId": "0436e4f5-a60c-47f9-889f-9c7febcf71b9"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "houma-louisiana-united-states-screenshot.png",
+                "directusId": "01addedc-3e43-4e0b-92d0-0aea135bcd82"
               }
             ]
           }
@@ -128829,14 +129396,57 @@
             "notes": "Article VII Traffic Visibility, Loading, Parking and Access\n§ 525-64 Parking requirements.\nG.  Number of stalls.\n(1)  Exception.",
             "attachments": [
               {
-                "fileName": "kimberly-wisconsin-united-states-attachment.pdf",
+                "fileName": "kimberly-wisconsin-united-states-remove-min1-attachment.pdf",
                 "directusId": "3fcc4089-793b-48e4-9477-dfadc76f5a7a"
               }
             ],
             "screenshots": [
               {
-                "fileName": "kimberly-wisconsin-united-states-screenshot.png",
+                "fileName": "kimberly-wisconsin-united-states-remove-min1-screenshot.png",
                 "directusId": "1aa298f1-aba0-4d6b-aafe-19725f0546a5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "summary": "Nonresidential uses on Papermill Run between Sidney Street and Wilson Street have been exempt from parking mandates since 2025.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18197,
+            "description": "Kimberly Zoning Code",
+            "url": "https://ecode360.com/14775814#14775829",
+            "notes": "§ 525-64I(1)(c)",
+            "attachments": [
+              {
+                "fileName": "kimberly-wisconsin-united-states-remove-min2-citation1-attachment.pdf",
+                "directusId": "05711807-0439-4e4e-8ee4-1ee9b2aad53d"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "kimberly-wisconsin-united-states-remove-min2-citation1-screenshot.png",
+                "directusId": "bc701d5b-9f94-49af-bd25-83599f0a842c"
+              }
+            ]
+          },
+          {
+            "id": 18198,
+            "description": "Kimberly Agenda Packet",
+            "url": "https://www.vokimberlywi.gov/wp-content/uploads/2025/09/09-22-25-agenda-packet.pdf",
+            "notes": "Page 22",
+            "attachments": [
+              {
+                "fileName": "kimberly-wisconsin-united-states-remove-min2-citation2-attachment.pdf",
+                "directusId": "ed24d601-444f-4d84-9c0a-794bbd6f5eeb"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "kimberly-wisconsin-united-states-remove-min2-citation2-screenshot.png",
+                "directusId": "4d6dc70a-6169-4689-ab57-c81d367b1f76"
               }
             ]
           }
@@ -143523,14 +144133,41 @@
             "notes": "Article V. - Supplementary General Requirements\nSec. 30.51. - Off street parking and loading zones.\nI.Central Business District.",
             "attachments": [
               {
-                "fileName": "livingston-montana-united-states-attachment.pdf",
+                "fileName": "livingston-montana-united-states-reduce-min-attachment.pdf",
                 "directusId": "72c667c2-7f11-434d-a1c6-2a64bada1118"
               }
             ],
             "screenshots": [
               {
-                "fileName": "livingston-montana-united-states-screenshot.png",
+                "fileName": "livingston-montana-united-states-reduce-min-screenshot.png",
                 "directusId": "3504d97a-3cf9-49b3-813b-cd9c943048d9"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "summary": "Accessory dwelling units are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["accessory dwelling units", "by right"],
+        "citations": [
+          {
+            "id": 18184,
+            "description": "Livingston Zoning Code",
+            "url": "https://library.municode.com/mt/livingston/codes/code_of_ordinances?nodeId=CH30ZO_ARTVSUGERE_S30.51OFSTPALOZO",
+            "notes": "Sec. 30.51.J.",
+            "attachments": [
+              {
+                "fileName": "livingston-montana-united-states-remove-min-attachment.pdf",
+                "directusId": "193cb9ed-68fc-4b14-ace3-3df4a3682409"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "livingston-montana-united-states-remove-min-screenshot.png",
+                "directusId": "09702201-82d5-4aab-90ad-0b622a57a83b"
               }
             ]
           }
@@ -149352,6 +149989,35 @@
               {
                 "fileName": "malin-oregon-united-states-screenshot.png",
                 "directusId": "200772aa-97ac-49df-8e92-1174b6a120c4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Malta, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "The CBD Central Business District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18179,
+            "description": "Malta Zoning Code",
+            "url": "https://codelibrary.amlegal.com/codes/maltamt/latest/malta_mt/0-0-0-3909",
+            "notes": "§ 156.131(A)",
+            "attachments": [
+              {
+                "fileName": "malta-montana-united-states-attachment.pdf",
+                "directusId": "b7909ee3-6c02-4a6f-9415-a5bbe5459520"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "malta-montana-united-states-screenshot.png",
+                "directusId": "1c6f28db-e8b6-4f02-b071-3e07781af700"
               }
             ]
           }
@@ -166639,6 +167305,35 @@
       }
     ]
   },
+  "Moore, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "The C-1 Commercial District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18169,
+            "description": "Moore Zoning Code",
+            "url": "https://codelibrary.amlegal.com/codes/mooremt/latest/moore_mt/0-0-0-1904",
+            "notes": "§ 152.03(C)(5)",
+            "attachments": [
+              {
+                "fileName": "moore-montana-united-states-attachment.pdf",
+                "directusId": "b3e1ba76-af7d-471c-8ff0-0d2f63feec06"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "moore-montana-united-states-screenshot.png",
+                "directusId": "7164a78d-62d4-4f6f-a4ec-007e21634991"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Moore, Oklahoma, United States": {
     "reduce_min": [
       {
@@ -172927,6 +173622,62 @@
       }
     ]
   },
+  "Nashua, New Hampshire, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums apply to most multi-family and nonresidential uses.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18177,
+            "description": "Nashua Land Use Code",
+            "url": "https://ecode360.com/8733048#8733089",
+            "notes": "§ 190-198A",
+            "attachments": [
+              {
+                "fileName": "nashua-new-hampshire-united-states-add-max-attachment.pdf",
+                "directusId": "cd90bdd7-935c-4bf2-9328-0f175b572d75"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "nashua-new-hampshire-united-states-add-max-screenshot.png",
+                "directusId": "04e3f868-bc7a-45e1-9df6-aa790086822f"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "summary": "The  D-1 Downtown District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18176,
+            "description": "Nashua Land Use Code",
+            "url": "https://ecode360.com/8730754",
+            "notes": "§ 190-20B(8)(a)",
+            "attachments": [
+              {
+                "fileName": "nashua-new-hampshire-united-states-remove-min-attachment.pdf",
+                "directusId": "712e4a3a-78e3-4f00-b084-989f55ba9ed4"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "nashua-new-hampshire-united-states-remove-min-screenshot.png",
+                "directusId": "ab3bd838-1ea2-4d9e-a155-dfd9bec08913"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Nashville, Arkansas, United States": {
     "rm_min": [
       {
@@ -175917,6 +176668,35 @@
       }
     ]
   },
+  "New Lisbon, Wisconsin, United States": {
+    "reduce_min": [
+      {
+        "summary": "Parking requirements are reduced in the DB-1 Downtown Business District.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18187,
+            "description": "New Lisbon Zoning Code",
+            "url": "https://ecode360.com/15204104#15204593",
+            "notes": "§ 520-20D(5)",
+            "attachments": [
+              {
+                "fileName": "new-lisbon-wisconsin-united-states-attachment.pdf",
+                "directusId": "19c06a25-365a-41dc-af05-65d16e67afaa"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "new-lisbon-wisconsin-united-states-screenshot.png",
+                "directusId": "ed3ad5ec-cd9d-4725-a8bd-6b1ecb3ac585"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "New London, Connecticut, United States": {
     "reduce_min": [
       {
@@ -176233,6 +177013,37 @@
               {
                 "fileName": "new-orleans-louisiana-united-states-add-max-screenshot3.png",
                 "directusId": "afc73da6-f40b-48a1-a56d-beeb009f1944"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "summary": "On-street parking may count towards requirements for commercial uses in the HU-MU, C-1, C-2, C-3, MU-1 and MU-2 Districts. Nonresidential uses may substitute bike parking for car parking, and all uses may reduce requirements by providing EV chargers.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["bike parking", "other"],
+        "citations": [
+          {
+            "id": 18165,
+            "description": "New Orleans Zoning Code",
+            "url": "https://czo.nola.gov/article-22/#22-5",
+            "notes": "22.5.B;\n22.5.E;\n22.5.F",
+            "attachments": [
+              {
+                "fileName": "new-orleans-louisiana-united-states-reduce-min-attachment.pdf",
+                "directusId": "9c7bc6f4-d81e-4046-94c6-7fc55bed7ded"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "new-orleans-louisiana-united-states-reduce-min-screenshot1.png",
+                "directusId": "ad2df907-d10f-4fcf-9d4f-6c930b97354e"
+              },
+              {
+                "fileName": "new-orleans-louisiana-united-states-reduce-min-screenshot2.png",
+                "directusId": "b30f82da-ed47-4305-bbc2-fa2e254a3a36"
               }
             ]
           }
@@ -177750,6 +178561,35 @@
               {
                 "fileName": "newington-connecticut-united-states-screenshot.png",
                 "directusId": "ec5afaf6-a6e3-4900-b842-9a98f5fe176a"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Newmarket, New Hampshire, United States": {
+    "rm_min": [
+      {
+        "summary": "Residential uses in the Village corridor, center are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18173,
+            "description": "Newmarket Zoning Code",
+            "url": "https://library.municode.com/nh/newmarket/codes/code_of_ordinances?nodeId=PTIICOOR_CH32ZO_ARTIIBAZODI_S32-45VICODI",
+            "notes": "Sec. 32-45.(d)(4)b.",
+            "attachments": [
+              {
+                "fileName": "newmarket-new-hampshire-united-states-attachment.pdf",
+                "directusId": "84f9cb5c-369d-4896-9fe0-6aca3949aca2"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "newmarket-new-hampshire-united-states-screenshot.png",
+                "directusId": "11a04ffe-ac84-4827-af8e-2cf3a721fb86"
               }
             ]
           }
@@ -189102,7 +189942,7 @@
           {
             "id": 11942,
             "description": "Oshkosh Zoning Code",
-            "url": "https://www.oshkoshwi.gov/WebLink/DocView.aspx?id=1183315&dbid=0&repo=Laserfiche",
+            "url": "https://hosting.civiclinq.com/oshkoshwi/books/municipal-code/30.7.175",
             "notes": "Section 30-175 Figure 30-175a;\nSection 30-175.(F);\nPages 19-26",
             "attachments": [
               {
@@ -189133,7 +189973,7 @@
           {
             "id": 11941,
             "description": "Oshkosh Zoning Code",
-            "url": "https://www.oshkoshwi.gov/WebLink/DocView.aspx?id=1183315&dbid=0&repo=Laserfiche",
+            "url": "https://hosting.civiclinq.com/oshkoshwi/books/municipal-code/30.7.175",
             "notes": "Section 30-175(E)(1)\nPage 18",
             "attachments": [
               {
@@ -209463,14 +210303,57 @@
             "notes": "§ 260-50 Off-street parking.\nB.  Number of stalls.",
             "attachments": [
               {
-                "fileName": "rice-lake-wisconsin-united-states-attachment.pdf",
+                "fileName": "rice-lake-wisconsin-united-states-remove-min1-attachment.pdf",
                 "directusId": "b96fcfa3-21a5-4f34-8856-0b352e5bcc1a"
               }
             ],
             "screenshots": [
               {
-                "fileName": "rice-lake-wisconsin-united-states-screenshot.png",
+                "fileName": "rice-lake-wisconsin-united-states-remove-min1-screenshot.png",
                 "directusId": "099fa9b8-5715-49e4-9c99-8f0d0f421786"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "summary": "The MX Mixed-Use District was created in 2025 without parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18189,
+            "description": "Rice Lake Zoning Code",
+            "url": "https://ecode360.com/6886673",
+            "notes": "§ 260-50B",
+            "attachments": [
+              {
+                "fileName": "rice-lake-wisconsin-united-states-remove-min2-citation1-attachment.pdf",
+                "directusId": "d08f745d-e33d-4afa-b6fe-b5f5c852ff94"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "rice-lake-wisconsin-united-states-remove-min2-citation1-screenshot.png",
+                "directusId": "0638190a-6d00-4866-b0d6-bdfe149a450c"
+              }
+            ]
+          },
+          {
+            "id": 18190,
+            "description": "Rice Lake Agenda Packet",
+            "url": "https://www.ci.rice-lake.wi.us/uploads/dm/44587/10.28.2025_Regular_Agenda_Packet.pdf",
+            "notes": "Page 11",
+            "attachments": [
+              {
+                "fileName": "rice-lake-wisconsin-united-states-remove-min2-citation2-attachment.pdf",
+                "directusId": "906686b9-0729-45a0-831d-a685fccaab64"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "rice-lake-wisconsin-united-states-remove-min2-citation2-screenshot.png",
+                "directusId": "e025e453-9958-4416-a14a-adb1a52cb20b"
               }
             ]
           }
@@ -218810,6 +219693,35 @@
               {
                 "fileName": "salem-missouri-united-states-screenshot.png",
                 "directusId": "d8552bc3-7d3a-4441-919a-389e2012ff2f"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Salem, New Hampshire, United States": {
+    "rm_min": [
+      {
+        "summary": "The Commercial-Industrial Subdistrict A is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18174,
+            "description": "Salem Zoning Code",
+            "url": "https://www.salemnh.gov/DocumentCenter/View/6536/Chapter-490---Zoning-with-attachments",
+            "notes": "§ 490-701.B.(1)(c)\nPage 67",
+            "attachments": [
+              {
+                "fileName": "salem-new-hampshire-united-states-attachment.pdf",
+                "directusId": "7c161f13-4b5d-4283-98a7-ddb500d88dc6"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "salem-new-hampshire-united-states-screenshot.png",
+                "directusId": "1eef72f2-91ff-4070-9ec4-fcf9b8a0817f"
               }
             ]
           }
@@ -228355,7 +229267,94 @@
     ]
   },
   "Shreveport, Louisiana, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums were set at 115% of the minimums for nonresidential uses over 15,000 square feet excluding restaurants until 2025.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right", "size of project"],
+        "citations": [
+          {
+            "id": 11610,
+            "description": "Shreveport Zoning Code",
+            "url": "https://library.municode.com/la/shreveport/codes/unified_development_code?nodeId=ART8OREPALO_8.1GEPR",
+            "notes": "8.1.D.2.",
+            "attachments": [
+              {
+                "fileName": "shreveport-louisiana-united-states-add-max-attachment.pdf",
+                "directusId": "5ffb14dc-0955-430e-84d8-2b71e55d21be"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "shreveport-louisiana-united-states-add-max-screenshot.png",
+                "directusId": "62a6d465-dde8-457b-a626-5126cae3872e"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "summary": "Prior to the removal of parking mandates, existing non-residential structures 60 years of age or older were exempt from parking requirements regardless of any change in use or intensity of use. Parking requirements could also be reduced through motorcycle parking or bikeshare facilities.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["historic preservation", "other"],
+        "citations": [
+          {
+            "id": 11611,
+            "description": "Shreveport Zoning Code",
+            "url": "https://library.municode.com/la/shreveport/codes/unified_development_code?nodeId=ART8OREPALO_8.3REOREVEBIPASP",
+            "notes": "8.3.A.6.\n8.3.B.2.\n8.12.B.",
+            "attachments": [
+              {
+                "fileName": "shreveport-louisiana-united-states-reduce-min-attachment.pdf",
+                "directusId": "bb479b06-ec9b-43b8-8595-4e05786009e3"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "shreveport-louisiana-united-states-reduce-min-screenshot1.png",
+                "directusId": "49c153b1-8888-4d47-ac8c-6ef5606427a4"
+              },
+              {
+                "fileName": "shreveport-louisiana-united-states-reduce-min-screenshot2.png",
+                "directusId": "05c94ffc-401e-4b45-a044-03c49e6ded12"
+              },
+              {
+                "fileName": "shreveport-louisiana-united-states-reduce-min-screenshot3.png",
+                "directusId": "28b5ab9a-8d82-4f72-8901-d3546c7d95f9"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "rm_min": [
+      {
+        "summary": "Prior to the full removal of parking mandates, the D-1 District and the use \"neighborhood commercial establishment\" were exempt from all parking requirements. Lots of 5,000 square feet or less in lot area in the R-UC District, and non-residential uses of 2,500 square feet or less in the C-1, C-UC, and I-MU Districts were exempt from parking requirements.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right", "size of project"],
+        "citations": [
+          {
+            "id": 11612,
+            "description": "Shreveport Zoning Code",
+            "url": "https://library.municode.com/la/shreveport/codes/unified_development_code?nodeId=ART8OREPALO_8.13PAEX",
+            "notes": "8.13.B.",
+            "attachments": [
+              {
+                "fileName": "shreveport-louisiana-united-states-remove-min1-attachment.pdf",
+                "directusId": "2a3c4408-2a83-419f-8424-da7cbfc15e55"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "shreveport-louisiana-united-states-remove-min1-screenshot.png",
+                "directusId": "cc99cec9-c77f-47d9-95a8-a21104bbe134"
+              }
+            ]
+          }
+        ]
+      },
       {
         "summary": "Shreveport removed all parking mandates in October 2025.",
         "reporter": "Chris Lyon",
@@ -228368,17 +229367,17 @@
             "notes": null,
             "attachments": [
               {
-                "fileName": "shreveport-louisiana-united-states-citation1-attachment.pdf",
+                "fileName": "shreveport-louisiana-united-states-remove-min2-citation1-attachment.pdf",
                 "directusId": "ba5b2de2-0966-460d-bc1b-c072642c43b1"
               }
             ],
             "screenshots": [
               {
-                "fileName": "shreveport-louisiana-united-states-citation1-screenshot1.png",
+                "fileName": "shreveport-louisiana-united-states-remove-min2-citation1-screenshot1.png",
                 "directusId": "7b09f4a9-67a9-486b-bf60-e0378c6f7f3f"
               },
               {
-                "fileName": "shreveport-louisiana-united-states-citation1-screenshot2.png",
+                "fileName": "shreveport-louisiana-united-states-remove-min2-citation1-screenshot2.png",
                 "directusId": "5b07c957-2158-4f1f-9858-dc14c84ad257"
               }
             ]
@@ -228389,6 +229388,19 @@
             "url": "https://shreveportla.primegov.com/Portal/Meeting?meetingTemplateId=1401",
             "notes": null,
             "attachments": [],
+            "screenshots": []
+          },
+          {
+            "id": 18164,
+            "description": "Shreveport Unified Development Code",
+            "url": "https://library.municode.com/la/shreveport/codes/unified_development_code?nodeId=ART8OREPALO",
+            "notes": "Article 8",
+            "attachments": [
+              {
+                "fileName": "shreveport-louisiana-united-states-remove-min2-citation3-attachment.pdf",
+                "directusId": "bf73e130-0a74-4539-8f65-1206e9e5cc2a"
+              }
+            ],
             "screenshots": []
           }
         ]
@@ -235131,18 +236143,43 @@
           {
             "id": 10854,
             "description": "Spring Green Zoning Code",
-            "url": "http://www.vi.springgreen.wi.gov/docview.asp?docid=5970&locid=166",
+            "url": "https://springgreen.wi.gov/Documents/Ordinances/Zoning/Village%20of%20Spring%20green%20zoning%20ordinance%20260722.pdf",
             "notes": "SECTION 5.0 TRAFFIC, PARKING AND ACCESS\n5.03 PARKING REQUIREMENTS \nPage 48",
             "attachments": [
               {
-                "fileName": "spring-green-wisconsin-united-states-attachment.pdf",
+                "fileName": "spring-green-wisconsin-united-states-remove-min1-attachment.pdf",
                 "directusId": "2a1afe66-128c-47e6-9e9c-7725c20a050c"
               }
             ],
             "screenshots": [
               {
-                "fileName": "spring-green-wisconsin-united-states-screenshot.png",
+                "fileName": "spring-green-wisconsin-united-states-remove-min1-screenshot.png",
                 "directusId": "55c3fb2d-aae5-43dc-90a8-4bad2416422c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "summary": "Housing for the elderly is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right", "supportive housing"],
+        "citations": [
+          {
+            "id": 18186,
+            "description": "Spring Green Zoning Code",
+            "url": "https://springgreen.wi.gov/Documents/Ordinances/Zoning/Village%20of%20Spring%20green%20zoning%20ordinance%20260722.pdf",
+            "notes": "5.03 \nPage 50",
+            "attachments": [
+              {
+                "fileName": "spring-green-wisconsin-united-states-remove-min2-attachment.pdf",
+                "directusId": "f2c95f2a-21ae-48f3-9342-047d299d411f"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "spring-green-wisconsin-united-states-remove-min2-screenshot.png",
+                "directusId": "eebd582a-65d5-4d14-8e4b-6a176b80bfbf"
               }
             ]
           }
@@ -257533,6 +258570,35 @@
       }
     ]
   },
+  "Valier, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "Retail uses in the Commercial D Zone are exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18171,
+            "description": "Valier Zoning Code",
+            "url": "https://codelibrary.amlegal.com/codes/valiermt/latest/valier_mt/0-0-0-1469",
+            "notes": "11-7-2",
+            "attachments": [
+              {
+                "fileName": "valier-montana-united-states-attachment.pdf",
+                "directusId": "0965a6ad-d586-4152-8156-bac90d0c465d"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "valier-montana-united-states-screenshot.png",
+                "directusId": "fe64f9d3-2ff6-47eb-9e02-e404f83e3d1f"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "Vallejo, California, United States": {
     "reduce_min": [
       {
@@ -260200,6 +261266,30 @@
                 "directusId": "827ed556-152e-43f4-b1fe-5e51f05e574d"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "Viroqua, Wisconsin, United States": {
+    "rm_min": [
+      {
+        "summary": "Parking requirements only apply to the B-4 Industrial Park District.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18201,
+            "description": "Viroqua Zoning Code",
+            "url": "https://cms2.revize.com/revize/viroqua/Documents/Government/Municipal%20Ordinances/Title%2017%20-%20Zoning.pdf?t=202501160913150",
+            "notes": null,
+            "attachments": [
+              {
+                "fileName": "viroqua-wisconsin-united-states-attachment.pdf",
+                "directusId": "f60130e2-6a7c-4b40-b56d-4acc5b57145b"
+              }
+            ],
+            "screenshots": []
           }
         ]
       }
@@ -266182,27 +267272,108 @@
     ]
   },
   "Waukesha, Wisconsin, United States": {
+    "add_max": [
+      {
+        "summary": "Parking maximums are set at 150% of the minimums since 2026.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18193,
+            "description": "Waukesha Zoning Code",
+            "url": "https://webfile.waukesha-wi.gov/waukeshawi25/Document_Center/Government/Community%20Development/Zoning%20Code/06%20-%20Parking%20and%20Access%20Standards%20-%20Final%20Draft.pdf",
+            "notes": "22.06(4).B.4.\nPage 10",
+            "attachments": [
+              {
+                "fileName": "waukesha-wisconsin-united-states-add-max-attachment.pdf",
+                "directusId": "ff3de5dd-3b78-41ce-8c40-4373256d79b1"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "waukesha-wisconsin-united-states-add-max-screenshot.png",
+                "directusId": "4f7f28b3-bdc4-43a1-99c3-3c80c08e4d2f"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reduce_min": [
+      {
+        "summary": "Parking requirements may be reduced for transit proximity, tree preservation, on-street parking, or affordable housing.",
+        "reporter": "Samuel Deetz",
+        "requirements": [
+          "affordable housing",
+          "frequent transit",
+          "other",
+          "tree preservation"
+        ],
+        "citations": [
+          {
+            "id": 18194,
+            "description": "Waukesha Zoning Code",
+            "url": "https://webfile.waukesha-wi.gov/waukeshawi25/Document_Center/Government/Community%20Development/Zoning%20Code/06%20-%20Parking%20and%20Access%20Standards%20-%20Final%20Draft.pdf",
+            "notes": "22.06(4).C.\nPages 10-11",
+            "attachments": [
+              {
+                "fileName": "waukesha-wisconsin-united-states-reduce-min-attachment.pdf",
+                "directusId": "baa0cf33-8e1d-4876-a3eb-d77192279ef6"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "waukesha-wisconsin-united-states-reduce-min-screenshot1.png",
+                "directusId": "04ae617e-d698-4350-8503-319cbb9cd9ae"
+              },
+              {
+                "fileName": "waukesha-wisconsin-united-states-reduce-min-screenshot2.png",
+                "directusId": "e13e41e8-355a-4337-8290-d39db7a60a9f"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "rm_min": [
       {
-        "summary": "The rules regarding parking and loading space requirements do not apply within the Downtown Parking District. However, parking or loading space requirements may be required for new residential construction, any institutional uses, or new commercial construction over 6,000 square feet. The Downtown Parking District means the area within the following boundary: Beginning at the Wisconsin Avenue bridge over the Fox River, east on Wisconsin Avenue to East Avenue, then north on East Avenue to Main Street, then northwesterly on Buckley Street to Corrina Boulevard, then southwesterly on Corrina Boulevard to Barstow Street, then northwesterly on Barstow Street to St. Paul Avenue, then southwesterly on St. Paul Avenue to Madison Street, then southeasterly on Madison Street to the Fox River, then southwesterly along the Fox River to the Wisconsin Avenue bridge.",
+        "summary": "Parking and loading requirements do not apply within the Downtown Parking District. However, parking or loading space requirements may be required for new residential construction, any institutional uses, or new commercial construction over 6,000 square feet. The Downtown Parking District means the area within the following boundary: Beginning at the Wisconsin Avenue bridge over the Fox River, east on Wisconsin Avenue to East Avenue, then north on East Avenue to Main Street, then northwesterly on Buckley Street to Corrina Boulevard, then southwesterly on Corrina Boulevard to Barstow Street, then northwesterly on Barstow Street to St. Paul Avenue, then southwesterly on St. Paul Avenue to Madison Street, then southeasterly on Madison Street to the Fox River, then southwesterly along the Fox River to the Wisconsin Avenue bridge. This has been superseded by the full elimination of minimums in the DC Downtown Commercial and MU Mixed-Use Commercial districts in 2026.",
         "reporter": "Samuel Deetz",
-        "requirements": ["by right", "size of project"],
+        "requirements": ["by right"],
         "citations": [
           {
             "id": 11218,
-            "description": "Waukesha Zoning Code",
-            "url": "https://waukesha.municipalcodeonline.com/book?type=ordinances#name=22.53_Traffic,_Loading,_Parking_And_Access",
+            "description": "Waukesha Zoning Code (Former)",
+            "url": "https://webfile.waukesha-wi.gov/waukeshawi25/Document_Center/Government/Community%20Development/Zoning%20Code/06%20-%20Parking%20and%20Access%20Standards%20-%20Final%20Draft.pdf",
             "notes": "22.53 Traffic, Loading, Parking And Access\n10. EXCEPTIONS IN THE DOWNTOWN PARKING DISTRICT.",
             "attachments": [
               {
-                "fileName": "waukesha-wisconsin-united-states-remove-min1-attachment.pdf",
+                "fileName": "waukesha-wisconsin-united-states-remove-min1-citation1-attachment.pdf",
                 "directusId": "0c63cfce-3bec-4ece-a22e-ec3052b8a183"
               }
             ],
             "screenshots": [
               {
-                "fileName": "waukesha-wisconsin-united-states-remove-min1-screenshot.png",
+                "fileName": "waukesha-wisconsin-united-states-remove-min1-citation1-screenshot.png",
                 "directusId": "833ec2d0-66f3-4225-92e6-1bff5167b46a"
+              }
+            ]
+          },
+          {
+            "id": 18195,
+            "description": "Waukesha Zoning Code",
+            "url": "https://webfile.waukesha-wi.gov/waukeshawi25/Document_Center/Government/Community%20Development/Zoning%20Code/06%20-%20Parking%20and%20Access%20Standards%20-%20Final%20Draft.pdf",
+            "notes": "22.06(4).B.3.\nPage 7",
+            "attachments": [
+              {
+                "fileName": "waukesha-wisconsin-united-states-remove-min1-citation2-attachment.pdf",
+                "directusId": "af4e2fe3-c2a8-4e47-8edc-324979e9e093"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "waukesha-wisconsin-united-states-remove-min1-citation2-screenshot.png",
+                "directusId": "86a01e39-d742-48a4-a9d3-aa105449da59"
               }
             ]
           }
@@ -266368,7 +267539,7 @@
           {
             "id": 11220,
             "description": "Waupaca Zoning Code",
-            "url": "https://library.municode.com/wi/waupaca/codes/code_of_ordinances?nodeId=CH17ZOCOREREOR09-20_17.600TRPAAC_17.603PAREAMOR04-2120-212021",
+            "url": "https://library.municode.com/wi/waupaca/codes/code_of_ordinances?nodeId=CH17ZOCOREREOR09-20_17.600TRPAAC_17.603PAREAMOR04-2120-212021AMOR13-2023",
             "notes": "17.600 - TRAFFIC, PARKING AND ACCESS\n17.603 - PARKING REQUIREMENTS. (Am. Ords. #04-21; #20-21(2021))\n(7)Exemption.",
             "attachments": [
               {
@@ -270039,7 +271210,7 @@
           {
             "id": 13459,
             "description": "West Monroe Zoning Code",
-            "url": "https://library.municode.com/LA/West%20Monroe/codes/code_of_ordinances?nodeId=PT12PLDE_CH5ZO_ARTBDI_S12-5020DODEDI",
+            "url": "https://library.municode.com/la/west_monroe/codes/code_of_ordinances?nodeId=PT12PLDE_CH5ZO_ARTBDI_S12-5020DODEDI",
             "notes": "Sec. 12-5020.(b)(4);\nSec. 12-5020.1.(b)(4)",
             "attachments": [
               {
@@ -273989,6 +275160,35 @@
               {
                 "fileName": "whitman-massachusetts-united-states-screenshot.png",
                 "directusId": "95630c18-fdb9-46e2-be90-100a52cc5a24"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Wibaux, Montana, United States": {
+    "rm_min": [
+      {
+        "summary": "The C-1 Central Business District is exempt from parking mandates.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["by right"],
+        "citations": [
+          {
+            "id": 18170,
+            "description": "Wibaux Zoning Code",
+            "url": "https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Ftownofwibaux.com%2Fwp-content%2Fuploads%2F2026%2F08%2Ftown-of-wibaux-code-of-ordinances-title-15-land-usage.docx&wdOrigin=BROWSELINK",
+            "notes": "153.238(B)(2)\nPage 111",
+            "attachments": [
+              {
+                "fileName": "wibaux-montana-united-states-attachment.docx",
+                "directusId": "282323cf-0b77-40fd-8b49-4976554ecd15"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "wibaux-montana-united-states-screenshot.png",
+                "directusId": "4c57a7b7-648e-4a7d-ac9d-b41096fd1344"
               }
             ]
           }
@@ -281223,6 +282423,35 @@
               {
                 "fileName": "yellowknife-northwest-territories-canada-remove-min-screenshot.png",
                 "directusId": "25aa5c9b-2305-4431-bad1-b92e5a714e36"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Yellowstone County, Montana, United States": {
+    "reduce_min": [
+      {
+        "summary": "On-street parking on local residential streets may count towards parking requirements.",
+        "reporter": "Samuel Deetz",
+        "requirements": ["other"],
+        "citations": [
+          {
+            "id": 18183,
+            "description": "Yellowstone County Zoning Code",
+            "url": "https://www.billingsmt.gov/DocumentCenter/View/54714/Yellowstone-County-Zoning-Code-Regulations?bidId=",
+            "notes": "SECTION 27-1304.A.\nPage 222",
+            "attachments": [
+              {
+                "fileName": "yellowstone-county-montana-united-states-attachment.pdf",
+                "directusId": "a840fa9b-98d5-40bb-bcaa-804a9c1effa8"
+              }
+            ],
+            "screenshots": [
+              {
+                "fileName": "yellowstone-county-montana-united-states-screenshot.png",
+                "directusId": "df4cef14-9718-4cae-9f73-794f9a99842c"
               }
             ]
           }
