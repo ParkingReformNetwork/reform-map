@@ -54,6 +54,24 @@
       }
     ]
   },
+  "Abbeville, Louisiana, United States": {
+    "place": {
+      "name": "Abbeville",
+      "state": "Louisiana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "abbeville-louisiana-united-states",
+      "pop": 11186,
+      "coord": [-92.1342921, 29.9746502]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Abbeville, South Carolina, United States": {
     "place": {
       "name": "Abbeville",
@@ -2387,16 +2405,24 @@
     },
     "add_max": [
       {
-        "status": "adopted",
+        "status": "repealed",
         "scope": ["citywide"],
-        "land": ["all uses"]
+        "land": ["all uses"],
+        "date": "2026-03-12"
       }
     ],
     "reduce_min": [
       {
-        "status": "adopted",
+        "status": "repealed",
         "scope": ["city center / business district"],
-        "land": ["commercial"]
+        "land": ["commercial"],
+        "date": "2026-03-12"
+      },
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"],
+        "date": "2026-03-12"
       }
     ]
   },
@@ -7440,6 +7466,24 @@
       }
     ]
   },
+  "Barrington, New Hampshire, United States": {
+    "place": {
+      "name": "Barrington",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "barrington-new-hampshire-united-states",
+      "pop": 9326,
+      "coord": [-71.047211, 43.223191]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Barrington, New Jersey, United States": {
     "place": {
       "name": "Barrington",
@@ -8428,6 +8472,31 @@
       }
     ]
   },
+  "Bayside, Wisconsin, United States": {
+    "place": {
+      "name": "Bayside",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "bayside-wisconsin-united-states",
+      "pop": 4482,
+      "coord": [-87.904897, 43.1860869]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, low-density"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Bazine, Kansas, United States": {
     "place": {
       "name": "Bazine",
@@ -8543,6 +8612,24 @@
       {
         "status": "adopted",
         "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Bearcreek, Montana, United States": {
+    "place": {
+      "name": "Bearcreek",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "bearcreek-montana-united-states",
+      "pop": 100,
+      "coord": [-109.1577101, 45.1608855]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
         "land": ["all uses"]
       }
     ]
@@ -9155,6 +9242,24 @@
         "status": "adopted",
         "scope": ["main street / special"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Belgium, Wisconsin, United States": {
+    "place": {
+      "name": "Belgium",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "belgium-wisconsin-united-states",
+      "pop": 2421,
+      "coord": [-87.850367, 43.4997212]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial", "industrial"]
       }
     ]
   },
@@ -16147,6 +16252,24 @@
           "residential, multi-family"
         ],
         "date": "2025-05-13"
+      }
+    ]
+  },
+  "Broussard, Louisiana, United States": {
+    "place": {
+      "name": "Broussard",
+      "state": "Louisiana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "broussard-louisiana-united-states",
+      "pop": 13417,
+      "coord": [-91.9612413, 30.1471506]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -27804,6 +27927,31 @@
       }
     ]
   },
+  "Columbus, Wisconsin, United States": {
+    "place": {
+      "name": "Columbus",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "columbus-wisconsin-united-states",
+      "pop": 5540,
+      "coord": [-89.0157723, 43.3392616]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Colville, Washington, United States": {
     "place": {
       "name": "Colville",
@@ -29701,11 +29849,19 @@
       "pop": 11564,
       "coord": [-90.1009108, 30.4754702]
     },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
         "scope": ["city center / business district"],
-        "land": ["commercial"]
+        "land": ["commercial"],
+        "date": "2015-11-17"
       }
     ]
   },
@@ -33132,6 +33288,31 @@
       }
     ]
   },
+  "Delafield, Wisconsin, United States": {
+    "place": {
+      "name": "Delafield",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "delafield-wisconsin-united-states",
+      "pop": 7185,
+      "coord": [-88.4040172, 43.0594237]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Delano, Minnesota, United States": {
     "place": {
       "name": "Delano",
@@ -34456,6 +34637,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["commercial", "other"]
+      }
+    ]
+  },
+  "Dillon, Montana, United States": {
+    "place": {
+      "name": "Dillon",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "dillon-montana-united-states",
+      "pop": 3880,
+      "coord": [-112.6346079, 45.2141249]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -36139,6 +36338,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["other"]
+      }
+    ]
+  },
+  "Dutton, Montana, United States": {
+    "place": {
+      "name": "Dutton",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "dutton-montana-united-states",
+      "pop": 303,
+      "coord": [-111.71171, 47.844249]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
@@ -44861,6 +45078,24 @@
       }
     ]
   },
+  "Fort Benton, Montana, United States": {
+    "place": {
+      "name": "Fort Benton",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "fort-benton-montana-united-states",
+      "pop": 1449,
+      "coord": [-110.6716371, 47.8176482]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Fort Bragg, California, United States": {
     "place": {
       "name": "Fort Bragg",
@@ -52043,6 +52278,13 @@
         "land": ["all uses"]
       }
     ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
@@ -54890,6 +55132,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Hampton, New Hampshire, United States": {
+    "place": {
+      "name": "Hampton",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "hampton-new-hampshire-united-states",
+      "pop": 16214,
+      "coord": [-70.8378746, 42.9417199]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
       }
     ]
   },
@@ -58981,6 +59241,24 @@
       }
     ]
   },
+  "Hingham, Montana, United States": {
+    "place": {
+      "name": "Hingham",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "hingham-montana-united-states",
+      "pop": 131,
+      "coord": [-110.422166, 48.554991]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Hinsdale, Illinois, United States": {
     "place": {
       "name": "Hinsdale",
@@ -60299,6 +60577,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Houma, Louisiana, United States": {
+    "place": {
+      "name": "Houma",
+      "state": "Louisiana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "houma-louisiana-united-states",
+      "pop": 33406,
+      "coord": [-90.7195348, 29.5957696]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
       }
     ]
   },
@@ -66364,6 +66660,12 @@
         "status": "adopted",
         "scope": ["main street / special"],
         "land": ["commercial", "other"]
+      },
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["commercial", "other"],
+        "date": "2025-09-22"
       }
     ]
   },
@@ -73774,6 +74076,13 @@
         "scope": ["city center / business district"],
         "land": ["commercial"]
       }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, low-density"]
+      }
     ]
   },
   "Livingston, Wisconsin, United States": {
@@ -76766,6 +77075,24 @@
       {
         "status": "adopted",
         "scope": ["main street / special"],
+        "land": ["all uses"]
+      }
+    ]
+  },
+  "Malta, Montana, United States": {
+    "place": {
+      "name": "Malta",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "malta-montana-united-states",
+      "pop": 1860,
+      "coord": [-107.8726879, 48.3596948]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
         "land": ["all uses"]
       }
     ]
@@ -85726,6 +86053,24 @@
       }
     ]
   },
+  "Moore, Montana, United States": {
+    "place": {
+      "name": "Moore",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "moore-montana-united-states",
+      "pop": 194,
+      "coord": [-109.696854, 46.975523]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Moore, Oklahoma, United States": {
     "place": {
       "name": "Moore",
@@ -88984,6 +89329,37 @@
       }
     ]
   },
+  "Nashua, New Hampshire, United States": {
+    "place": {
+      "name": "Nashua",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "nashua-new-hampshire-united-states",
+      "pop": 91322,
+      "coord": [-71.4677032, 42.7656251]
+    },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": [
+          "commercial",
+          "industrial",
+          "medical",
+          "other",
+          "residential, multi-family"
+        ]
+      }
+    ],
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Nashville, Arkansas, United States": {
     "place": {
       "name": "Nashville",
@@ -90491,6 +90867,24 @@
       }
     ]
   },
+  "New Lisbon, Wisconsin, United States": {
+    "place": {
+      "name": "New Lisbon",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "new-lisbon-wisconsin-united-states",
+      "pop": 1748,
+      "coord": [-90.1662033, 43.8796288]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "New London, Connecticut, United States": {
     "place": {
       "name": "New London",
@@ -90676,6 +91070,13 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"]
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": ["all uses", "commercial", "industrial", "medical", "other"]
       }
     ],
     "rm_min": [
@@ -91430,6 +91831,24 @@
         "status": "adopted",
         "scope": ["citywide"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Newmarket, New Hampshire, United States": {
+    "place": {
+      "name": "Newmarket",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "newmarket-new-hampshire-united-states",
+      "pop": 9430,
+      "coord": [-70.9357843, 43.0796182]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["residential, all uses"]
       }
     ]
   },
@@ -107748,6 +108167,12 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      },
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["all uses"],
+        "date": "2025-10-28"
       }
     ]
   },
@@ -112538,6 +112963,24 @@
       }
     ]
   },
+  "Salem, New Hampshire, United States": {
+    "place": {
+      "name": "Salem",
+      "state": "New Hampshire",
+      "country": "United States",
+      "type": "city",
+      "encoded": "salem-new-hampshire-united-states",
+      "pop": 30089,
+      "coord": [-71.2009035, 42.7884957]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Salem, Ohio, United States": {
     "place": {
       "name": "Salem",
@@ -117218,7 +117661,27 @@
       "coord": [-93.7477839, 32.5135356],
       "repeal": true
     },
+    "add_max": [
+      {
+        "status": "repealed",
+        "scope": ["citywide"],
+        "land": ["commercial", "industrial", "medical", "other"],
+        "date": "2025-10-28"
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
+      }
+    ],
     "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district", "citywide"],
+        "land": ["all uses", "commercial", "industrial", "other"]
+      },
       {
         "status": "adopted",
         "scope": ["citywide"],
@@ -120871,6 +121334,11 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      },
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["residential, multi-family"]
       }
     ]
   },
@@ -132273,6 +132741,24 @@
       }
     ]
   },
+  "Valier, Montana, United States": {
+    "place": {
+      "name": "Valier",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "valier-montana-united-states",
+      "pop": 530,
+      "coord": [-112.2497259, 48.3078354]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["commercial"]
+      }
+    ]
+  },
   "Vallejo, California, United States": {
     "place": {
       "name": "Vallejo",
@@ -133718,6 +134204,24 @@
         "status": "adopted",
         "scope": ["city center / business district"],
         "land": ["all uses"]
+      }
+    ]
+  },
+  "Viroqua, Wisconsin, United States": {
+    "place": {
+      "name": "Viroqua",
+      "state": "Wisconsin",
+      "country": "United States",
+      "type": "city",
+      "encoded": "viroqua-wisconsin-united-states",
+      "pop": 4504,
+      "coord": [-90.8887413, 43.5569174]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["main street / special"],
+        "land": ["industrial"]
       }
     ]
   },
@@ -136738,11 +137242,28 @@
       "pop": 71158,
       "coord": [-88.2314813, 43.0116784]
     },
+    "add_max": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"],
+        "date": "2026-09-01"
+      }
+    ],
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"],
+        "date": "2026-09-01"
+      }
+    ],
     "rm_min": [
       {
         "status": "adopted",
         "scope": ["city center / business district"],
-        "land": ["all uses"]
+        "land": ["all uses"],
+        "date": "2026-09-01"
       },
       {
         "status": "proposed",
@@ -140894,6 +141415,24 @@
       }
     ]
   },
+  "Wibaux, Montana, United States": {
+    "place": {
+      "name": "Wibaux",
+      "state": "Montana",
+      "country": "United States",
+      "type": "city",
+      "encoded": "wibaux-montana-united-states",
+      "pop": 462,
+      "coord": [-104.2215171, 46.910018]
+    },
+    "rm_min": [
+      {
+        "status": "adopted",
+        "scope": ["city center / business district"],
+        "land": ["all uses"]
+      }
+    ]
+  },
   "Wichita, Kansas, United States": {
     "place": {
       "name": "Wichita",
@@ -144564,6 +145103,24 @@
         "scope": ["city center / business district"],
         "land": ["commercial", "residential, all uses"],
         "date": "2022-03-14"
+      }
+    ]
+  },
+  "Yellowstone County, Montana, United States": {
+    "place": {
+      "name": "Yellowstone County",
+      "state": "Montana",
+      "country": "United States",
+      "type": "county",
+      "encoded": "yellowstone-county-montana-united-states",
+      "pop": 164731,
+      "coord": [-108.276076, 45.9645464]
+    },
+    "reduce_min": [
+      {
+        "status": "adopted",
+        "scope": ["citywide"],
+        "land": ["all uses"]
       }
     ]
   },
